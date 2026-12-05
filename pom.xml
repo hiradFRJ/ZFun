@@ -229,6 +229,13 @@
                                 <exclude>META-INF/*</exclude>
                             </excludes>
                         </filter>
+                        <!-- Use ZentrixFun's Paper-calendar-aware Dough version parser. -->
+                        <filter>
+                            <artifact>com.github.Slimefun-United.Dough-United:dough-common</artifact>
+                            <excludes>
+                                <exclude>io/github/bakedlibs/dough/versions/MinecraftVersion.class</exclude>
+                            </excludes>
+                        </filter>
                     </filters>
                 </configuration>
 
