@@ -76,6 +76,17 @@ def transform_content(path: str, text: str) -> str:
     dough_marker = "__ZFX_DOUGH_UPSTREAM_COORDINATE__"
     text = text.replace(dough_coordinate, dough_marker)
 
+    # Keep the third-party Cargo compatibility library under its upstream package/artifact coordinates.
+    external_comp_lib = "com.xzavier0722.mc.plugin." + legacy_low + "complib"
+    external_comp_lib_marker = "__ZFX_EXTERNAL_COMPLIB_PACKAGE__"
+    text = text.replace("com.xzavier0722.mc.plugin.zentrixfuncomplib", external_comp_lib_marker)
+    text = text.replace(external_comp_lib, external_comp_lib_marker)
+
+    external_comp_artifact = "<artifactId>" + legacy_cap + "CompLib</artifactId>"
+    external_comp_artifact_marker = "__ZFX_EXTERNAL_COMPLIB_ARTIFACT__"
+    text = text.replace("<artifactId>ZentrixFunCompLib</artifactId>", external_comp_artifact_marker)
+    text = text.replace(external_comp_artifact, external_comp_artifact_marker)
+
     # Remove the old optional compatibility marker from the main class.
     compat_import = (
         "import com.xzavier0722.mc.plugin.slimefuncomplib.ICompatible"
@@ -83,14 +94,6 @@ def transform_content(path: str, text: str) -> str:
     )
     text = text.replace(compat_import + "\n", "")
     text = text.replace(", ICompatible" + legacy_cap, "")
-
-    # Remove its optional library dependency if present.
-    if path.endswith("pom.xml"):
-        artifact_marker = "<artifactId>" + legacy_cap + "CompLib</artifactId>"
-        def strip_compat_dependency(match):
-            block = match.group(0)
-            return "" if artifact_marker in block else block
-        text = re.sub(r"<dependency>.*?</dependency>", strip_compat_dependency, text, flags=re.S)
 
     for old, new in PACKAGE_MAP.items():
         text = text.replace(old, new)
@@ -144,6 +147,19 @@ def transform_content(path: str, text: str) -> str:
         text = text.replace(marker, expression)
 
     text = text.replace(dough_marker, dough_coordinate)
+    text = text.replace(external_comp_lib_marker, external_comp_lib)
+    text = text.replace(external_comp_artifact_marker, external_comp_artifact)
+
+    if path.endswith("pom.xml") and external_comp_artifact not in text:
+        dependency = """
+        <dependency>
+            <groupId>com.github.Xzavier0722</groupId>
+            <artifactId>SlimefunCompLib</artifactId>
+            <version>b7a2bd8</version>
+            <scope>compile</scope>
+        </dependency>
+"""
+        text = text.replace("<dependencies>", "<dependencies>" + dependency, 1)
     for index, url in enumerate(urls):
         text = text.replace(f"__ZFX_EXTERNAL_URL_{index}__", url)
 
