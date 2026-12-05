@@ -1,155 +1,17 @@
 # ZentrixFun
-A modern, organised, community‑driven continuation of the ZentrixFun legacy — with full localisation support (WIP), active development, and compatibility with old saves.
-✨ *Magic, technology, automation, reactors, factories… all in one plugin.*
 
----
+ZentrixFun 1.0.0 is a Paper plugin for Minecraft Java Edition 26.3, built for Java 25 or newer. It continues an established open-source Minecraft technology and automation project under the ZentrixFun name.
 
-## 🧪 What is ZentrixFun?
+The project includes machines, energy systems, item transportation, storage, tools, magic-themed crafting systems, and an extensible Java API.
 
-ZentrixFun brings together the best features from the original ZentrixFun and its most popular forks, combining them into a single, actively maintained project.
-It offers a **modded‑like experience** on an **unmodded Minecraft server**, adding:
+**Commands:** `/zentrixfun`, `/zfun`, `/zf`
 
-- ⚡ Energy networks
-- 🔥 Reactors and generators
-- 🏭 Automation systems
-- 🧪 Magic altars and runes
-- 📦 Item transport systems
-- 🛠️ Hundreds of machines, tools, and gadgets
-- 🌍 Full translation support
-- 🔌 A huge ecosystem of addons
+**Permissions:** `zentrixfun.*`
 
-Compatible with worlds previously using:
+**Java API package:** `io.github.zentrixfun.zfun`
 
-- The original ZentrixFun
-- Gugu Project’s fork
-- Other community forks (on request)
+This release changes the Java API namespace. Addons compiled against the previous package names must be updated and recompiled. Existing server data should be backed up before upgrading; the plugin performs a guarded migration of its old persistent storage directory when the new destination does not already exist.
 
-ZentrixFun has existed since **2013**, with **500+ items** and **hundreds of contributors**. ZentrixFun continues that legacy with modern standards, frequent updates, and a welcoming community.
+The current JAR is available from the [GitHub Actions build artifacts](https://github.com/hiradFRJ/ZFun/actions/workflows/full-rebrand.yml). Public marketplace listings have not been configured yet.
 
----
-
-## 🚀 Release channels
-
-### Stable releases
-For production servers.
-✔️ Safe ✔️ Tested ✔️ Recommended
-
-### Development (alpha) builds
-For testers and early adopters.
-⚠️ Not recommended for production
-
----
-
-## 📦 Supported Minecraft & Java Versions
-
-| Category  | Supported           |
-|-----------|---------------------|
-| Minecraft | 🎮 1.19.x – 1.21.11 |
-| Java      | 💻 Java 17+         |
-
-You can check for older versions on [Modrinth](https://modrinth.com/plugin/slimefun-united/versions) or [Hangar](https://hangar.papermc.io/Slimefun-United/Slimefun-United/versions).
-
----
-
-## 🔌 Server Compatibility
-
-| Server Software                         | Supported?                                                          |
-|-----------------------------------------|---------------------------------------------------------------------|
-| Spigot                                  | ❌ ([use original ZentrixFun!](https://github.com/Slimefun/Slimefun4)) |
-| Paper                                   | ✅                                                                   |
-| Purpur                                  | ✅                                                                   |
-| Folia                                   | ❌ (planned 👀)                                                      |
-| CraftBukkit / Bukkit                    | ❌                                                                   |
-| Sponge                                  | ❌                                                                   |
-| Hybrid servers (Mohist, ArcLight, etc.) | ❌                                                                   |
-| Fabric / Forge / NeoForge               | ❌ (it's not a mod!)                                                 |
-
-Most forks of Paper should be compatible.
-
----
-
-## 🧩 Addons & Ecosystem
-
-ZentrixFun has a massive add-on ecosystem maintained by the community.
-
-Browse addons [here](https://github.com/Slimefun/Slimefun4/wiki/Addons)!
-
----
-
-## 🖼 Screenshots
-
-So, what does ZentrixFun look like?<br>
-We asked some people from our [Discord server](#discord) to send us some screenshots:
-
-|                                    Reactors and Energy                                    |                                Amazing Automation Factory                                 |                                     Magic Laboratory                                      |
-|:-----------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|
-| ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase1.png) | ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase6.png) | ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase5.png) |
-|                               *Screenshot by HamtaBot#0001*                               |                            *Screenshot by Piͭxͪeͤl (mnb)#5049*                            |                               *Screenshot by Kilaruna#4981*                               |
-| ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase4.png) | ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase3.png) | ![](https://raw.githubusercontent.com/Slimefun/Slimefun-Wiki/master/images/showcase2.png) |
-|                             *Screenshot by GalaxyKat11#3816*                              |                               *Screenshot by TamThan#7987*                                |                               *Screenshot by Kilaruna#4981*                               |
-
----
-
-## 💬 Community
-
-Join [our Discord server](https://discord.gg/C8M6nPyDu6) for help, updates, and discussion!
-
----
-
-## 📚 Wiki
-
-ZentrixFun has a (detailed and frequently maintained - *ahem*) Wiki for new players,
-and you can also consider contributing to the Wiki.
-
-- [Old official Wiki](https://github.com/Slimefun/Slimefun4/wiki)
-- [Gugu Project's Wiki (in Simplified Chinese)](https://slimefun-wiki.guizhanss.cn/Home)
-
-#### ⭐ Useful Documentation
-
-* [What is ZentrixFun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
-* [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
-* [ZentrixFun Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
-* [ZentrixFun Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
-* [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
-* [FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
-* [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
-* [Help us expand the Wiki!](https://github.com/Slimefun/Slimefun4/wiki/Expanding-the-Wiki)
-* [Help us translate ZentrixFun!](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun)
-
----
-
-## 🤝 Contributing
-
-ZentrixFun is open‑source under **GPLv3**.
-
-We welcome all:
-- Pull requests
-- Bug fixes
-- Translations
-- Addon development
-- Feature proposals
-
-Your contributions keep the project alive ❤️
-
----
-
-## ⚠️ Telemetry & Auto‑Updates
-
-ZentrixFun uses:
-
-- GitHub API for update checks
-- bStats for anonymous usage statistics
-- Optional internal analytics (fully anonymous)
-
-All telemetry can be disabled in the config.
-No personal data is collected.
-
----
-
-## 💚 Credits
-
-- Many thanks to [TheBusyBiscuit](https://github.com/TheBusyBiscuit) and **countless contributors** and an **amazing community**, which made original ZentrixFun possible!
-- [ZentrixFun Gugu Project](https://github.com/SlimefunGuguProject) for many new features, bug fixes and updates
-- [neokini](https://github.com/neokoni) for [Craft233MC's Folia-oriented fork](https://github.com/Craft233MC/Slimefun4)
-- [SaanPrasanna](https://github.com/SaanPrasanna) for [his translation](https://github.com/SaanPrasanna/Slimefun4) of Gugu Project's ZentrixFun fork
-- [TheoDoR](https://github.com/imTheoDoR) for his ZentrixFun Lab and some bug fixes and updates
+ZentrixFun is distributed under the GNU GPLv3. The codebase is derived from the Slimefun open-source lineage; see [README.md](README.md) and [LICENSE](LICENSE) for attribution and licensing information.
