@@ -154,7 +154,7 @@ def transform_content(path: str, text: str) -> str:
         )
 
     # Remove trailing whitespace on transformed files so the migration commit passes git diff --check.
-    text = re.sub(r"[ \\t]+$", "", text, flags=re.M)
+    text = re.sub(r"[ \t]+$", "", text, flags=re.M)
     return text
 
 def main():
