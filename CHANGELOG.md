@@ -1,3 +1,19 @@
+# ZentrixFun Changelog
+
+## 1.0.0 — 2026-12-05
+
+- Rebranded the plugin identity to **ZentrixFun**.
+- Moved the plugin's Java API to `io.github.zentrixfun.zfun`.
+- Renamed the main class, public addon entry point, commands, and permission namespace.
+- Added `/zentrixfun` with `/zfun` and `/zf` aliases.
+- Added guarded migration for the previous persistent storage directory.
+- Preserved serialized item keys and database field identifiers required to read existing server data.
+- Updated the build for Minecraft/Paper 26.3 and Java 25.
+
+> The section below is the historical upstream changelog. Names, commands, and package identifiers in those historical entries are preserved as they appeared in their original releases; they are not ZentrixFun's current command or API names.
+
+---
+
 # ZentrixFun 1.0.0 — 5 December 2026
 
 This is the first ZentrixFun release line based on ZentrixFun.
