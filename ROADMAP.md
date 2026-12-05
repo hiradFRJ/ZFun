@@ -1,182 +1,45 @@
-# 🧭 ZentrixFun – Project Roadmap
+# ZentrixFun — Project Roadmap
 
-This document outlines the planned development direction for **ZentrixFun**.
-The goal is to provide a **stable**, **localized**, **modular**, and **future‑proof** continuation of ZentrixFun while avoiding breaking changes until Pylon becomes available.
+This document outlines the development direction for **ZentrixFun**.
 
-This roadmap focuses on **stability**, **compatibility**, and **maintainability**.
+## 1. Stability and storage
 
----
+- Validate the guarded migration from previous storage directories.
+- Add consistency checks for player, block, and chunk data.
+- Test SQLite, MySQL, and PostgreSQL storage backends.
+- Improve logging and error handling around data migration.
 
-# 1. Storage Migration & Stability (High Priority)
+## 2. Localization
 
-## Goals
-- Ensure safe, reliable storage for all servers.
-- Support multiple storage backends.
-- Provide optional migration paths for legacy servers.
+- Complete item, message, and GUI localization.
+- Add translation fallback behavior.
+- Keep translation keys consistent across commands, menus, and item descriptions.
 
-## Tasks
-- Add YAML‑based storage support (matching original ZentrixFun behavior).
-- Implement optional migration for old servers (manual trigger required).
-- Guarantee data integrity during migration (no item or machine loss).
-- Add cross‑storage migration (YAML → SQLite → MySQL, etc.) if missing.
-- Improve error handling and logging for storage operations.
-- Add automated consistency checks for BlockStorage and PlayerStorage.
+## 3. Module system
 
-## Outcome
-A stable, predictable storage layer that server owners can trust.
+- Separate optional features into maintainable modules.
+- Add clear dependency checks between modules.
+- Allow server owners to enable or disable supported modules safely.
 
----
+## 4. Server compatibility
 
-# 2. Localization System (High Priority)
+- Test supported Paper builds for Minecraft 26.3.
+- Audit scheduler and region-thread behavior before claiming Folia support.
+- Keep compatibility declarations aligned with automated and manual test results.
 
-## Goals
-- Provide full multilingual support for items, messages, and GUIs.
-- Make the plugin accessible to global communities.
+## 5. API and addon ecosystem
 
-## Tasks
-- Implement item localization using the same system as messages/GUI.
-- Add missing translations for commands and messages.
-- Introduce a unified translation key structure (`item.*`, `messages.*`).
-- Add fallback language support (e.g., fallback to English).
-- Prepare the system for future packet‑based translation.
+- Document the `io.github.zentrixfun.zfun` API namespace.
+- Publish addon migration guidance for the new `ZentrixFunAddon` entry point.
+- Mark stable public API and internal implementation packages clearly.
+- Test external integrations independently.
 
-## Future Work
-- Packet‑based translation (similar to [ZentrixFunTranslation add-on](https://github.com/GuizhanCraft/SlimefunTranslation)):
-    - Dynamic item names/lore per player.
-    - Language‑agnostic item trading.
-    - No language stored in NBT.
+## 6. Documentation and release process
 
-## Outcome
-A clean, modern localization system that supports English, Simplified Chinese, Russian, and more.
+- Maintain installation and upgrade instructions.
+- Publish reproducible build artifacts.
+- Add a release checklist covering server startup, commands, item registration, storage migration, and addon integration.
 
----
+## Historical attribution
 
-# 3. Module System (Medium Priority)
-
-## Goals
-- Reduce dependency on external addons.
-- Allow servers to enable/disable features cleanly.
-- Improve maintainability and performance.
-
-## Tasks
-- Integrate essential addons into core or a unified module package.
-- Introduce `modules.yml` for toggling modules:
-  ```yaml
-  dynatech:
-    enabled: true
-  coloredbackpacks:
-    enabled: false
-  ```
-- Allow enabling/disabling:
-    - modules
-    - items
-    - researches
-    - categories
-- Avoid config bloat by generating only necessary examples.
-- Add module dependency checks (e.g., “Module A requires Module B”).
-
-## Outcome
-A flexible, modular ZentrixFun experience tailored to each server.
-
----
-
-# 4. Folia Compatibility Layer (Medium Priority)
-
-## Goals
-- Ensure safe operation on Folia without breaking Paper.
-- Avoid blocking region threads or unsafe async access.
-
-## Tasks
-- Introduce a scheduler abstraction, akin to:
-  ```java
-  Scheduler.runAt(location, task);
-  ```
-- Folia → region scheduler
-- Paper → Bukkit main thread
-- Remove blocking `CompletableFuture.get()` patterns.
-- Audit event listeners for unsafe world access.
-- Ensure storage and tickers behave correctly on Folia.
-
-## Outcome
-A stable, non‑breaking compatibility layer that supports both Paper and Folia.
-
----
-
-# 5. API Stabilization (Low Priority, Non‑Breaking)
-
-## Goals
-- Provide clarity for addon developers.
-- Avoid accidental reliance on internal classes.
-
-## Tasks
-- Mark stable API classes with `@ZentrixFunAPI`.
-- Mark internal classes with `@ZentrixFunInternal`.
-- Deprecate dangerous or legacy classes without removing them.
-- Document safe extension points for addons.
-
-## Outcome
-A clearer, safer API surface without breaking existing addons.
-
----
-
-# 6. Technical Debt Cleanup (Ongoing)
-
-## Goals
-- Improve maintainability without breaking compatibility.
-
-## Tasks
-- Remove unused or duplicate classes.
-- Clean up inconsistent naming and formatting.
-- Remove leftover debug code.
-- Consolidate utility classes.
-- Improve logging and error messages.
-
-## Outcome
-A cleaner, more maintainable codebase.
-
----
-
-# 7. Documentation & ADRs (Ongoing)
-
-## Goals
-- Provide transparency and clarity for contributors and server owners.
-
-## Tasks
-- Add ADRs for major decisions:
-    - Storage migration
-    - Localization system
-    - Module system
-    - Folia compatibility layer
-    - Addon integration strategy
-- Improve README with:
-    - roadmap link
-    - installation instructions
-    - module documentation
-    - translation guidelines
-- Create a documentation website with [Docusaurus](https://docusaurus.io/)
-    - merge the original docs with Gugu Project's
-    - provide support for community (CrownIn) translations
-
-## Outcome
-A well‑documented project that encourages contributions and reduces confusion.
-
----
-
-# 8. Future Considerations (Post‑Pylon)
-
-These changes are intentionally postponed until Pylon releases:
-
-- Architectural refactoring
-- API redesign
-- Package reorganization
-- Deep concurrency model changes
-- Machine system rewrite
-
-These will be revisited once the ecosystem stabilizes around Pylon.
-
----
-
-# Conclusion
-
-This roadmap focuses on **stability**, **localization**, **modularity**, and **compatibility** — the areas where ZentrixFun needs the most care right now.
-Breaking changes are intentionally avoided until the release of Pylon, which will define the future architecture of the ecosystem.
+The codebase descends from the Slimefun open-source project lineage. Historical upstream implementations and documentation are credited in [README.md](README.md).
