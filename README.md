@@ -3,7 +3,7 @@
 <hr />
 <p align="center">
     <a href="https://github.com/hiradFRJ/ZFun/actions">
-        <img alt="Build Status" src="https://github.com/hiradFRJ/ZFun/actions/workflows/maven-compiler.yml/badge.svg?branch=feature/zentrixfun-1.0.0-mc26.3" />
+        <img alt="Build Status" src="https://github.com/hiradFRJ/ZFun/actions/workflows/maven-compiler.yml/badge.svg?branch=dev" />
     </a>
 </p>
 <hr />
