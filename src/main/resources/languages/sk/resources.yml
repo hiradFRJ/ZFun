@@ -6,12 +6,12 @@ tooltips:
   unit: Jednotka
   units: Jednotky
 resources:
-  slimefun:
+  zentrixfun:
     oil: Olej
     nether_ice: Ľad z netheru
     salt: Soľ
     uranium: Urán
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Kus železnej rudy
     gold_ore_chunk: Kus zlatej rudy
     copper_ore_chunk: Kus medenej rudy

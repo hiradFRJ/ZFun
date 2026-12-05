@@ -6,12 +6,12 @@ tooltips:
   unit: 塊
   units: 塊
 resources:
-  slimefun:
+  zentrixfun:
     oil: 原油
     nether_ice: ネザーアイス
     salt: 塩
     uranium: ウラニウム
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: 鉄
     gold_ore_chunk: 金
     copper_ore_chunk: 銅

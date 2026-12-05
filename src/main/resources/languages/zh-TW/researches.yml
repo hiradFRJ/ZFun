@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: 拐杖
   portable_crafter: 隨身合成檯
   fortune_cookie: 幸運餅乾
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: 仙人掌套裝
   gold_pan: 掏金盤
   magical_book_cover: 魔法書封面
-  slimefun_metals: 更多金屬
+  zentrixfun_metals: 更多金屬
   ore_crusher: 雙倍礦物
   bronze: 青銅時代
   alloys: 進階合金
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: 自動合成
   produce_collector: 自動擠奶
   improved_generators: 改良過的發電機
-  ingredients_and_cheese: Slimefun 烹飪
+  ingredients_and_cheese: ZentrixFun 烹飪
   medium_tier_auto_enchanting: 附魔＆退魔檯
   portable_teleporter: 從任何地方傳送
   farmer_talisman: 農夫護身符

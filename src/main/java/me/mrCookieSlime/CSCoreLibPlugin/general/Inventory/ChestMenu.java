@@ -19,9 +19,9 @@ import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 
-import city.norain.slimefun4.holder.SlimefunInventoryHolder;
-import city.norain.slimefun4.utils.InventoryUtil;
-import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack;
+import io.github.zentrixfun.zfun.internal.norain.holder.ZentrixFunInventoryHolder;
+import io.github.zentrixfun.zfun.internal.norain.utils.InventoryUtil;
+import io.github.zentrixfun.zfun.api.items.ZentrixFunItemStack;
 
 /**
  * An old remnant of CS-CoreLib.
@@ -29,7 +29,7 @@ import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack;
  * Don't look at the code, it will be gone soon, don't worry.
  */
 @Deprecated
-public class ChestMenu extends SlimefunInventoryHolder {
+public class ChestMenu extends ZentrixFunInventoryHolder {
 
     private boolean clickable;
     private boolean emptyClickable;
@@ -144,7 +144,7 @@ public class ChestMenu extends SlimefunInventoryHolder {
         // do shallow copy due to Paper ItemStack system change
         // See also: https://github.com/PaperMC/Paper/pull/10852
         ItemStack actual = item;
-        if (item instanceof SlimefunItemStack) {
+        if (item instanceof ZentrixFunItemStack) {
             ItemStack clone = new ItemStack(item.getType(), item.getAmount());
 
             if (item.hasItemMeta()) {

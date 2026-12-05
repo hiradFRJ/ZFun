@@ -11,11 +11,11 @@ Work in progress
 
 ## Context
 
-Slimefun has been around for a very long time and due to that, the way we
+ZentrixFun has been around for a very long time and due to that, the way we
 wrote persistence of data has also been around for a very long time.
-While Slimefun has grown, the storage layer has never been adapted.
+While ZentrixFun has grown, the storage layer has never been adapted.
 This means that even all these years later, it's using the same old saving/loading.
-This isn't necessarily always bad, however, as Slimefun has grown both in terms of content
+This isn't necessarily always bad, however, as ZentrixFun has grown both in terms of content
 and the servers using it - we've seen some issues.
 
 Today, files are saved as YAML files (sometimes with just a JSON object per line),
@@ -27,13 +27,13 @@ For a long time we've been talking about rewriting our data storage in multiple 
 (you may have seen this referenced for "BlockStorage rewrite" or "SQL for PlayerProfiles", etc.).
 Now is the time we start to do this, this will be a very large change and will not be done quickly or rushed.
 
-This ADR talks about the future of our data persistence. 
+This ADR talks about the future of our data persistence.
 
 ## Decision
 
 We want to create a new storage layer abstraction and implementations
 which will be backwards-compatible but open up new ways of storing data
-within Slimefun. The end goal is we can quickly and easily support
+within ZentrixFun. The end goal is we can quickly and easily support
 new storage backends (such as binary storage, SQL, etc.) for things like
 [PlayerProfile](https://github.com/Slimefun/Slimefun4/blob/bbfb9734b9f549d7e82291eff041f9b666a61b63/src/main/java/io/github/thebusybiscuit/slimefun4/api/player/PlayerProfile.java), [BlockStorage](https://github.com/Slimefun/Slimefun4/blob/bbfb9734b9f549d7e82291eff041f9b666a61b63/src/main/java/me/mrCookieSlime/Slimefun/api/BlockStorage.java), etc.
 
@@ -89,7 +89,7 @@ The current plan looks like this:
 * Phase 1 - Implement legacy data backend for [`PlayerProfile`](https://github.com/Slimefun/Slimefun4/blob/bbfb9734b9f549d7e82291eff041f9b666a61b63/src/main/java/io/github/thebusybiscuit/slimefun4/api/player/PlayerProfile.java).
   * We want to load player data using the new storage layer with the current
     data system.
-  * We'll want to monitor for any possible issues and generally refine 
+  * We'll want to monitor for any possible issues and generally refine
     how this system should look
 * Phase 2 - Implement new experimental binary backend for [`PlayerProfile`](https://github.com/Slimefun/Slimefun4/blob/bbfb9734b9f549d7e82291eff041f9b666a61b63/src/main/java/io/github/thebusybiscuit/slimefun4/api/player/PlayerProfile.java).
   * Create a new backend for binary storage
@@ -103,7 +103,7 @@ The current plan looks like this:
   * Enable by default for new servers
 * Phase 4 - Move [`BlockStorage`](https://github.com/Slimefun/Slimefun4/blob/bbfb9734b9f549d7e82291eff041f9b666a61b63/src/main/java/me/mrCookieSlime/Slimefun/api/BlockStorage.java) to new storage layer.
   * The big one! We're going to tackle adding this to BlockStorage.
-    This will probably be a large change, and we'll want to be as 
+    This will probably be a large change, and we'll want to be as
     careful as possible here.
   * Implement `legacy` and `binary` as experimental storage backends
     for BlockStorage and allow users to opt-in

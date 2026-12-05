@@ -2,12 +2,12 @@
 commands:
   help: Вивести цей екран допомоги
   cheat: Увійти в режим видачі предметів
-  give: Видача Slimefun предметів
-  guide: Отримати посібник Slimefun
+  give: Видача ZentrixFun предметів
+  guide: Отримати посібник ZentrixFun
   teleporter: Перегляд контрольних точок інших гравців
   versions: Вивести список установлених доповнень
   search: Пошук предметів по заданому запиту
-  open_guide: Відкрити посібник Slimefun
+  open_guide: Відкрити посібник ZentrixFun
   stats: Вивести статистику гравця
   research:
     description: Видати або скинути дослідження гравця
@@ -33,7 +33,7 @@ guide:
   tooltips:
     open-itemgroup: 'Натисніть, що відкрити'
     versions-notice: 'Це дуже важливо, коли Ви повідомляєте про помилки!'
-    wiki: 'Переглянути цей предмет на офіційній Slimefun Вікі'
+    wiki: 'Переглянути цей предмет на офіційній ZentrixFun Вікі'
     recipes:
       machine: 'Рецепти, доступні у цій машині'
       miner: 'Ресурси, що видобуваються цим шахтарем'
@@ -46,7 +46,7 @@ guide:
     next: 'Наступна сторінка'
   back:
     title: 'Назад'
-    guide: 'Повернутись до посібника Slimefun'
+    guide: 'Повернутись до посібника ZentrixFun'
     settings: 'Повернутись до панелі налаштувань'
   languages:
     updated: '&aВашу мову було успішно встановлено на: &b%lang%'
@@ -57,12 +57,12 @@ guide:
       name: '&aЧогось не вистачає?'
       lore: 'Натисніть, щоб додати свій переклад'
   title:
-    main: 'Посібник Slimefun'
+    main: 'Посібник ZentrixFun'
     settings: 'Налаштування та інформація'
     languages: 'Виберіть бажану мову'
-    credits: 'Автори Slimefun4'
-    wiki: 'Slimefun4 Вікі'
-    addons: 'Доповнення до Slimefun4'
+    credits: 'Автори ZentrixFun4'
+    wiki: 'ZentrixFun4 Вікі'
+    addons: 'Доповнення до ZentrixFun4'
     bugs: 'Звіти про помилки'
     source: 'Вихідний код'
   credits:
@@ -93,7 +93,7 @@ messages:
   disabled-item: '&4&lЦей предмет було відключено! Де Ви змогли його надибати?'
   no-tome-yourself: '&cВи не можете використати &4том обміну знаннями &cна собі…'
   multimeter: '&bНакопичена електрика: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Ви не можете торгувати з піґлінами, використовуючи Slimefun предмети'
+  piglin-barter: '&4Ви не можете торгувати з піґлінами, використовуючи ZentrixFun предмети'
   talisman:
     anvil: '&a&oВаш талісман зберіг інструмент від поломки'
     miner: '&a&oВаш талісман подвоїв Ваш дроп'
@@ -184,12 +184,12 @@ machines:
     no-permission: '&4У Вас немає дозволу на використання промислового шахтаря у цьому місці!'
     finished: '&eВаш промисловий шахтар завершив роботу! Отримано руд: %ores%!'
 anvil:
-  not-working: '&4Ви не можете використовувати Slimefun предмети в наковальні!'
+  not-working: '&4Ви не можете використовувати ZentrixFun предмети в наковальні!'
 backpack:
   already-open: '&cВибачте, цей рюкзак уже відкрито в іншому місці!'
   no-stack: '&cВи не можете складати рюкзаки разом'
 workbench:
-  not-enhanced: '&4Ви не можете використовувати Slimefun предмети в звичайному верстаку'
+  not-enhanced: '&4Ви не можете використовувати ZentrixFun предмети в звичайному верстаку'
 gps:
   deathpoint: '&4Точка смерті &7%date%'
   waypoint:

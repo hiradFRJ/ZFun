@@ -1,5 +1,5 @@
-# Contributing to Slimefun United
-This document outlines various ways how you can help contribute to Slimefun and make this a bigger and better project.<br>
+# Contributing to ZentrixFun United
+This document outlines various ways how you can help contribute to ZentrixFun and make this a bigger and better project.<br>
 All contributions must be inline with our [Code of Conduct](https://github.com/Slimefun-United/Slimefun-United/blob/master/.github/CODE_OF_CONDUCT.md) and [License](https://github.com/Slimefun-United/Slimefun-United/blob/master/LICENSE).
 Please also follow the templates for Issues and Pull Requests we provide.
 
@@ -24,7 +24,7 @@ So if you have an idea on how to approach a known issue, feel free to make a [Pu
 You can also comment on the existing Issue, proposing your idea or communicating that you want to work on this.
 
 ## :wrench: 3. Pull requests: additions/changes
-Slimefun is an open-source project and anyone is allowed to make changes or add content to this plugin!
+ZentrixFun is an open-source project and anyone is allowed to make changes or add content to this plugin!
 
 Please visit our [Discord Server](https://discord.gg/C8M6nPyDu6) and share your ideas first, we hate to reject changes because the community disagrees.<br>
 So communicating your intended changes beforehand will ensure that you don't put too much work into something that might get rejected.
@@ -34,11 +34,11 @@ Suggestions which gotten enough votes will be moved to `#approved`.
 Therefore our `#approved` is a great place to start looking for ideas on what to add or change, since it will definitely be something a large number of people agree with.
 
 Also consider making an addon for your additions when they get too large, too abstract or too "niche".
-You can check out our [Developer Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide) for a guide on how to create a Slimefun addon..
+You can check out our [Developer Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide) for a guide on how to create a ZentrixFun addon..
 
 ## :earth_africa: 4. Pull requests: translations
-Another great way to contribute to Slimefun is by working on translations for the project.
-Slimefun's translation is available on [Crowdin](https://crowdin.com/project/slimefun).
+Another great way to contribute to ZentrixFun is by working on translations for the project.
+ZentrixFun's translation is available on [Crowdin](https://crowdin.com/project/slimefun).
 Just find a language you are fluent in and translate away. But make sure to submit a "Review Request" when you are done.
 One of our Language Moderators will review the changes and submit a Pull Request to the project for you.
 
@@ -46,19 +46,19 @@ One of our Language Moderators will review the changes and submit a Pull Request
 Very active community translators will have the option to become a "Language Moderator".
 Language Moderators are responsible for proofreading any new translations for their designated language and correct it when they see a mistake.
 
-For more info on how or what to translate, check out our article on [How to translate Slimefun](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun).
+For more info on how or what to translate, check out our article on [How to translate ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun).
 
 ## :scroll: 5. Pull Requests: Wiki contributions
-Slimefun is a very large project and might be quite intimidating for new players.
+ZentrixFun is a very large project and might be quite intimidating for new players.
 That's why good documentation is always nice and helpful.
-If you have played with Slimefun for a while and gotten yourself familiar with how things work, please consider contributing your experiences and knowledge to others via the wiki!
+If you have played with ZentrixFun for a while and gotten yourself familiar with how things work, please consider contributing your experiences and knowledge to others via the wiki!
 It would help out a lot :heart:
 
 You can find a tutorial on how to contribute to our wiki right here:<br>
 https://github.com/Slimefun/Slimefun4/wiki/Expanding-the-Wiki
 
 ## :star: 6. Pull Requests: Code Quality
-Slimefun uses [sonarcloud.io](https://sonarcloud.io/dashboard?id=Slimefun_Slimefun4) to monitor Code Quality.
+ZentrixFun uses [sonarcloud.io](https://sonarcloud.io/dashboard?id=Slimefun_Slimefun4) to monitor Code Quality.
 
 We always welcome quality improvements to the code and the "Code Smells" section on [sonarcloud.io](https://sonarcloud.io/dashboard?id=Slimefun_Slimefun4) is a great place to start.
 But please keep in mind that some design patterns may not be changed too abruptly if an addon depends on them.
@@ -79,22 +79,22 @@ More or better Unit Tests are always good to have, so feel free to submit a Test
 We are using [Junit 5 - Jupiter](https://github.com/junit-team/junit5/) and [MockBukkit](https://github.com/seeseemelk/MockBukkit) as our testing environment.<br>
 Every new Unit Test should have a `@DisplayName` annotation with a plain text description on what the Unit Test tests.
 
-## :toolbox: How to compile Slimefun United
-Slimefun is written in Java and uses [Maven](https://maven.apache.org/) for compilation.<br>
-To compile Slimefun United yourself, follow these steps:
+## :toolbox: How to compile ZentrixFun United
+ZentrixFun is written in Java and uses [Maven](https://maven.apache.org/) for compilation.<br>
+To compile ZentrixFun United yourself, follow these steps:
 
 1. Clone the project via git<br>
    `$ git clone https://github.com/Slimefun-United/Slimefun-United.git`
 2. Compile the project using Maven<br>
    - If you are on Windows: `.\mvnw.cmd package`
    - If you are on a Unix-like system: `.\mvnw package`
-3. Extract the compiled `slimefun-united-4.X-alpha+a1b2c3d.jar` from your `/target/` directory.
+3. Extract the compiled `zentrixfun-4.X-alpha+a1b2c3d.jar` from your `/target/` directory.
 
 If you are already using an IDE, make sure to import the project via git and set it up as a *Maven project*.
 Then you should be able to build it with Maven using the goals `clean package`.
 
-If you have any further questions, then please join our [Discord Support Server](https://discord.gg/C8M6nPyDu6) and ask your questions in the `#slimefun` channel.<br>
-**Note that we will not accept any bug reports from custom-compiled versions of Slimefun**.
+If you have any further questions, then please join our [Discord Support Server](https://discord.gg/C8M6nPyDu6) and ask your questions in the `#zentrixfun` channel.<br>
+**Note that we will not accept any bug reports from custom-compiled versions of ZentrixFun**.
 
 ## :black_nib: Code style guidelines
 The general gist when it comes to code style: **Try to be consistent!**.<br>
@@ -148,12 +148,12 @@ But do try to follow our code style as best as you can.*
 * Constants (`static final` fields) should be in *SCREAMING_SNAKE_CASE* (e.g. `MY_CONSTANT_FIELD`)
 * Variables, parameters and fields should be in *camelCase* (e.g. `myVariableOrField`)
 * All methods should be in *camelCase* (e.g. `myMethod`)
-* Packages must be all lowercase, consecutive words should generally be avoided. (e.g. `io.github.thebusybiscuit.slimefun4.core.something`)
+* Packages must be all lowercase, consecutive words should generally be avoided. (e.g. `io.github.zentrixfun.zfun.core.something`)
 #### 7. Style preferences
 We use Spotless as our code formatting tool. Before submitting your code, you **must** run `mvn spotless:check spotless:apply` to automatically format it. Otherwise, the formatting checker will block your PR.
 
 * Use **Spaces**, not Tabs! This project uses 4-space indentation.
-* Do not excessively shorten code. Removing spaces will not make Slimefun run any faster.
+* Do not excessively shorten code. Removing spaces will not make ZentrixFun run any faster.
 * One class per file! Please don't put multiple classes into one file, this also applies to enums, make a separate file for new classes or enums.
 * Try to keep ternary operators to a minimum, only in return statements. (e.g. avoid doing this: `int y = x == null ? 1: 2`)
 * Try to keep so-called "guard blocks" to a minimum. One guard block is fine but having multiple guard blocks before getting to the actual code... Well, you might want to refactor your code there. Example:
@@ -195,7 +195,7 @@ String[] arrays = {
     * Before and after statement parenthesis: `if (x != null) {`
     * In between array initializers: `int[] array = { 1, 2, 3 };`
     * After the double slash of a comment: `// This is a comment`
-* Slimefun follows the **1TBS / OTBS** Bracket-Style standard (One true brace style):
+* ZentrixFun follows the **1TBS / OTBS** Bracket-Style standard (One true brace style):
 ```java
 private void example(int x) {
     if (x < 0) {
@@ -225,7 +225,7 @@ If your commit resolves or addresses an Issue, you must explicitly reference it 
 
 If it is a fix, declare it in the main commit message—no need to repeat it elsewhere.
 
-The supported commit type prefixes match the following regex:  
+The supported commit type prefixes match the following regex:
 `(feat(ure)?|fix|docs|style|refactor|ci|chore|perf|build|test|revert|trans)`
 
 Additionally, if the commit is related to translation, the type should be `trans`.

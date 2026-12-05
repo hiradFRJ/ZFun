@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Sétapálcák
   portable_crafter: Hordozható barkácsoló
   fortune_cookie: Szerencsesüti
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Kaktusz ruha
   gold_pan: Aranymosó
   magical_book_cover: Varázslatos könyvkötés
-  slimefun_metals: Új fémek
+  zentrixfun_metals: Új fémek
   ore_crusher: Érc duplázás
   bronze: Bronzkészítés
   alloys: Speciális ötvözetek
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: Automatizált Barkácsolás
   produce_collector: Autómatizált Fejés
   improved_generators: Fejlesztett Generátorok
-  ingredients_and_cheese: Slimefun Konyha
+  ingredients_and_cheese: ZentrixFun Konyha
   medium_tier_auto_enchanting: Gyors Automata Varázslás és Varázslat törlése
   portable_teleporter: Teleportálás bárhonnan
   farmer_talisman: A Farmer talizmánja

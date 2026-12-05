@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: 지팡이
   portable_crafter: 휴대용 조합대
   fortune_cookie: 포춘 쿠키
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: 선인장 갑옷
   gold_pan: 금 냄비(Gold Pan)
   magical_book_cover: 마법책 바인딩
-  slimefun_metals: 새로운 금속
+  zentrixfun_metals: 새로운 금속
   ore_crusher: 광석 더블링
   bronze: 청동 제작
   alloys: 고급 합금

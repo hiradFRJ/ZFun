@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Lopende stokken
   portable_crafter: Draagbare maker
   fortune_cookie: Fortuin Koekje
@@ -31,7 +31,7 @@ slimefun:
   cactus_armor: Cactus Pak
   gold_pan: Gouden Pan
   magical_book_cover: Magisch Boeken Verbinden
-  slimefun_metals: Nieuwe Metalen
+  zentrixfun_metals: Nieuwe Metalen
   ore_crusher: Erts verdubbelen
   bronze: Bronzen Creatie
   compressor_and_carbon: Koolstof creatie
@@ -150,5 +150,5 @@ slimefun:
   bee_armor: Bij Harnas
   produce_collector: Geautomatiseerd Melken
   improved_generators: Verbeterde Generatoren
-  ingredients_and_cheese: Slimefun keuken
+  ingredients_and_cheese: ZentrixFun keuken
   portable_teleporter: Teleportatie van Overal

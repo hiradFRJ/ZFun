@@ -1,7 +1,7 @@
-# 🧭 Slimefun United – Project Roadmap
+# 🧭 ZentrixFun United – Project Roadmap
 
-This document outlines the planned development direction for **Slimefun United**.  
-The goal is to provide a **stable**, **localized**, **modular**, and **future‑proof** continuation of Slimefun while avoiding breaking changes until Pylon becomes available.
+This document outlines the planned development direction for **ZentrixFun United**.
+The goal is to provide a **stable**, **localized**, **modular**, and **future‑proof** continuation of ZentrixFun while avoiding breaking changes until Pylon becomes available.
 
 This roadmap focuses on **stability**, **compatibility**, and **maintainability**.
 
@@ -15,7 +15,7 @@ This roadmap focuses on **stability**, **compatibility**, and **maintainability*
 - Provide optional migration paths for legacy servers.
 
 ## Tasks
-- Add YAML‑based storage support (matching original Slimefun behavior).
+- Add YAML‑based storage support (matching original ZentrixFun behavior).
 - Implement optional migration for old servers (manual trigger required).
 - Guarantee data integrity during migration (no item or machine loss).
 - Add cross‑storage migration (YAML → SQLite → MySQL, etc.) if missing.
@@ -41,7 +41,7 @@ A stable, predictable storage layer that server owners can trust.
 - Prepare the system for future packet‑based translation.
 
 ## Future Work
-- Packet‑based translation (similar to [SlimefunTranslation add-on](https://github.com/GuizhanCraft/SlimefunTranslation)):
+- Packet‑based translation (similar to [ZentrixFunTranslation add-on](https://github.com/GuizhanCraft/SlimefunTranslation)):
     - Dynamic item names/lore per player.
     - Language‑agnostic item trading.
     - No language stored in NBT.
@@ -76,7 +76,7 @@ A clean, modern localization system that supports English, Simplified Chinese, R
 - Add module dependency checks (e.g., “Module A requires Module B”).
 
 ## Outcome
-A flexible, modular Slimefun experience tailored to each server.
+A flexible, modular ZentrixFun experience tailored to each server.
 
 ---
 
@@ -109,8 +109,8 @@ A stable, non‑breaking compatibility layer that supports both Paper and Folia.
 - Avoid accidental reliance on internal classes.
 
 ## Tasks
-- Mark stable API classes with `@SlimefunAPI`.
-- Mark internal classes with `@SlimefunInternal`.
+- Mark stable API classes with `@ZentrixFunAPI`.
+- Mark internal classes with `@ZentrixFunInternal`.
 - Deprecate dangerous or legacy classes without removing them.
 - Document safe extension points for addons.
 
@@ -178,5 +178,5 @@ These will be revisited once the ecosystem stabilizes around Pylon.
 
 # Conclusion
 
-This roadmap focuses on **stability**, **localization**, **modularity**, and **compatibility** — the areas where Slimefun United needs the most care right now.  
+This roadmap focuses on **stability**, **localization**, **modularity**, and **compatibility** — the areas where ZentrixFun United needs the most care right now.
 Breaking changes are intentionally avoided until the release of Pylon, which will define the future architecture of the ecosystem.

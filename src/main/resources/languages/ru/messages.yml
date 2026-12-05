@@ -2,12 +2,12 @@
 commands:
   help: Вывести это меню помощи
   cheat: Войти в режим выдачи предметов
-  give: Выдать Slimefun предметы
-  guide: Получить руководство Slimefun
+  give: Выдать ZentrixFun предметы
+  guide: Получить руководство ZentrixFun
   teleporter: Просмотреть контрольные точки других игроков
   versions: Вывести список установленных дополнений
   search: Поиск предметов по заданному запросу
-  open_guide: Открыть руководство Slimefun
+  open_guide: Открыть руководство ZentrixFun
   stats: Вывести статистику игрока
   research:
     description: Выдать или сбросить исследования  игрока
@@ -24,7 +24,7 @@ commands:
     charge-success: Предмет заряжен!
     not-rechargeable: Этот предмет не может быть заряжен!
   timings:
-    description: Тайминги для Slimefun и его дополнения
+    description: Тайминги для ZentrixFun и его дополнения
     please-wait: '&eПожалуйста, подождите секунду… Результаты вот-вот будут!'
   debug:
     description: 'Запустить журнал отладки для разработчиков'
@@ -49,7 +49,7 @@ guide:
   tooltips:
     open-itemgroup: 'Нажмите, чтобы открыть'
     versions-notice: 'Это очень важно, когда Вы сообщаете об ошибках!'
-    wiki: 'Просмотреть этот предмет на официальной Slimefun Вики'
+    wiki: 'Просмотреть этот предмет на официальной ZentrixFun Вики'
     recipes:
       machine: 'Рецепты, доступные в этой машине'
       miner: 'Ресурсы, добываемые этим шахтёром'
@@ -63,7 +63,7 @@ guide:
     next: 'Следующая страница'
   back:
     title: 'Назад'
-    guide: 'Вернуться к руководству Slimefun'
+    guide: 'Вернуться к руководству ZentrixFun'
     settings: 'Вернуться к настройкам'
   languages:
     updated: '&aВаш язык успешно установлен на: &b%lang%'
@@ -73,19 +73,19 @@ guide:
     change: 'Нажмите для выбора нового языка'
     description:
       - '&7У Вас теперь есть возможность'
-      - '&7выбрать язык, на котором Slimefun'
+      - '&7выбрать язык, на котором ZentrixFun'
       - '&7будет отправлять сообщения.'
       - '&7Предметы пока не могут быть переведены.'
     translations:
       name: '&aЧего-то не хватает?'
       lore: 'Нажмите, чтобы добавить свой перевод'
   title:
-    main: 'Руководство Slimefun'
+    main: 'Руководство ZentrixFun'
     settings: 'Информация и настройки'
     languages: 'Выберите Ваш предпочитаемый язык'
-    credits: 'Авторы Slimefun4'
-    wiki: 'Slimefun4 Вики'
-    addons: 'Дополнения к Slimefun4'
+    credits: 'Авторы ZentrixFun4'
+    wiki: 'ZentrixFun4 Вики'
+    addons: 'Дополнения к ZentrixFun4'
     bugs: 'Отчёты об ошибках'
     source: 'Исходный код'
     versions: 'Установленные версии'
@@ -95,10 +95,10 @@ guide:
     profile-link: 'Нажмите, чтобы посетить GitHub профиль'
     open: 'Нажмите для просмотра списка авторов'
     description:
-      - '&7Slimefun — проект с открытым исходным кодом,'
+      - '&7ZentrixFun — проект с открытым исходным кодом,'
       - '&7и поддерживается большим сообществом хороших людей.'
       - '&7Свыше &e%contributors% &7людей работали над'
-      - '&7Slimefun за все эти долгие годы.'
+      - '&7ZentrixFun за все эти долгие годы.'
     roles:
       developer: '&6Разработчик'
       wiki: '&3Редактор Вики'
@@ -123,7 +123,7 @@ messages:
   disabled-item: '&4&lЭтот предмет был отключен! Где Вы вообще его взяли?'
   no-tome-yourself: '&cВы не можете использовать &4том обмена знаниями &cна себе…'
   multimeter: '&bНакопленное электричество: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Вы не можете торговать с пиглинами, используя Slimefun предметы'
+  piglin-barter: '&4Вы не можете торговать с пиглинами, используя ZentrixFun предметы'
   bee-suit-slow-fall: '&eПчелиные крылья помогут Вам спуститься на землю медленно и безопасно'
   multi-tool:
     mode-change: '&bРежим «%device%» изменён на: &9%mode%'
@@ -183,7 +183,7 @@ messages:
     anchor-set: '&aЯкорь успешно установлен:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Вы должны держать кирку для скалолазания в обеих руках!'
-    wrong-material: '&cВы не можете карабкаться по этой поверхности. Проверьте руководство Slimefun для большей информации!'
+    wrong-material: '&cВы не можете карабкаться по этой поверхности. Проверьте руководство ZentrixFun для большей информации!'
   fire-extinguish: '&7Вы погасили себя'
   cannot-place: '&cВы не можете поставить этот блок здесь!'
   no-pvp: '&cВы не можете вступать в PvP здесь!'
@@ -255,21 +255,21 @@ machines:
     no-permission: '&4У Вас нет прав, чтобы использовать промышленного шахтёра здесь!'
     finished: '&eВаш промышленный шахтёр закончил работу! Добыто руд: %ores%!'
 anvil:
-  not-working: '&4Вы не можете использовать Slimefun предметы в наковальне!'
-  mcmmo-salvaging: '&4Вы не можете разбирать Slimefun предметы!'
+  not-working: '&4Вы не можете использовать ZentrixFun предметы в наковальне!'
+  mcmmo-salvaging: '&4Вы не можете разбирать ZentrixFun предметы!'
 brewing_stand:
-  not-working: '&4Вы не можете использовать Slimefun предметы в варочной стойке!'
+  not-working: '&4Вы не можете использовать ZentrixFun предметы в варочной стойке!'
 cartography_table:
-  not-working: '&4Вы не можете использовать Slimefun предметы в столе картографа!'
+  not-working: '&4Вы не можете использовать ZentrixFun предметы в столе картографа!'
 villagers:
-  no-trading: '&4Вы не можете торговаться с крестьянами Slimefun предметами!'
+  no-trading: '&4Вы не можете торговаться с крестьянами ZentrixFun предметами!'
 backpack:
   already-open: '&cИзвините, этот рюкзак уже открыт в другом месте!'
   no-stack: '&cВы не можете складывать рюкзаки вместе'
 workbench:
-  not-enhanced: '&4Вы не можете использовать Slimefun предметы в  обычном верстаке'
+  not-enhanced: '&4Вы не можете использовать ZentrixFun предметы в  обычном верстаке'
 cauldron:
-  no-discoloring: '&4Вы не можете сбросить цвет Slimefun брони'
+  no-discoloring: '&4Вы не можете сбросить цвет ZentrixFun брони'
 gps:
   deathpoint: '&4Точка смерти &7%date%'
   waypoint:

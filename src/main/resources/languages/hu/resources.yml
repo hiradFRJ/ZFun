@@ -6,12 +6,12 @@ tooltips:
   unit: egység
   units: egység
 resources:
-  slimefun:
+  zentrixfun:
     oil: Olaj
     nether_ice: Nether jég
     salt: Só
     uranium: Uránium
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Vasérctömb
     gold_ore_chunk: Aranyérc-tömb
     copper_ore_chunk: Rézérctömb

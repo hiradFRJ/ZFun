@@ -2,12 +2,12 @@
 commands:
   help: Visar denna hjälpskärm
   cheat: Tillåter dig att fuska fram Föremål
-  give: Ge någon Slimefun-föremål
-  guide: Ger dig själv en Slimefun-handbok
+  give: Ge någon ZentrixFun-föremål
+  guide: Ger dig själv en ZentrixFun-handbok
   teleporter: Se andra spelares vägpunkter
   versions: Lisa alla installerade tillägg
   search: Söker i din handbok efter en sökterm
-  open_guide: Öppnar Slimefun-handboken utan att använda bokföremålet
+  open_guide: Öppnar ZentrixFun-handboken utan att använda bokföremålet
   stats: Visar spelarstatistik
   research:
     description: Låser upp/återställer en spelares forskningar
@@ -33,7 +33,7 @@ guide:
   tooltips:
     open-itemgroup: 'Klicka här för att öppna'
     versions-notice: 'Dessa är väldigt viktiga när det kommer till att rapportera buggar!'
-    wiki: 'Visar detta föremål på den Officiella Slimefun Wikin'
+    wiki: 'Visar detta föremål på den Officiella ZentrixFun Wikin'
     recipes:
       machine: 'Recept gjorda i denna maskin'
       miner: 'Resurser du kan få med denna Gruvarbetare'
@@ -47,7 +47,7 @@ guide:
     next: 'Nästa sida'
   back:
     title: 'Gå Tillbaka'
-    guide: 'Gå tillbaka till Slimefun Guiden'
+    guide: 'Gå tillbaka till ZentrixFun Guiden'
     settings: 'Gå tillbaka till Inställningar'
   languages:
     updated: '&aDitt språk är nu inställt på: &b%lang%'
@@ -59,12 +59,12 @@ guide:
       name: '&aIs något som saknas?'
       lore: 'Klicka här för att lägga till din egen översättning'
   title:
-    main: 'Slimefun-handbok'
+    main: 'ZentrixFun-handbok'
     settings: 'Inställningar & Info'
     languages: 'Välj ditt föredragna språk'
-    credits: 'Slimefun4-medhjälpare'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Tilläg till Slimefun4'
+    credits: 'ZentrixFun4-medhjälpare'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'Tilläg till ZentrixFun4'
     bugs: 'Bugg Rapporter'
     source: 'Källkoden'
     versions: 'Installerade versioner'
@@ -179,12 +179,12 @@ machines:
   CARGO_NODES:
     must-be-placed: '&4Måste placeras ovanpå en kista eller maskin!'
 anvil:
-  not-working: '&4Du kan inte använda Slimefun Föremål i ett städ!'
+  not-working: '&4Du kan inte använda ZentrixFun Föremål i ett städ!'
 backpack:
   already-open: '&cDenna Ryggsäck är redan öppen på något annat ställe!'
   no-stack: '&cDu kan inte stacka Ryggsäckar'
 workbench:
-  not-enhanced: '&4Du kan inte använda Slimefun Föremål i en vanlig arbetsbänk'
+  not-enhanced: '&4Du kan inte använda ZentrixFun Föremål i en vanlig arbetsbänk'
 gps:
   deathpoint: '&4Dödsplats&7%date%'
   waypoint:

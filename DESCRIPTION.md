@@ -1,12 +1,12 @@
-# Slimefun United
-A modern, organised, community‑driven continuation of the Slimefun legacy — with full localisation support (WIP), active development, and compatibility with old saves.  
+# ZentrixFun United
+A modern, organised, community‑driven continuation of the ZentrixFun legacy — with full localisation support (WIP), active development, and compatibility with old saves.
 ✨ *Magic, technology, automation, reactors, factories… all in one plugin.*
 
 ---
 
-## 🧪 What is Slimefun United?
+## 🧪 What is ZentrixFun United?
 
-Slimefun United brings together the best features from the original Slimefun and its most popular forks, combining them into a single, actively maintained project.  
+ZentrixFun United brings together the best features from the original ZentrixFun and its most popular forks, combining them into a single, actively maintained project.
 It offers a **modded‑like experience** on an **unmodded Minecraft server**, adding:
 
 - ⚡ Energy networks
@@ -20,22 +20,22 @@ It offers a **modded‑like experience** on an **unmodded Minecraft server**, ad
 
 Compatible with worlds previously using:
 
-- The original Slimefun 4
+- The original ZentrixFun 4
 - Gugu Project’s fork
 - Other community forks (on request)
 
-Slimefun has existed since **2013**, with **500+ items** and **hundreds of contributors**. Slimefun United continues that legacy with modern standards, frequent updates, and a welcoming community.
+ZentrixFun has existed since **2013**, with **500+ items** and **hundreds of contributors**. ZentrixFun United continues that legacy with modern standards, frequent updates, and a welcoming community.
 
 ---
 
 ## 🚀 Release channels
 
 ### Stable releases
-For production servers.  
+For production servers.
 ✔️ Safe ✔️ Tested ✔️ Recommended
 
 ### Development (alpha) builds
-For testers and early adopters.  
+For testers and early adopters.
 ⚠️ Not recommended for production
 
 ---
@@ -55,7 +55,7 @@ You can check for older versions on [Modrinth](https://modrinth.com/plugin/slime
 
 | Server Software                         | Supported?                                                          |
 |-----------------------------------------|---------------------------------------------------------------------|
-| Spigot                                  | ❌ ([use original Slimefun!](https://github.com/Slimefun/Slimefun4)) |
+| Spigot                                  | ❌ ([use original ZentrixFun!](https://github.com/Slimefun/Slimefun4)) |
 | Paper                                   | ✅                                                                   |
 | Purpur                                  | ✅                                                                   |
 | Folia                                   | ❌ (planned 👀)                                                      |
@@ -70,7 +70,7 @@ Most forks of Paper should be compatible.
 
 ## 🧩 Addons & Ecosystem
 
-Slimefun has a massive add-on ecosystem maintained by the community.
+ZentrixFun has a massive add-on ecosystem maintained by the community.
 
 Browse addons [here](https://github.com/Slimefun/Slimefun4/wiki/Addons)!
 
@@ -78,7 +78,7 @@ Browse addons [here](https://github.com/Slimefun/Slimefun4/wiki/Addons)!
 
 ## 🖼 Screenshots
 
-So, what does Slimefun United look like?<br>
+So, what does ZentrixFun United look like?<br>
 We asked some people from our [Discord server](#discord) to send us some screenshots:
 
 |                                    Reactors and Energy                                    |                                Amazing Automation Factory                                 |                                     Magic Laboratory                                      |
@@ -98,7 +98,7 @@ Join [our Discord server](https://discord.gg/C8M6nPyDu6) for help, updates, and 
 
 ## 📚 Wiki
 
-Slimefun United has a (detailed and frequently maintained - *ahem*) Wiki for new players,
+ZentrixFun United has a (detailed and frequently maintained - *ahem*) Wiki for new players,
 and you can also consider contributing to the Wiki.
 
 - [Old official Wiki](https://github.com/Slimefun/Slimefun4/wiki)
@@ -106,21 +106,21 @@ and you can also consider contributing to the Wiki.
 
 #### ⭐ Useful Documentation
 
-* [What is Slimefun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
-* [How to install Slimefun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
-* [Slimefun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
-* [Slimefun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
+* [What is ZentrixFun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
+* [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
+* [ZentrixFun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
+* [ZentrixFun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
 * [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
 * [FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
 * [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
 * [Help us expand the Wiki!](https://github.com/Slimefun/Slimefun4/wiki/Expanding-the-Wiki)
-* [Help us translate Slimefun!](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun)
+* [Help us translate ZentrixFun!](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun)
 
 ---
 
 ## 🤝 Contributing
 
-Slimefun United is open‑source under **GPLv3**.
+ZentrixFun United is open‑source under **GPLv3**.
 
 We welcome all:
 - Pull requests
@@ -135,21 +135,21 @@ Your contributions keep the project alive ❤️
 
 ## ⚠️ Telemetry & Auto‑Updates
 
-Slimefun United uses:
+ZentrixFun United uses:
 
 - GitHub API for update checks
 - bStats for anonymous usage statistics
 - Optional internal analytics (fully anonymous)
 
-All telemetry can be disabled in the config.  
+All telemetry can be disabled in the config.
 No personal data is collected.
 
 ---
 
 ## 💚 Credits
 
-- Many thanks to [TheBusyBiscuit](https://github.com/TheBusyBiscuit) and **countless contributors** and an **amazing community**, which made original Slimefun possible!
-- [Slimefun Gugu Project](https://github.com/SlimefunGuguProject) for many new features, bug fixes and updates
+- Many thanks to [TheBusyBiscuit](https://github.com/TheBusyBiscuit) and **countless contributors** and an **amazing community**, which made original ZentrixFun possible!
+- [ZentrixFun Gugu Project](https://github.com/SlimefunGuguProject) for many new features, bug fixes and updates
 - [neokini](https://github.com/neokoni) for [Craft233MC's Folia-oriented fork](https://github.com/Craft233MC/Slimefun4)
-- [SaanPrasanna](https://github.com/SaanPrasanna) for [his translation](https://github.com/SaanPrasanna/Slimefun4) of Gugu Project's Slimefun fork
-- [TheoDoR](https://github.com/imTheoDoR) for his Slimefun Lab and some bug fixes and updates
+- [SaanPrasanna](https://github.com/SaanPrasanna) for [his translation](https://github.com/SaanPrasanna/Slimefun4) of Gugu Project's ZentrixFun fork
+- [TheoDoR](https://github.com/imTheoDoR) for his ZentrixFun Lab and some bug fixes and updates

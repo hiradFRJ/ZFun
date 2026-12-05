@@ -2,17 +2,17 @@
 commands:
   help: Laat het hulpmenu zien
   cheat: Geeft je toestemming om gratis spullen in het spel te brengen
-  give: Geef iemand een aantal Slimefun spullen
-  guide: Geef jezelf een Slimefun Handboek
+  give: Geef iemand een aantal ZentrixFun spullen
+  guide: Geef jezelf een ZentrixFun Handboek
   teleporter: Bekijk de opgeslagen locaties van andere spelers
   versions: Laat een lijst met alle geïnstalleerde uitbreidingen zien
-  search: Doorzoek de Slimefun handleiding voor een bepaald trefwoord
-  open_guide: Open de Slimefun handleiding zonder gebruik te maken van het Slimefun boek
+  search: Doorzoek de ZentrixFun handleiding voor een bepaald trefwoord
+  open_guide: Open de ZentrixFun handleiding zonder gebruik te maken van het ZentrixFun boek
   stats: Laat een aantal statistieken van een speler zien
   research:
-    description: Ontgrendel of herstart Slimefun kennissen van een speler
-    reset: '&cJe hebt %player%''s Slimefun kennis herstart'
-    reset-target: '&cJe Slimefun kennis is herstart'
+    description: Ontgrendel of herstart ZentrixFun kennissen van een speler
+    reset: '&cJe hebt %player%''s ZentrixFun kennis herstart'
+    reset-target: '&cJe ZentrixFun kennis is herstart'
   backpack:
     description: Krijg een kopie van een al bestaande rugzak
     invalid-id: '&4Het id moet een positieve nummer zijn!'
@@ -24,7 +24,7 @@ commands:
     charge-success: Item is opgeladen!
     not-rechargeable: Dit item kan niet opgeladen worden!
   timings:
-    description: Tijden voor Slimefun en de toevoeging
+    description: Tijden voor ZentrixFun en de toevoeging
     please-wait: '&eWacht eventjes... De resultaten komen er aan!'
     verbose-player: '&4De Verbose flag kan niet gebruikt worden door een Player!'
     unknown-flag: '&4Onbekende flag: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Klik om te openen'
     versions-notice: 'Deze zijn erg belangrijk voor het rapporteren van fouten!'
-    wiki: 'Bekijk dit voorwerp op de officiële Slimefun Wiki'
+    wiki: 'Bekijk dit voorwerp op de officiële ZentrixFun Wiki'
     recipes:
       machine: 'Recepten gemaakt in deze Machine'
       miner: 'Grondstoffen die je met deze Miner kunt verkrijgen'
@@ -59,13 +59,13 @@ guide:
       gold-pan: 'Grondstoffen die je kunt verkrijgen'
       climbing-pick: 'Oppervlakken die je kunt beklimmen'
   cheat:
-    no-multiblocks: '&4Je kan geen Slimefun machines in het spel brengen, je moet ze bouwen zoals aangegeven.'
+    no-multiblocks: '&4Je kan geen ZentrixFun machines in het spel brengen, je moet ze bouwen zoals aangegeven.'
   pages:
     previous: 'Vorige bladzijde'
     next: 'Volgende bladzijde'
   back:
     title: 'Terug'
-    guide: 'Ga terug naar de Slimefun Handleiding'
+    guide: 'Ga terug naar de ZentrixFun Handleiding'
     settings: 'Ga terug naar Instellingen'
   languages:
     updated: '&aJe taal instelling is succesvol veranderd naar: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Klik om een nieuwe taal te kiezen'
     description:
       - '&7Je hebt nu de mogelijkheid om de taal'
-      - '&7van Slimefun te veranderen'
+      - '&7van ZentrixFun te veranderen'
       - '&7aan jou wordt vertoond. Items'
       - '&7kunnen momenteel niet vertaald worden.'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7wanneer een item onderzocht wordt.'
         click: '&eKlik om je leer animatie aan te zetten'
   title:
-    main: 'Slimefun Handboek'
+    main: 'ZentrixFun Handboek'
     settings: 'Instellingen & Informatie'
     languages: 'Kies een taal bij voorkeur'
-    credits: 'Slimefun4 Bijdragers'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Uitbreidingen voor Slimefun4'
+    credits: 'ZentrixFun4 Bijdragers'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'Uitbreidingen voor ZentrixFun4'
     bugs: 'Fouten rapporteren'
     source: 'Bron Code'
     versions: 'Geïnstalleerde versies'
@@ -115,7 +115,7 @@ guide:
     profile-link: 'Klik om hun profielen op Github te bezoeken'
     open: 'Klik om onze bijdragers te zien'
     description:
-      - '&7Slimefun is een open-source project'
+      - '&7ZentrixFun is een open-source project'
       - '&7en wordt in stand gehouden door een grote gemeenschap van mensen.'
       - '&7Meer dan &e%contributors% &7mensen hebben hieraan'
       - '&7al deze jaren gewerkt.'
@@ -125,7 +125,7 @@ guide:
       resourcepack: '&cGrafische bundel Ontwikkelaar'
       translator: '&9Vertaler'
 messages:
-  not-researched: '&4Je hebt niet genoeg Slimefun kennis om dit te begrijpen. &cJe moet het &f"%item%&f" ontgrendelen'
+  not-researched: '&4Je hebt niet genoeg ZentrixFun kennis om dit te begrijpen. &cJe moet het &f"%item%&f" ontgrendelen'
   not-enough-xp: '&4Je hebt niet genoeg XP om dit te ontgrendelen'
   unlocked: '&bJe hebt &7"%research%" ontgrendeld'
   only-players: '&4Dit commando is alleen voor spelers'
@@ -137,16 +137,16 @@ messages:
   invalid-amount: '&4%amount% &cis geen geldige hoeveelheid: het moet meer zijn dan 0!'
   given-item: '&bJe hebt &a%amount% keer &7"%item%&7" ontvangen'
   give-item: '&bJe hebt %player% &a%amount% keer &7"%item%&7" gegeven'
-  invalid-research: '&4%research% &cis geen geldig Slimefun onderzoek'
+  invalid-research: '&4%research% &cis geen geldig ZentrixFun onderzoek'
   give-research: '&bJe hebt %player% de kennis over &7"%research%&7" gegeven'
   hungry: '&cJe hebt teveel honger om zoiets te doen!'
   disabled-in-world: '&4&lDit voorwerp is uitgeschakeld in deze wereld'
   disabled-item: '&4&lDit voorwerp is uitgeschakeld! Hoe heb je dat ooit verkregen?!'
   no-tome-yourself: '&cJe kan deze &4Tome of Knowledge &con niet op jezelf gebruiken...'
   multimeter: '&bOpgeslagen energie: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Je kunt geen Slimefun spullen met piglins ruilen'
+  piglin-barter: '&4Je kunt geen ZentrixFun spullen met piglins ruilen'
   bee-suit-slow-fall: '&eJe Bee Wings zullen je helpen om weer veilig op de grond te komen'
-  deprecated-item: '&4Dit item is verouderd en zal binnenkort uit Slimefun worden verwijderd.'
+  deprecated-item: '&4Dit item is verouderd en zal binnenkort uit ZentrixFun worden verwijderd.'
   multi-tool:
     mode-change: '&b%device% mode veranderd naar: &9%mode%'
     not-shears: '&cEen Mutli Tool kan niet gebruikt worden als een schaar!'
@@ -207,7 +207,7 @@ messages:
     anchor-set: '&aHet is gelukt om het anker in te stellen:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Je moet een klim-pickaxe in bijde handen hebben om hem te gebruiken!'
-    wrong-material: '&cJe kunt dit oppervlak niet beklimmen. Check je Slimefun Guide voor meer info!'
+    wrong-material: '&cJe kunt dit oppervlak niet beklimmen. Check je ZentrixFun Guide voor meer info!'
   fire-extinguish: '&7Je hebt jezelf geblust! ...'
   cannot-place: '&cJe kan dat blok daar niet plaatsen!'
   no-pvp: '&cJe kan hier geen pvp aan gaan!'
@@ -282,23 +282,23 @@ machines:
     no-permission: '&4Het lijkt er op dat je geen permissie hebt om een Industrial Miner hier te laten werken!'
     finished: '&eJe Industrial Miner is klaar! Het heeft in totaal %ores% grondstof(fen)! '
 anvil:
-  not-working: '&4Je kan geen Slimefun voorwerpen gebruiken in een aambeeld!'
-  mcmmo-salvaging: '&4Je kunt geen Slimefun items afbreken!'
+  not-working: '&4Je kan geen ZentrixFun voorwerpen gebruiken in een aambeeld!'
+  mcmmo-salvaging: '&4Je kunt geen ZentrixFun items afbreken!'
 brewing_stand:
-  not-working: '&4Je kunt geen Slimefun spullen in een brouwstandaard doen!'
+  not-working: '&4Je kunt geen ZentrixFun spullen in een brouwstandaard doen!'
 cartography_table:
-  not-working: '&4Je kunt Slimefun items niet in een cartografie tafel gebruiken!'
+  not-working: '&4Je kunt ZentrixFun items niet in een cartografie tafel gebruiken!'
 smithing_table:
-  not-working: '&4Je kunt geen Slimefun voorwerp gebruiken als een smeedmateriaal!'
+  not-working: '&4Je kunt geen ZentrixFun voorwerp gebruiken als een smeedmateriaal!'
 villagers:
-  no-trading: '&4Je kunt geen Slimefun spullen met villagers ruilen!'
+  no-trading: '&4Je kunt geen ZentrixFun spullen met villagers ruilen!'
 backpack:
   already-open: '&cSorry, deze rugzak is al ergens anders geopend!'
   no-stack: '&cJe kan geen rugzakken stapelen'
 workbench:
-  not-enhanced: '&4Je kan geen Slimefun voorwerpen in een normale werkbank gebruiken'
+  not-enhanced: '&4Je kan geen ZentrixFun voorwerpen in een normale werkbank gebruiken'
 cauldron:
-  no-discoloring: '&4Je kunt de kleur van Slimefun Bescherming niet er af halen'
+  no-discoloring: '&4Je kunt de kleur van ZentrixFun Bescherming niet er af halen'
 gps:
   deathpoint: '&4Dode locatie &7%date%'
   waypoint:

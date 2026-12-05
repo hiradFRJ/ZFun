@@ -6,12 +6,12 @@ tooltips:
   unit: Đơn Vị
   units: Các Đơn Vị
 resources:
-  slimefun:
+  zentrixfun:
     oil: Dầu
     nether_ice: Băng Âm Phủ
     salt: Muối
     uranium: Uranium ( Urani,U:Atom=92 )
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Mảng Quặng Sắt
     gold_ore_chunk: Mảng Quặng Vàng
     copper_ore_chunk: Mảng Quặng Đồng

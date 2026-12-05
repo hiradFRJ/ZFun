@@ -6,14 +6,14 @@ tooltips:
   unit: יחידה
   units: יחידות
 resources:
-  slimefun:
+  zentrixfun:
     oil: שמן
     nether_ice: 'קרח גיהינום
 
 '
     salt: מלח
     uranium: אורניום
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: נתח עפרת ברזל
     gold_ore_chunk: נתח עפרת זהב
     copper_ore_chunk: נתח עפרת נחושת

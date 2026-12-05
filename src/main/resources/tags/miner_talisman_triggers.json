@@ -1,6 +1,6 @@
 {
 	"values" : [
-		"#slimefun:ores",
+		"#zentrixfun:ores",
 		{
 			"id" : "minecraft:gilded_blackstone",
 			"required" : false

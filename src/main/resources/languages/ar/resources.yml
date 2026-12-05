@@ -6,12 +6,12 @@ tooltips:
   unit: وحدة
   units: وحدات
 resources:
-  slimefun:
+  zentrixfun:
     oil: نفط
     nether_ice: جليد جهنمي
     salt: ملح
     uranium: يورانيوم
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: قسم ركاز حديد
     gold_ore_chunk: قسم ركاز ذهب
     copper_ore_chunk: قسم ركاز نحاس

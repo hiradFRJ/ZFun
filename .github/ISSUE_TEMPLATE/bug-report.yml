@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report issues and bugs encountered while using Slimefun United
+description: Report issues and bugs encountered while using ZentrixFun United
 labels:
   - "🐞 Bug"
   - "🎯 Needs testing"
@@ -8,14 +8,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## 👋 Welcome to the Slimefun United Bug Tracker!
+        ## 👋 Welcome to the ZentrixFun United Bug Tracker!
         If you need any help to identify the problem, visit our [Discord server](https://discord.gg/C8M6nPyDu6) and see if others experience a similar issue.
 
         Before submitting feedback, please make sure:
         - You have taken a look at our [troubleshooting guide](https://github.com/Slimefun/Slimefun4/wiki/How-to-report-bugs)
         - You have checked whether the [latest version](https://modrinth.com/plugin/slimefun-united/versions) has already fixed the issue you encountered
         - You have searched existing [issues](https://github.com/Slimefun-United/Slimefun-United/issues) to see if a similar problem has been reported
-        
+
         If your feedback is unclear or does not follow the template, it will be closed immediately.
         <br /><strong><i>Fields marked with an asterisk (*) are required.</i></strong>
         <br />
@@ -26,13 +26,13 @@ body:
       label: '❗ Checklist'
       description: Please go through this checklist before creating the issue.
       options:
-        - label: I am using Slimefun United and did not modify the jar.
+        - label: I am using ZentrixFun United and did not modify the jar.
           required: true
         - label: I downloaded the official version from a trusted source.
           required: true
-        - label: I am using an up to date release or alpha (dev) version of Slimefun United.
+        - label: I am using an up to date release or alpha (dev) version of ZentrixFun United.
           required: true
-        - label: I am aware that issues related to Slimefun addons need to be reported on their bug trackers and not here.
+        - label: I am aware that issues related to ZentrixFun addons need to be reported on their bug trackers and not here.
           required: true
         - label: I searched for similar open issues and could not find an existing bug report on this.
           required: true
@@ -81,7 +81,7 @@ body:
       description: |
         Please select the software your server is running on, such as `Paper`.
         Note: Wo do **not** support hybrid servers
-        (e.g. ArcLight, Mohist that support both plugins and mods). 
+        (e.g. ArcLight, Mohist that support both plugins and mods).
         Please resolve such issues on your own or report them to the creators of such server software.
       options:
         - Paper
@@ -120,7 +120,7 @@ body:
     attributes:
       label: '📜 Server Log'
       description: |
-        Take a look at your server log and upload any error messages from Slimefun to a pasting site (e.g. [Pastebin](https://pastebin.com/)).
+        Take a look at your server log and upload any error messages from ZentrixFun to a pasting site (e.g. [Pastebin](https://pastebin.com/)).
         If you are unsure about it, post your full log, you can find it under /logs/latest.log
       placeholder: https://pastebin.com/...
 
@@ -129,7 +129,7 @@ body:
     attributes:
       label: '📂 `/error-reports/` folder'
       description: |
-        Check the folder `/plugins/Slimefun/error-reports/` and upload any files inside that folder to a pasting site (e.g. [Pastebin](https://pastebin.com/)).
+        Check the folder `/plugins/ZentrixFun/error-reports/` and upload any files inside that folder to a pasting site (e.g. [Pastebin](https://pastebin.com/)).
       placeholder: https://pastebin.com/...
 
   - type: dropdown
@@ -157,14 +157,14 @@ body:
       required: true
 
   - type: textarea
-    id: slimefun-version
+    id: zentrixfun-version
     attributes:
-      label: '⭐ Slimefun version'
+      label: '⭐ ZentrixFun version'
       description: |
         **"latest" is not a version number, we need the exact version.**
-        We recommend running "/sf versions" and uploading a screenshot of that.
+        We recommend running "/zf versions" and uploading a screenshot of that.
         Make sure that the screenshot covers the entire output of that command.
-      placeholder: Slimefun 4.10
+      placeholder: ZentrixFun 4.10
     validations:
       required: true
 

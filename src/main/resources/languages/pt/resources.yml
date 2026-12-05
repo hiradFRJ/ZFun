@@ -6,12 +6,12 @@ tooltips:
   unit: Unidade
   units: Unidades
 resources:
-  slimefun:
+  zentrixfun:
     oil: Óleo
     nether_ice: Gelo do Nether
     salt: Sal
     uranium: 'Urânio '
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Pedaço de Minério de Ferro
     gold_ore_chunk: Pedaço de Minério de Ouro
     copper_ore_chunk: Pedaço de Minério de Cobre

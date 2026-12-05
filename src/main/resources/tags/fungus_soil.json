@@ -1,6 +1,6 @@
 {
     "values" : [
-        "#slimefun:dirt_variants",
+        "#zentrixfun:dirt_variants",
         {
             "id" : "minecraft:soul_soil",
             "required" : false

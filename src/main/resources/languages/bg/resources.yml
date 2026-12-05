@@ -6,12 +6,12 @@ tooltips:
   unit: Единица
   units: Единици
 resources:
-  slimefun:
+  zentrixfun:
     oil: Масло
     nether_ice: Лед от Недъра
     salt: Сол
     uranium: Уран
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Чънк с Желязна Руда
     gold_ore_chunk: Чънк със Златна Руда
     copper_ore_chunk: Чънк с Медна Руда

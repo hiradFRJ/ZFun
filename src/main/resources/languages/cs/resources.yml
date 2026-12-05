@@ -1,11 +1,11 @@
 ---
 resources:
-  slimefun:
+  zentrixfun:
     oil: Olej
     salt: Sůl
     uranium: Uran
     nether_ice: Nether led
-  slimefunorechunks:
+  zentrixfunorechunks:
     aluminum_ore_chunk: Kus hliníkové rudy
     cobalt_ore_chunk: Kus kobaltové rudy
     copper_ore_chunk: Kus měděné rudy

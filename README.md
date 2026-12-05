@@ -10,38 +10,38 @@
 
 > [!IMPORTANT]
 > **ZentrixFun 1.0.0** targets **Minecraft Java Edition 26.3**, **Paper API 26.3**, and **Java 25+**.
-> This is a continuation fork of Slimefun United. Legacy API package names, item identifiers, command names, and permission nodes are intentionally retained for Addon compatibility.
-> The plugin provides the old `Slimefun` dependency/lookup name. On first startup, `plugins/Slimefun` is moved to `plugins/ZentrixFun` only when the new folder is empty. Back up your server before upgrading.
+> This is a continuation fork of ZentrixFun United. The Java API now uses the io.github.zentrixfun.zfun namespace. Existing Addons must be updated and recompiled against the ZentrixFun API.
+> The plugin provides the old `ZentrixFun` dependency/lookup name. On first startup, `plugins/ZentrixFun` is moved to `plugins/ZentrixFun` only when the new folder is empty. Back up your server before upgrading.
 > Addon binary compatibility still needs validation against each Addon and is not certified as complete.
 
-A modern and organised continuation of Slimefun's legacy with community translations and legacy Addon support.
+A modern and organised continuation of ZentrixFun's legacy with community translations and the renamed ZentrixFun API; existing Addons require updates.
 
 ZentrixFun is a plugin that aims to provide a modding-like experience. It offers everything you can imagine, from jetpacks to magic altars!
 
-Slimefun allows every player to decide whether to develop in magic or technology.
+ZentrixFun allows every player to decide whether to develop in magic or technology.
 From wands to nuclear reactors, we have it all.
 In addition, we also have magic altars, energy networks, and even item transportation systems.
 
 This project started in 2013 and is still evolving today.
 It has grown from a small independent plugin to a community with thousands of participants and hundreds of contributors.
-Currently, Slimefun has added more than **500 new items/crafting recipes**
-([Learn about the history of Slimefun](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)).
+Currently, ZentrixFun has added more than **500 new items/crafting recipes**
+([Learn about the history of ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)).
 
-At the same time, Slimefun also has a wide variety of addon plugins to choose from!<br>
+At the same time, ZentrixFun also has a wide variety of addon plugins to choose from!<br>
 Check out the [Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons) to find the addons you want!
 
-Download [SlimeGlue](https://github.com/Xzavier0722/SlimeGlue/) to ensure compatibility between Slimefun United and other protection plugins
+Download [SlimeGlue](https://github.com/Xzavier0722/SlimeGlue/) to ensure compatibility between ZentrixFun United and other protection plugins
 
 ### :information_source: About this project
 
-ZentrixFun continues the open-source Slimefun lineage. This fork is focused on bringing all the best of the inherited Slimefun forks and the official, discontinued version together,
+ZentrixFun continues the open-source ZentrixFun lineage. This fork is focused on bringing all the best of the inherited ZentrixFun forks and the official, discontinued version together,
 while also offering **full localisation support**, simple release cycle, frequent updates, bug fixes and much more.
 
-This project treats the following Slimefun forks as its upstreams:
-- [Slimefun Gugu Project](https://github.com/SlimefunGuguProject/Slimefun4)
+This project treats the following ZentrixFun forks as its upstreams:
+- [ZentrixFun Gugu Project](https://github.com/SlimefunGuguProject/Slimefun4)
 - [Craft233MC's Folia-oriented fork](https://github.com/Craft233MC/Slimefun4)
 - [SaanPrasanna's fork](https://github.com/SaanPrasanna/Slimefun4)
-- Slimefun Lab's fork - repo not available anymore, but you can check out [our archive](https://github.com/Slimefun-United/Slimefun-United/tree/archive/sf-lab)
+- ZentrixFun Lab's fork - repo not available anymore, but you can check out [our archive](https://github.com/Slimefun-United/Slimefun-United/tree/archive/sf-lab)
 
 **Note:** Please report issues specific to this project here in the [issues tab](https://github.com/hiradFRJ/ZFun/issues).
 
@@ -52,7 +52,7 @@ The full development roadmap, including storage migration, localization, and mod
 
 ### :world_map: Navigation
 
-* **[Download Slimefun United](#floppy_disk-downloading-slimefun-united)**
+* **[Download ZentrixFun United](#floppy_disk-downloading-zentrixfun)**
 * **[Compatibility](#electric_plug-compatibility)**
 * **[Discord Server](#our-discord-server)**
 * **[Bug Reports](https://github.com/hiradFRJ/ZFun/issues)**
@@ -61,9 +61,9 @@ The full development roadmap, including storage migration, localization, and mod
 
 ---
 
-## :floppy_disk: Downloading Slimefun United
+## :floppy_disk: Downloading ZentrixFun United
 
-(See also: [How to install Slimefun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun))
+(See also: [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun))
 
 Here are the differences between the two types of versions:
 
@@ -98,16 +98,16 @@ More download platforms may be added in the future. You can also request one.
 
 ## :electric_plug: Compatibility
 
-Slimefun United is designed to support old saves, which previously used official Slimefun builds (master/dev/experimental branches)
-and Gugu Project's fork of Slimefun.
+ZentrixFun United is designed to support old saves, which previously used official ZentrixFun builds (master/dev/experimental branches)
+and Gugu Project's fork of ZentrixFun.
 
-You can also request compatibility with saves, which used other forks of Slimefun.
+You can also request compatibility with saves, which used other forks of ZentrixFun.
 
 ### :file_cabinet: Compatible server software
 
 | Name                                    | Is compatible?                                                        |
 |-----------------------------------------|-----------------------------------------------------------------------|
-| Spigot                                  | :x: ([use original Slimefun!](https://github.com/Slimefun/Slimefun4)) |
+| Spigot                                  | :x: ([use original ZentrixFun!](https://github.com/Slimefun/Slimefun4)) |
 | Paper                                   | :heavy_check_mark:                                                    |
 | Purpur                                  | :heavy_check_mark:                                                    |
 | Folia                                   | :x: (planned :eyes:)                                                  |
@@ -116,7 +116,7 @@ You can also request compatibility with saves, which used other forks of Slimefu
 | Hybrid servers (Arclight, Mohist, etc.) | :x:                                                                   |
 | Fabric / Forge / NeoForge               | :x: (it's not a mod!)                                                 |
 
-Most forks of Paper should be compatible with Slimefun United.
+Most forks of Paper should be compatible with ZentrixFun United.
 
 ---
 
@@ -126,13 +126,13 @@ Most forks of Paper should be compatible with Slimefun United.
 :warning: This section still hasn't been updated! Some pieces of information may be outdated or incorrect!
 
 <details>
-<summary>How to add Slimefun United as a dependency?</summary>
+<summary>How to add ZentrixFun United as a dependency?</summary>
 
-Dough United can easily be included in Gradle ([Groove](#adding-slimefun-united-via-gradle-groovy) and [Kotlin](#adding-slimefun-united-via-gradle-kotlin)) and [Maven](#adding-slimefun-united-via-maven) using Maven Central or JitPack.
+Dough United can easily be included in Gradle ([Groove](#adding-zentrixfun-via-gradle-groovy) and [Kotlin](#adding-zentrixfun-via-gradle-kotlin)) and [Maven](#adding-zentrixfun-via-maven) using Maven Central or JitPack.
 
-### Adding Slimefun United via Gradle (Groovy)
+### Adding ZentrixFun United via Gradle (Groovy)
 
-Simply replace `[SF VERSION]` with the most up-to-date version of Slimefun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -143,13 +143,13 @@ repositories {
 }
 
 dependencies {
-   implementation 'com.github.Slimefun-United.Slimefun-United:slimefun-united:[SF VERSION]'
+   implementation 'com.github.ZentrixFun-United.ZentrixFun-United:zentrixfun:[ZF VERSION]'
 }
 ```
 
-### Adding Slimefun United via Gradle (Kotlin)
+### Adding ZentrixFun United via Gradle (Kotlin)
 
-Simply replace `[SF VERSION]` with the most up-to-date version of Slimefun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -160,13 +160,13 @@ repositories {
 }
 
 dependencies {
-   implementation("com.github.Slimefun-United.Slimefun-United:slimefun-united:[SF VERSION]")
+   implementation("com.github.ZentrixFun-United.ZentrixFun-United:zentrixfun:[ZF VERSION]")
 }
 ```
 
-### Adding Slimefun United via Maven
+### Adding ZentrixFun United via Maven
 
-Simply replace `[SF VERSION]` with the most up-to-date version of Slimefun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -181,9 +181,9 @@ Simply replace `[SF VERSION]` with the most up-to-date version of Slimefun Unite
 
 <dependencies>
   <dependency>
-    <groupId>com.github.Slimefun-United.Slimefun-United</groupId>
-    <artifactId>slimefun-united</artifactId>
-    <version>[SF VERSION]</version>
+    <groupId>com.github.ZentrixFun-United.ZentrixFun-United</groupId>
+    <artifactId>zentrixfun</artifactId>
+    <version>[ZF VERSION]</version>
     <scope>compile</scope>
   </dependency>
 </dependencies>
@@ -191,25 +191,25 @@ Simply replace `[SF VERSION]` with the most up-to-date version of Slimefun Unite
 
 </details>
 
-### :bricks: Compiling Slimefun United
+### :bricks: Compiling ZentrixFun United
 
 <details>
-<summary>How to compile Slimefun United?</summary>
+<summary>How to compile ZentrixFun United?</summary>
 
-To compile Slimefun United, you must first install [Git](https://git-scm.com/)
+To compile ZentrixFun United, you must first install [Git](https://git-scm.com/)
 
 Open a terminal or command prompt in the location where you want to store the code and run the following command:
 
 ```bash
 git clone https://github.com/Slimefun-United/Slimefun-United.git --depth=1
 ```
-This will pull Slimefun United's code to your local machine.
+This will pull ZentrixFun United's code to your local machine.
 
-Finally, open the `Slimefun-United` folder, and open a terminal or command prompt in that folder and enter the following command to compile:
+Finally, open the `ZentrixFun-United` folder, and open a terminal or command prompt in that folder and enter the following command to compile:
 - If you are on Windows: `.\mvnw.cmd package`
 - If you are on a Unix-like system: `.\mvnw package`
 
-After compilation is complete, you can find the compiled plugin file in the `Slimefun-United/target` folder.
+After compilation is complete, you can find the compiled plugin file in the `ZentrixFun-United/target` folder.
 
 </details>
 
@@ -217,7 +217,7 @@ After compilation is complete, you can find the compiled plugin file in the `Sli
 
 ## :framed_picture: Screenshots
 
-So, what does Slimefun look like?<br>
+So, what does ZentrixFun look like?<br>
 We asked some people from our [Discord server](https://discord.gg/slimefun) to send us some screenshots:
 
 |                                    Reactors and Energy                                    |                                Amazing Automation Factory                                 |                                     Magic Laboratory                                      |
@@ -238,44 +238,44 @@ We have our own Discord server related to our project, which you can use to get 
 
 <p align="center">
   <a href="https://discord.gg/C8M6nPyDu6">
-    <img src="https://discord.com/api/guilds/588806119544061968/widget.png?style=banner3" alt="Discord invite to Slimefun United server"/>
+    <img src="https://discord.com/api/guilds/588806119544061968/widget.png?style=banner3" alt="Discord invite to ZentrixFun United server"/>
   </a>
 </p>
 
 #### Old Official Discord
 
 > [!CAUTION]
-> The official Slimefun Discord server does **not** accept any form of issue reports. Please use the [issue tracker](https://github.com/hiradFRJ/ZFun/issues) to report issues!
+> The official ZentrixFun Discord server does **not** accept any form of issue reports. Please use the [issue tracker](https://github.com/hiradFRJ/ZFun/issues) to report issues!
 
-You can find Slimefun's community server on Discord and communicate with **over 7000** users from around the world.
-As original Slimefun has been abandoned, the server is going to be archived in some future, so keep that in mind.
+You can find ZentrixFun's community server on Discord and communicate with **over 7000** users from around the world.
+As original ZentrixFun has been abandoned, the server is going to be archived in some future, so keep that in mind.
 
 Please familiarise yourself with the [important rules](https://github.com/Slimefun/Slimefun4/wiki/Discord-Rules) of the official Discord server before joining.
 People who do not follow the above rules may be kicked or even banned from the server.
 
 <p align="center">
   <a href="https://discord.gg/slimefun">
-    <img src="https://discordapp.com/api/guilds/565557184348422174/widget.png?style=banner3" alt="Discord invite to old Slimefun server"/>
+    <img src="https://discordapp.com/api/guilds/565557184348422174/widget.png?style=banner3" alt="Discord invite to old ZentrixFun server"/>
   </a>
 </p>
 
 ### Other community channels
 
 For the international community:
-- [Slimefun Addon Community Discord sever](https://discord.gg/SqD3gg5SAU)
+- [ZentrixFun Addon Community Discord sever](https://discord.gg/SqD3gg5SAU)
 - [dough Discord server](https://discord.gg/c8tk8rP8Wb) (for developers)
 **Note**: These servers can be abandoned fully in the near future.
 
 For the Chinese community (only regarding Gugu Project's Simplified Chinese version):
 - [KOOK server](https://kook.top/oqZwh8)
 - QQ Group: 807302496
-- Addon Discussion QQ Group: 205679802 (Slimefun Addon Discussion and translation group plugin update notifications)
+- Addon Discussion QQ Group: 205679802 (ZentrixFun Addon Discussion and translation group plugin update notifications)
 
 ---
 
 ## :open_book: Wiki
 
-Slimefun has a (detailed and frequently maintained - *ahem*) wiki for new players,
+ZentrixFun has a (detailed and frequently maintained - *ahem*) wiki for new players,
 and you can also consider contributing to the wiki.
 
 - [Old official Wiki](https://github.com/Slimefun/Slimefun4/wiki)
@@ -285,30 +285,30 @@ The Gugu Project's wiki is maintained by [@ybw0014](https://github.com/ybw0014).
 
 #### :star: Useful Documentation
 
-* [What is Slimefun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
-* [How to install Slimefun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
-* [Slimefun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
-* [Slimefun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
+* [What is ZentrixFun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
+* [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
+* [ZentrixFun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
+* [ZentrixFun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
 * [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
 * [FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
 * [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
 * [Help us expand the Wiki!](https://github.com/Slimefun/Slimefun4/wiki/Expanding-the-Wiki)
-* [Help us translate Slimefun!](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun)
+* [Help us translate ZentrixFun!](https://github.com/Slimefun/Slimefun4/wiki/Translating-Slimefun)
 
 ---
 
 ## :handshake: Contributing to the Project
 
-Slimefun United is an open-source project licensed under the [GNU GPLv3](https://github.com/Slimefun/Slimefun4/blob/master/LICENSE).
-Over 100 people have contributed to this and the original Slimefun, and they are amazing.
-We encourage you to contribute to Slimefun United by submitting PRs. Your contributions keep Slimefun alive <3.
+ZentrixFun United is an open-source project licensed under the [GNU GPLv3](https://github.com/Slimefun/Slimefun4/blob/master/LICENSE).
+Over 100 people have contributed to this and the original ZentrixFun, and they are amazing.
+We encourage you to contribute to ZentrixFun United by submitting PRs. Your contributions keep ZentrixFun alive <3.
 You can also propose forks with interesting features to be merged with this project.
 
 ---
 
 ## :exclamation: Disclaimer
 
-Slimefun United uses multiple systems to collect plugin usage data and has auto-update functionality to push new versions to you.
+ZentrixFun United uses multiple systems to collect plugin usage data and has auto-update functionality to push new versions to you.
 The plugin does not collect personal information stored in any form. The types of information collected can be seen below.
 
 Of course, you can disable data telemetry and auto-updates at any time.
@@ -316,26 +316,26 @@ Of course, you can disable data telemetry and auto-updates at any time.
 <details>
   <summary>Auto-Updates</summary>
 
-Slimefun United uses GitHub API to check for and download updates.
-Auto-updates are enabled by default, but you can choose to disable them in `/plugins/Slimefun/config.yml`.
+ZentrixFun United uses GitHub API to check for and download updates.
+Auto-updates are enabled by default, but you can choose to disable them in `/plugins/ZentrixFun/config.yml`.
 We strongly recommend keeping auto-updates enabled to ensure you get the latest features/fixes.
 
 The Gugu Project's version uses GitHub API + GuizhanBuild API for updates.
 
 ---
 
-Slimefun United also uses its own analytics system to collect anonymous information about the performance of this plugin.<br>
+ZentrixFun United also uses its own analytics system to collect anonymous information about the performance of this plugin.<br>
 This is solely for statistical purposes, as we are interested in how it's performing for all servers.<br>
 All available data is anonymous and aggregated, at no point can we see individual server information.<br>
 
-You can also disable this behaviour under `/plugins/Slimefun/config.yml`.<br>
+You can also disable this behaviour under `/plugins/ZentrixFun/config.yml`.<br>
 
 </details>
 
 <details>
   <summary>Anonymous Server Data</summary>
 
-Slimefun United uses [bStats](https://bstats.org/plugin/bukkit/Slimefun/4574) to collect anonymous information about the plugin because we are interested in how server players use the plugin.
+ZentrixFun United uses [bStats](https://bstats.org/plugin/bukkit/Slimefun/4574) to collect anonymous information about the plugin because we are interested in how server players use the plugin.
 However, all data published on bStats is anonymous, and we absolutely cannot trace back to specific servers or players based on the reported data.
 All collected data is publicly accessible: https://bstats.org/plugin/bukkit/Slimefun/4574
 
@@ -347,12 +347,12 @@ Learn more by checking out [bStats Privacy Policy](https://bstats.org/privacy-po
 <details>
   <summary>GitHub Data</summary>
 
-Slimefun United uses the [GitHub API](https://api.github.com/) to collect usage data about this open-source project.
+ZentrixFun United uses the [GitHub API](https://api.github.com/) to collect usage data about this open-source project.
 Rest assured, your Minecraft server information will not be sent to GitHub.
 
 This information includes but is not limited to:
 
-* List of collaborators, their usernames and profile links (from repositories `Slimefun/Slimefun4`, `Slimefun/Slimefun-Wiki`, and `Slimefun/Resourcepack`)
+* List of collaborators, their usernames and profile links (from repositories `ZentrixFun/ZentrixFun4`, `ZentrixFun/ZentrixFun-Wiki`, and `ZentrixFun/Resourcepack`)
 * Number of open issues in the repository
 * Number of pending pull requests in the repository
 * Number of stars in the repository
@@ -363,14 +363,14 @@ This information includes but is not limited to:
 </details>
 
 Additionally, the plugin also uses [textures.minecraft.net](https://www.minecraft.net/en-us) to obtain collaborators' Minecraft skins.
-Please note: Slimefun United is not affiliated with Mojang Studios or Minecraft.
+Please note: ZentrixFun United is not affiliated with Mojang Studios or Minecraft.
 
 ---
 
 ## :green_heart: Credits
 
-- Many thanks to [TheBusyBiscuit](https://github.com/TheBusyBiscuit) and **countless contributors** and an **amazing community**, which made original Slimefun possible!
-- [Slimefun Gugu Project](https://github.com/SlimefunGuguProject) for many new features, bug fixes and updates
+- Many thanks to [TheBusyBiscuit](https://github.com/TheBusyBiscuit) and **countless contributors** and an **amazing community**, which made original ZentrixFun possible!
+- [ZentrixFun Gugu Project](https://github.com/SlimefunGuguProject) for many new features, bug fixes and updates
 - [neokini](https://github.com/neokoni) for [Craft233MC's Folia-oriented fork](https://github.com/Craft233MC/Slimefun4)
-- [SaanPrasanna](https://github.com/SaanPrasanna) for [his translation](https://github.com/SaanPrasanna/Slimefun4) of Gugu Project's Slimefun fork
-- [TheoDoR](https://github.com/imTheoDoR) for his Slimefun Lab and some bug fixes and updates
+- [SaanPrasanna](https://github.com/SaanPrasanna) for [his translation](https://github.com/SaanPrasanna/Slimefun4) of Gugu Project's ZentrixFun fork
+- [TheoDoR](https://github.com/imTheoDoR) for his ZentrixFun Lab and some bug fixes and updates

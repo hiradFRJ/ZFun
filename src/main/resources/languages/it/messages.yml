@@ -2,12 +2,12 @@
 commands:
   help: Visualizza questa schermata di aiuto
   cheat: Ti permette di cheattare items
-  give: Dai a qualcuno alcuni oggetti Slimefun
-  guide: Ti dà una guida della Slimefun
+  give: Dai a qualcuno alcuni oggetti ZentrixFun
+  guide: Ti dà una guida della ZentrixFun
   teleporter: Vedi i Waypoints degli altri players
   versions: Elenca tutti gli Addons scaricati
   search: Cerca nella tua Guida il termine dato
-  open_guide: Apre la guida della Slimefun senza usare il libro guida
+  open_guide: Apre la guida della ZentrixFun senza usare il libro guida
   stats: Mostra alcune delle statistiche di un Player
   research:
     description: Sblocca o Resetta le ricerche per un player
@@ -24,7 +24,7 @@ commands:
     charge-success: L'oggetto è stato caricato!
     not-rechargeable: Quest'oggetto non può esser caricato!
   timings:
-    description: Tempi per Slimefun e il suo addon
+    description: Tempi per ZentrixFun e il suo addon
     please-wait: '&eSei pregato di attendere un secondo... I risultati stanno arrivando!'
     verbose-player: '&4Il contrassegno dettagliato non è utilizzabile da un Giocatore!'
     unknown-flag: '&4Contrassegno sconosciuto: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Clicca per aprire'
     versions-notice: 'Questi sono molto importanti quando stai reportando dei bugs!'
-    wiki: 'Visualizza questo elemento sulla Wiki ufficiale di Slimefun'
+    wiki: 'Visualizza questo elemento sulla Wiki ufficiale di ZentrixFun'
     recipes:
       machine: 'Ricette fatte in questa Machine'
       miner: 'Risorse che puoi ottenere con questo Miner'
@@ -65,7 +65,7 @@ guide:
     next: 'Pagina successiva'
   back:
     title: 'Indietro'
-    guide: 'Torna alla Guida di Slimefun'
+    guide: 'Torna alla Guida di ZentrixFun'
     settings: 'Torna al Pannello delle Impostazioni'
   languages:
     updated: '&aLa tua lingua è stata impostata correttamente su: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Clicca per selezionare una nuova lingua'
     description:
       - '&7Ora hai l''opzione di cambiare'
-      - '&7la lingua in cui Slimefun'
+      - '&7la lingua in cui ZentrixFun'
       - '&7ti sarà presentato. Per ora'
       - '&7gli oggetti non sono traducibili.'
     translations:
@@ -91,11 +91,11 @@ guide:
           - '&7vedrai le informazioni sulla tua ponderazione in chat'
           - '&7cercando un oggetto.'
   title:
-    main: 'Guida della Slimefun'
+    main: 'Guida della ZentrixFun'
     settings: 'Impostazioni e informazioni'
     languages: 'Seleziona la tua lingua preferita'
-    credits: 'Collaboratori di Slimefun4'
-    addons: 'Addons per Slimefun4'
+    credits: 'Collaboratori di ZentrixFun4'
+    addons: 'Addons per ZentrixFun4'
     source: 'Codice Sorgente'
   credits:
     commit: 'Contributo'
@@ -124,7 +124,7 @@ messages:
   disabled-item: '&4&lQuesto oggetto è stato disabilitato! Come l''hai ottenuto?'
   no-tome-yourself: '&cNon puoi utilizzare il &4Tomo della conoscienza &c su te stesso ...'
   multimeter: '&bEnergia salvata: &3%stored% &b/&3%capacity%'
-  piglin-barter: '&4Non puoi barattare con i Piglins usando gli oggetti di Slimefun'
+  piglin-barter: '&4Non puoi barattare con i Piglins usando gli oggetti di ZentrixFun'
   talisman:
     anvil: '&a&oIl tuo Talismano ha salvato il tuo strumento dalla rottura'
     miner: '&a&oIl tuo Talismano ha appena raddoppiato i tuoi drops'
@@ -204,14 +204,14 @@ machines:
   CARGO_NODES:
     must-be-placed: '&4Deve essere posizionato su una cassa o una macchina!'
 anvil:
-  not-working: '&4Non puoi usare gli oggetti della Slimefun in un''incudine!'
+  not-working: '&4Non puoi usare gli oggetti della ZentrixFun in un''incudine!'
 smithing_table:
-  not-working: '&4Non puoi usare un oggetto di Slimefun come materiale da fabbro!'
+  not-working: '&4Non puoi usare un oggetto di ZentrixFun come materiale da fabbro!'
 backpack:
   already-open: '&cSpiacente, questo zaino è aperto altrove!'
   no-stack: '&cNon puoi impilare zaini'
 workbench:
-  not-enhanced: '&4Non puoi usare gli oggetti della Slimefun in un normale banco da lavoro!'
+  not-enhanced: '&4Non puoi usare gli oggetti della ZentrixFun in un normale banco da lavoro!'
 gps:
   deathpoint: '&4Punto di morte 7%date%'
   waypoint:

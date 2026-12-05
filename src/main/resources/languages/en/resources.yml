@@ -6,13 +6,13 @@ tooltips:
   units: 'Units'
 
 resources:
-  slimefun:
+  zentrixfun:
     oil: 'Oil'
     nether_ice: 'Nether Ice'
     salt: 'Salt'
     uranium: 'Uranium'
 
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: 'Iron Ore Chunk'
     gold_ore_chunk: 'Gold Ore Chunk'
     copper_ore_chunk: 'Copper Ore Chunk'

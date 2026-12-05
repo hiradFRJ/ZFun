@@ -9,30 +9,30 @@ Done
 
 ## Context
 
-Because original development of Slimefun has been very slow in the past months, Gugu Project started to add
-new features to their fork, they also stopped to merge changes from the original Slimefun a few months before
+Because original development of ZentrixFun has been very slow in the past months, Gugu Project started to add
+new features to their fork, they also stopped to merge changes from the original ZentrixFun a few months before
 its official abandonment.
 
 ### Gugu Project's additions
 
 * New storage types (SQLite, MySQL, PostgreSQL)
 * A few new commands:
-  * /sf id
-  *  /sf reload
-  *  /sf blockdata
-  *  /sf banitem
-  *  /sf unbanitem
-  *  /sf cleardata
+  * /zf id
+  *  /zf reload
+  *  /zf blockdata
+  *  /zf banitem
+  *  /zf unbanitem
+  *  /zf cleardata
 
 ## Technical details
 
 The merge happened in [commit `68d500f`](https://github.com/Slimefun-United/Slimefun-United/commit/68d500f2a98af5df7796fa8ac1d4ee15db57c405).
 
-The merge was between the latest commit from the `experimental` branch of original Slimefun and the Gugu Project's `dev`.
+The merge was between the latest commit from the `experimental` branch of original ZentrixFun and the Gugu Project's `dev`.
 It seemed like most conflicts were easy to resolve, however there were a few problematic classes, which needed more attention.
-I tried to test all features of Slimefun after it the best I could, however it is likely there still are some minor bugs caused by it.
+I tried to test all features of ZentrixFun after it the best I could, however it is likely there still are some minor bugs caused by it.
 
-This basically means Slimefun has now one, common point in history
+This basically means ZentrixFun has now one, common point in history
 between the official experimental branch (with some updates and changes on top of it)
 and Gugu Project's version (but with English translation on top if it).
 
@@ -40,7 +40,7 @@ The merge commit was originally planned to be split into a few smaller chunks
 but due to Git's design, I just wasn't able to get it to work in a satisfying way.
 
 Instead, I'll list the way it was supposed to be split:
-- io.github.thebusybiscuit.slimefun4:
+- io.github.zentrixfun.zfun:
     - API
     - Core
     - Implementation
@@ -48,9 +48,9 @@ Instead, I'll list the way it was supposed to be split:
     - Storage
     - Utils
 - me.mrCookieSlime
-- city.norain.slimefun4
-- com.xzavier0722.mc.plugin.slimefun4
-- net.guizhanss.slimefun4
+- io.github.zentrixfun.zfun.internal.norain
+- io.github.zentrixfun.zfun.internal.xzavier
+- io.github.zentrixfun.zfun.internal.guizhanss
 - Resources
 - Remaining files in project's root
 
@@ -75,16 +75,16 @@ Checked issues have been resolved.
 
 Problematic files during the merge, which are likely to cause issues (from high risk to low risk):
 
-- `src/main/java/io/github/thebusybiscuit/slimefun4/implementation/setup/SlimefunItemSetup.java`
+- `src/main/java/io/github/thebusybiscuit/zentrixfun4/implementation/setup/ZentrixFunItemSetup.java`
 
-- `src\main\java\io\...\thebusybiscuit\slimefun4\utils\SlimefunUtils.java`
-- `src\main\java\io\...\slimefun4\api\player\PlayerProfile.java`
-- `src\main\java\io...\thebusybiscuit\slimefun4\core\SlimefunRegistry.java`
-- `src\main\java\...slimefun4\core\commands\SlimefunTabCompleter.java`
-- `src\main\java\io\github...slimefun4\core\networks\cargo\ItemFilter.java`
-- `src\main\java\io\...slimefun4\core\networks\cargo\CargoUtils.java`
+- `src\main\java\io\...\thebusybiscuit\zentrixfun4\utils\ZentrixFunUtils.java`
+- `src\main\java\io\...\zentrixfun4\api\player\PlayerProfile.java`
+- `src\main\java\io...\thebusybiscuit\zentrixfun4\core\ZentrixFunRegistry.java`
+- `src\main\java\...zentrixfun4\core\commands\ZentrixFunTabCompleter.java`
+- `src\main\java\io\github...zentrixfun4\core\networks\cargo\ItemFilter.java`
+- `src\main\java\io\...zentrixfun4\core\networks\cargo\CargoUtils.java`
 - `src\main\java\io\...\core\networks\cargo\CargoNetworkTask.java`
-- `src\main\java\io\github...slimefun4\core\networks\cargo\CargoNet.java`
+- `src\main\java\io\github...zentrixfun4\core\networks\cargo\CargoNet.java`
 - `src\main\java\...\implementation\listeners\DebugFishListener.java`
 - `src\main\java\io\...\implementation\items\tools\ExplosiveTool.java`
 - `src\main\java\io\...\items\electric\gadgets\MultiTool.java`

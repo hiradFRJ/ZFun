@@ -14,7 +14,7 @@ import org.bukkit.plugin.Plugin;
 import me.mrCookieSlime.CSCoreLibPlugin.general.Inventory.ChestMenu.AdvancedMenuClickHandler;
 import me.mrCookieSlime.CSCoreLibPlugin.general.Inventory.ChestMenu.MenuClickHandler;
 
-import io.github.thebusybiscuit.slimefun4.implementation.Slimefun;
+import io.github.zentrixfun.zfun.implementation.ZentrixFun;
 
 /**
  * An old {@link Listener} for CS-CoreLib
@@ -66,7 +66,7 @@ public class MenuListener implements Listener {
                 }
             } catch (Throwable thrown) {
                 e.setCancelled(true);
-                Slimefun.logger().log(Level.SEVERE, "An exception thrown while handling the click: ", thrown);
+                ZentrixFun.logger().log(Level.SEVERE, "An exception thrown while handling the click: ", thrown);
             }
         }
     }

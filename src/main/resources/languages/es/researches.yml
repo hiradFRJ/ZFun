@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Bastones
   portable_crafter: Mesa de Crafteo Portatil
   fortune_cookie: Galleta de la Fortuna
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Armadura de Cactus
   gold_pan: Colador
   magical_book_cover: Portada de Libro Mágico
-  slimefun_metals: Nuevos Metales
+  zentrixfun_metals: Nuevos Metales
   ore_crusher: Duplicador de Minerales
   bronze: Creación de Bronce
   alloys: Aleaciones Avanzadas
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: Crafteo Automatizado
   produce_collector: Ordeño Automático
   improved_generators: Generadores Improvisados
-  ingredients_and_cheese: Cocina de Slimefun
+  ingredients_and_cheese: Cocina de ZentrixFun
   medium_tier_auto_enchanting: Mejorar Encantar y Desencantar Automático
   portable_teleporter: Teletransporte en tu bolsillo
   farmer_talisman: Talisman del Granjero
