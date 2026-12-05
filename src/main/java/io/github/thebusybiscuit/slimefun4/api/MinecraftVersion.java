@@ -64,6 +64,11 @@ public enum MinecraftVersion {
     MINECRAFT_1_21(21, "1.21.x"),
 
     /**
+     * Minecraft Java Edition 26.3 and newer 26.x drops.
+     */
+    MINECRAFT_26_3(26, 3, "26.3+"),
+
+    /**
      * This constant represents an exceptional state in which we were unable
      * to identify the Minecraft Version we are using
      */
