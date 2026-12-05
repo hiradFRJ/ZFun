@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs:
       artifact-name:
-        description: 'Slimefun artifact name'
+        description: 'ZentrixFun artifact name'
         required: true
         type: string
 
@@ -17,19 +17,8 @@ jobs:
     strategy:
       matrix:
         include:
-          - mcVersion: '1.19.4'
-            javaVersion: '19'
-          - mcVersion: '1.20.6'
-            javaVersion: '21'
-          - mcVersion: '1.21.4'
-            javaVersion: '21'
-          - mcVersion: '1.21.8'
-            javaVersion: '21'
-          - mcVersion: '1.21.10'
-            javaVersion: '21'
-          - mcVersion: 'latest'
-            javaVersion: '21'
-
+          - mcVersion: '26.3'
+            javaVersion: '25'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -37,7 +26,7 @@ jobs:
       - name: Set up JDK
         uses: actions/setup-java@v5
         with:
-          distribution: adopt
+          distribution: temurin
           java-version: ${{ matrix.javaVersion }}
           java-package: jdk
           architecture: x64
@@ -47,23 +36,20 @@ jobs:
           echo 'eula=true' > eula.txt
           mkdir plugins
 
-      - name: Download ${{ matrix.mcVersion }} Paper
+      - name: Download Paper ${{ matrix.mcVersion }}
         run: |
           VERSION="${{ matrix.mcVersion }}"
-          if [ "$VERSION" == "latest" ]; then
-            VERSION=$(curl https://api.papermc.io/v2/projects/paper/ -s | jq -r '.versions[-1]')
+          BUILDS_RESPONSE=$(curl -fsSL -H "User-Agent: ZentrixFun-CI/1.0.0 (https://github.com/hiradFRJ/ZFun)" \
+            -H "Accept: application/json" \
+            "https://fill.papermc.io/v3/projects/paper/versions/$VERSION/builds")
+          PAPER_URL=$(printf '%s' "$BUILDS_RESPONSE" | jq -r 'first(.[] | select(.channel == "STABLE") | .downloads."server:default".url) // empty')
+          if [ -z "$PAPER_URL" ]; then
+            echo "No stable Paper build was found for Minecraft $VERSION"
+            exit 1
           fi
+          curl -fsSL "$PAPER_URL" -o paper.jar
 
-          BUILD_JAR=$(curl -s "https://api.papermc.io/v2/projects/paper/versions/$VERSION/builds" \
-            | jq '.builds[-1] | "\(.build) \(.downloads.application.name)"' -r)
-          BUILD=$(echo "$BUILD_JAR" | awk '{print $1}')
-          JAR_FILE=$(echo "$BUILD_JAR" | awk '{print $2}')
-
-          echo "Downloading... https://api.papermc.io/v2/projects/paper/versions/$VERSION/builds/$BUILD/downloads/$JAR_FILE"
-          curl -o paper.jar \
-            "https://api.papermc.io/v2/projects/paper/versions/$VERSION/builds/$BUILD/downloads/$JAR_FILE"
-
-      - name: Download Slimefun
+      - name: Download ZentrixFun
         uses: actions/download-artifact@v8
         with:
           name: ${{ inputs.artifact-name }}
