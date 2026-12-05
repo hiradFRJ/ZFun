@@ -13,7 +13,7 @@ jobs:
   pr-labeler:
     name: Pull Request Labels
     runs-on: ubuntu-latest
-    if: github.repository == 'Slimefun-United/Slimefun-United'
+    if: github.repository == 'hiradFRJ/ZFun'
 
     steps:
       - uses: baked-libs/pull-request-labels@v1.1
