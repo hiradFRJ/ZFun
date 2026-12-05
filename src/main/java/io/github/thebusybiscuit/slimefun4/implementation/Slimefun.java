@@ -602,12 +602,6 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
     }
 
     /**
-     * This method checks for the {@link MinecraftVersion} of the {@link Server}.
-     * If the version is unsupported, a warning will be printed to the console.
-     *
-     * @return Whether the {@link MinecraftVersion} is unsupported
-     */
-    /**
      * Safely migrates the old plugin config folder on first startup.
      * Persistent item/block data in data-storage/Slimefun is deliberately untouched.
      */
@@ -645,6 +639,12 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
         }
     }
 
+    /**
+     * This method checks for the {@link MinecraftVersion} of the {@link Server}.
+     * If the version is unsupported, a warning will be printed to the console.
+     *
+     * @return Whether the {@link MinecraftVersion} is unsupported
+     */
     private boolean isVersionUnsupported() {
         try {
             if (!PaperLib.isSpigot() && Bukkit.getName().equals("CraftBukkit")) {
