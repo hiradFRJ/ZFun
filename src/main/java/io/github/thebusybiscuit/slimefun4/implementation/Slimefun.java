@@ -1,6 +1,8 @@
 package io.github.thebusybiscuit.slimefun4.implementation;
 
 import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
@@ -156,7 +158,7 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
      * This does not necessarily mean that it's the minimum version
      * required to run Slimefun.
      */
-    private static final int RECOMMENDED_JAVA_VERSION = 17;
+    private static final int RECOMMENDED_JAVA_VERSION = 25;
 
     /**
      * Our static instance of {@link Slimefun}.
@@ -186,7 +188,7 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
     private final CustomItemDataService itemDataService = new CustomItemDataService(this, "slimefun_item");
     private final BlockDataService blockDataService = new BlockDataService(this, "slimefun_block");
     private final CustomTextureService textureService = new CustomTextureService(new Config(this, "item-models.yml"));
-    private final GitHubService gitHubService = new GitHubService("SlimefunGuguProject/Slimefun4");
+    private final GitHubService gitHubService = new GitHubService("hiradFRJ/ZFun");
     private final UpdaterService updaterService =
             new UpdaterService(this, getDescription().getVersion(), getFile());
     private final MetricsService metricsService = new MetricsService(this);
@@ -260,6 +262,10 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
     @Override
     public void onEnable() {
         setInstance(this);
+
+        if (!isUnitTest()) {
+            migrateLegacyDataFolder();
+        }
 
         if (isUnitTest()) {
             // We handle Unit Tests seperately.
@@ -601,51 +607,88 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
      *
      * @return Whether the {@link MinecraftVersion} is unsupported
      */
+    /**
+     * Safely migrates the old plugin config folder on first startup.
+     * Persistent item/block data in data-storage/Slimefun is deliberately untouched.
+     */
+    private void migrateLegacyDataFolder() {
+        File currentDataFolder = getDataFolder();
+        File pluginsFolder = currentDataFolder.getParentFile();
+        if (pluginsFolder == null) {
+            return;
+        }
+
+        File legacyDataFolder = new File(pluginsFolder, "Slimefun");
+        if (!legacyDataFolder.isDirectory() || legacyDataFolder.equals(currentDataFolder)) {
+            return;
+        }
+
+        if (currentDataFolder.exists()) {
+            File[] files = currentDataFolder.listFiles();
+            if (files == null || files.length > 0) {
+                getLogger().warning(
+                        "Both plugins/Slimefun and plugins/ZentrixFun contain data. "
+                                + "Automatic migration was skipped; back up and merge these folders manually.");
+                return;
+            }
+            if (!currentDataFolder.delete()) {
+                getLogger().warning("Could not prepare the ZentrixFun data folder; legacy data was not moved.");
+                return;
+            }
+        }
+
+        try {
+            Files.move(legacyDataFolder.toPath(), currentDataFolder.toPath());
+            getLogger().info("Migrated plugins/Slimefun to plugins/ZentrixFun.");
+        } catch (IOException exception) {
+            getLogger().log(Level.SEVERE, "Could not migrate the legacy Slimefun data folder.", exception);
+        }
+    }
+
     private boolean isVersionUnsupported() {
         try {
-            // First check if they still use the unsupported CraftBukkit software.
             if (!PaperLib.isSpigot() && Bukkit.getName().equals("CraftBukkit")) {
                 StartupWarnings.invalidServerSoftware(getLogger());
                 return true;
             }
 
-            // Now check the actual Version of Minecraft
-            int version = PaperLib.getMinecraftVersion();
-            int patchVersion = PaperLib.getMinecraftPatchVersion();
-
-            if (version > 0) {
-                // Check all supported versions of Minecraft
-                for (MinecraftVersion supportedVersion : MinecraftVersion.values()) {
-                    if (supportedVersion.isMinecraftVersion(version, patchVersion)) {
-                        minecraftVersion = supportedVersion;
-                        return false;
-                    }
-                }
-
-                // Looks like you are using an unsupported Minecraft Version
-                StartupWarnings.invalidMinecraftVersion(
-                        getLogger(), version, getDescription().getVersion());
-                return true;
-            } else {
-                getLogger().log(Level.WARNING, "We could not recognize your Minecraft version (1.{0}.x)", version);
-
-                /*
-                 * If we are unsure about it, we will assume "supported".
-                 * They could be using a non-Bukkit based Software which still
-                 * might support Bukkit-based plugins.
-                 * Use at your own risk in this case.
-                 */
-                return false;
+            // Paper exposes both old 1.x.y and calendar-style versions such as 26.3.
+            String serverVersion = getServer().getMinecraftVersion();
+            String[] versionParts = serverVersion.split("\\.");
+            if (versionParts.length < 2) {
+                throw new IllegalStateException("Unrecognised Minecraft version: " + serverVersion);
             }
-        } catch (Exception | LinkageError x) {
-            getLogger()
-            .log(
-                Level.SEVERE,
-                x,
-                () -> "error: Could not recognize server Minecraft version, Slimefun v"
-                    + getDescription().getVersion());
 
-            // We assume "unsupported" if something went wrong.
+            int firstPart = Integer.parseInt(versionParts[0]);
+            int version;
+            int patchVersion;
+
+            if (firstPart == 1) {
+                version = Integer.parseInt(versionParts[1]);
+                patchVersion = versionParts.length >= 3 ? Integer.parseInt(versionParts[2]) : 0;
+            } else {
+                version = firstPart;
+                patchVersion = Integer.parseInt(versionParts[1]);
+            }
+
+            for (MinecraftVersion supportedVersion : MinecraftVersion.values()) {
+                if (supportedVersion.isMinecraftVersion(version, patchVersion)) {
+                    minecraftVersion = supportedVersion;
+                    return false;
+                }
+            }
+
+            getLogger().log(
+                    Level.WARNING,
+                    "Minecraft {0} is not supported by ZentrixFun v{1}.",
+                    new Object[] {serverVersion, getDescription().getVersion()});
+            return true;
+        } catch (Exception | LinkageError exception) {
+            getLogger().log(
+                    Level.SEVERE,
+                    exception,
+                    () -> "Could not recognize the server Minecraft version for ZentrixFun v"
+                            + getDescription().getVersion());
             return true;
         }
     }
