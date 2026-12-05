@@ -38,9 +38,21 @@ public final class SlimefunExtended {
 
     public static boolean checkEnvironment(@Nonnull Slimefun sf) {
         try {
-            minecraftVersion = MinecraftVersion.of(sf.getServer());
-        } catch (UnknownServerVersionException e) {
-            sf.getLogger().log(Level.WARNING, "Unable to recognize your server version :(");
+            // Paper's calendar-versioned builds expose Bukkit versions such as
+            // "26.3.build.273-stable". Dough's legacy parser expects strict
+            // semantic versions, so use the canonical Minecraft version instead
+            // (for example "26.3" or "1.21.8").
+            String[] versionParts = sf.getServer().getMinecraftVersion().split("\\.");
+            if (versionParts.length < 2 || versionParts.length > 3) {
+                throw new IllegalArgumentException("Unrecognised Minecraft version format");
+            }
+
+            int major = Integer.parseInt(versionParts[0]);
+            int minor = Integer.parseInt(versionParts[1]);
+            int patch = versionParts.length == 3 ? Integer.parseInt(versionParts[2]) : 0;
+            minecraftVersion = new MinecraftVersion(major, minor, patch);
+        } catch (RuntimeException e) {
+            sf.getLogger().log(Level.WARNING, "Unable to recognize your server version :(", e);
             return false;
         }
 
