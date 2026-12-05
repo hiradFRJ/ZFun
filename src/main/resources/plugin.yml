@@ -1,15 +1,20 @@
 # Name and version
-name: Slimefun
+name: ZentrixFun
 version: ${project.version}
 
 # Project metadata
-author: The Slimefun Community
-website: https://github.com/Slimefun-United
-description: Slimefun basically turns your entire server into a FTB modpack without installing a single mod
+author: ZentrixFun Team
+website: https://github.com/hiradFRJ/ZFun
+description: A modern, configurable Slimefun experience for Minecraft 26.3
+prefix: ZentrixFun
 
 # Technical settings
 main: io.github.thebusybiscuit.slimefun4.implementation.Slimefun
-api-version: '1.19'
+api-version: '26.3'
+
+# Keep the historical plugin lookup/dependency name for existing Addons.
+provides:
+  - Slimefun
 
 # (Soft) dependencies of Slimefun, we hook into these plugins.
 softdepend:
@@ -33,7 +38,9 @@ commands:
       - sf
       - sfu
       - slimefununited
-    description: Slimefun base command
+      - zentrixfun
+      - zf
+    description: ZentrixFun base command
     usage: The Slimefun version you have installed does not seem to be compatible with your server setup. Check your console for more detailed info.
 
 # Default permissions
