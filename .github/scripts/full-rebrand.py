@@ -81,20 +81,16 @@ def transform_content(path: str, text: str) -> str:
     external_comp_lib_marker = "__ZFX_EXTERNAL_COMPLIB_PACKAGE__"
     text = text.replace("com.xzavier0722.mc.plugin.zentrixfuncomplib", external_comp_lib_marker)
     text = text.replace(external_comp_lib, external_comp_lib_marker)
+    external_comp_interface = "ICompatible" + legacy_cap
+    external_comp_interface_marker = "__ZFX_EXTERNAL_COMPLIB_INTERFACE__"
+    text = text.replace(external_comp_interface, external_comp_interface_marker)
 
     external_comp_artifact = "<artifactId>" + legacy_cap + "CompLib</artifactId>"
     external_comp_artifact_marker = "__ZFX_EXTERNAL_COMPLIB_ARTIFACT__"
     text = text.replace("<artifactId>ZentrixFunCompLib</artifactId>", external_comp_artifact_marker)
     text = text.replace(external_comp_artifact, external_comp_artifact_marker)
 
-    # Remove the old optional compatibility marker from the main class.
-    compat_import = (
-        "import com.xzavier0722.mc.plugin.slimefuncomplib.ICompatible"
-        + legacy_cap + ";"
-    )
-    text = text.replace(compat_import + "\n", "")
-    text = text.replace(", ICompatible" + legacy_cap, "")
-
+    # The old-name compatibility interface belongs to a third-party library; preserve it.
     for old, new in PACKAGE_MAP.items():
         text = text.replace(old, new)
 
@@ -111,6 +107,8 @@ def transform_content(path: str, text: str) -> str:
     text = text.replace(legacy_upper, "ZENTRIXFUN")
     text = text.replace(legacy_cap, "ZentrixFun")
     text = text.replace(legacy_low, "zentrixfun")
+    text = text.replace("ZentrixFun United", "ZentrixFun")
+    text = text.replace("ZentrixFun 4", "ZentrixFun")
     text = re.sub(r"\b" + short_upper + r"\b", "ZF", text)
     text = re.sub(r"\b" + short_title + r"\b", "Zf", text)
     text = re.sub(r"\b" + short_lower + r"\b", "zf", text)
@@ -142,13 +140,34 @@ def transform_content(path: str, text: str) -> str:
         "The plugin registers only as ZentrixFun; legacy plugin-name aliases are not exposed."
     )
     text = text.replace("legacy Addon support", "the renamed ZentrixFun API; existing Addons require updates")
+    text = text.replace(
+        "ZentrixFun is a legacy-compatible ZentrixFun fork for Minecraft Java Edition 26.3.",
+        "ZentrixFun is an independent Minecraft technology and automation plugin for Java Edition 26.3."
+    )
+    text = text.replace(
+        "# Keep the historical plugin lookup/dependency name for existing Addons.",
+        "# ZentrixFun registers only its own plugin identity; legacy aliases are not exposed."
+    )
 
     for marker, expression in pdc_markers.items():
         text = text.replace(marker, expression)
 
     text = text.replace(dough_marker, dough_coordinate)
     text = text.replace(external_comp_lib_marker, external_comp_lib)
+    text = text.replace(external_comp_interface_marker, external_comp_interface)
     text = text.replace(external_comp_artifact_marker, external_comp_artifact)
+
+    if path.endswith("/implementation/ZentrixFun.java") or path.endswith("/implementation/Slimefun.java"):
+        marker_import = "import " + external_comp_lib + "." + external_comp_interface + ";"
+        if marker_import not in text:
+            addon_import = "import io.github.zentrixfun.zfun.api.ZentrixFunAddon;"
+            if addon_import not in text:
+                raise RuntimeError("Could not locate ZentrixFunAddon import for external compatibility interface")
+            text = text.replace(addon_import, marker_import + "\\n" + addon_import, 1)
+        declaration = "implements ZentrixFunAddon {"
+        compatible_declaration = "implements ZentrixFunAddon, " + external_comp_interface + " {"
+        if declaration in text:
+            text = text.replace(declaration, compatible_declaration, 1)
 
     if path.endswith("pom.xml"):
         management_end = text.find("</dependencyManagement>")
@@ -170,6 +189,9 @@ def transform_content(path: str, text: str) -> str:
             insert_at = main_dependencies_start + len("<dependencies>")
             text = text[:insert_at] + dependency + text[insert_at:]
     for index, url in enumerate(urls):
+        if path.endswith("/implementation/Slimefun.java") or path.endswith("/implementation/ZentrixFun.java"):
+            url = url.replace("https://github.com/Slimefun-United/Slimefun-United/issues", "https://github.com/hiradFRJ/ZFun/issues")
+            url = url.replace("https://slimefun-wiki.guizhanss.cn/{0}", "https://github.com/hiradFRJ/ZFun/wiki/{0}")
         text = text.replace(f"__ZFX_EXTERNAL_URL_{index}__", url)
 
     if path.endswith("pom.xml"):
