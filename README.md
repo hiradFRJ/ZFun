@@ -1,26 +1,22 @@
-# Slimefun United
+# ZentrixFun
 
 <hr />
 <p align="center">
-    <a href="https://github.com/Slimefun-United/Slimefun-United/actions">
-        <img alt="Build Status" src="https://github.com/Slimefun-United/Slimefun-United/actions/workflows/maven-compiler.yml/badge.svg?event=push" />
-    </a>
-    <a href="https://modrinth.com/plugin/slimefun-united">
-        <img alt="Modrinth Downloads" src="https://img.shields.io/modrinth/dt/EOlkO9GO" />
-    </a>
-    <a href="https://hangar.papermc.io/Slimefun-United/Slimefun-United">
-        <img alt="Hangar downloads" src="https://img.shields.io/hangar/dt/Slimefun-United?link=https%3A%2F%2Fhangar.papermc.io%2FSlimefun-United%2FSlimefun-United&style=flat" />
+    <a href="https://github.com/hiradFRJ/ZFun/actions">
+        <img alt="Build Status" src="https://github.com/hiradFRJ/ZFun/actions/workflows/maven-compiler.yml/badge.svg?branch=feature/zentrixfun-1.0.0-mc26.3" />
     </a>
 </p>
 <hr />
 
-> [!WARNING]
-> This project is still under heavy development and only development/alpha builds are available for now.
-> You should **NOT** use it on your server! If you decide to use it anyway, make frequent back-ups!
+> [!IMPORTANT]
+> **ZentrixFun 1.0.0** targets **Minecraft Java Edition 26.3**, **Paper API 26.3**, and **Java 25+**.
+> This is a continuation fork of Slimefun United. Legacy API package names, item identifiers, command names, and permission nodes are intentionally retained for Addon compatibility.
+> The plugin provides the old `Slimefun` dependency/lookup name. On first startup, `plugins/Slimefun` is moved to `plugins/ZentrixFun` only when the new folder is empty. Back up your server before upgrading.
+> Addon binary compatibility still needs validation against each Addon and is not certified as complete.
 
-A modern and organised continuation of Slimefun's legacy with full support for community translations and add-ons.
+A modern and organised continuation of Slimefun's legacy with community translations and legacy Addon support.
 
-Slimefun is a plugin that aims to provide a modding-like experience. It offers everything you can imagine, from jetpacks to magic altars!
+ZentrixFun is a plugin that aims to provide a modding-like experience. It offers everything you can imagine, from jetpacks to magic altars!
 
 Slimefun allows every player to decide whether to develop in magic or technology.
 From wands to nuclear reactors, we have it all.
@@ -38,7 +34,7 @@ Download [SlimeGlue](https://github.com/Xzavier0722/SlimeGlue/) to ensure compat
 
 ### :information_source: About this project
 
-This project is focused on bringing all the best of every Slimefun fork and the official, discontinued version together,
+ZentrixFun continues the open-source Slimefun lineage. This fork is focused on bringing all the best of the inherited Slimefun forks and the official, discontinued version together,
 while also offering **full localisation support**, simple release cycle, frequent updates, bug fixes and much more.
 
 This project treats the following Slimefun forks as its upstreams:
@@ -47,7 +43,7 @@ This project treats the following Slimefun forks as its upstreams:
 - [SaanPrasanna's fork](https://github.com/SaanPrasanna/Slimefun4)
 - Slimefun Lab's fork - repo not available anymore, but you can check out [our archive](https://github.com/Slimefun-United/Slimefun-United/tree/archive/sf-lab)
 
-**Note:** Please report issues specific to this project here in the [issues tab](https://github.com/Slimefun-United/Slimefun-United/issues).
+**Note:** Please report issues specific to this project here in the [issues tab](https://github.com/hiradFRJ/ZFun/issues).
 
 ### :pushpin: Roadmap
 The full development roadmap, including storage migration, localization, and module system plans, is available here:
@@ -59,7 +55,7 @@ The full development roadmap, including storage migration, localization, and mod
 * **[Download Slimefun United](#floppy_disk-downloading-slimefun-united)**
 * **[Compatibility](#electric_plug-compatibility)**
 * **[Discord Server](#our-discord-server)**
-* **[Bug Reports](https://github.com/Slimefun-United/Slimefun-United/issues)**
+* **[Bug Reports](https://github.com/hiradFRJ/ZFun/issues)**
 * **[Old Official Wiki](https://github.com/Slimefun/Slimefun4/wiki)**
 * **[Old official FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)**
 
@@ -73,8 +69,8 @@ Here are the differences between the two types of versions:
 
 |                       | Development (alpha) builds                                                                 | Releases                                                                                                |
 |-----------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
-| **Minecraft Version** | :video_game: 1.19.X - 1.21.11                                                              | :video_game: 1.19.X - 1.21.11                                                                           |
-| **Java Version**      | :computer: **Java 17+**                                                                    | :computer: **Java 17+**                                                                                 |
+| **Minecraft Version** | :video_game: 26.3                                                              | :video_game: 26.3                                                                           |
+| **Java Version**      | :computer: **Java 25+**                                                                    | :computer: **Java 25+**                                                                                 |
 | **Stability**         | :x: **DO NOT USE IN PRODUCTION!**                                                          | :heavy_check_mark:                                                                                      |
 | **Auto-Updates**      | :heavy_check_mark:                                                                         | :heavy_check_mark:                                                                                      |
 | **Frequent Updates**  | :heavy_check_mark:                                                                         | :heavy_check_mark:                                                                                      |
@@ -238,7 +234,7 @@ We asked some people from our [Discord server](https://discord.gg/slimefun) to s
 ### Our Discord server
 
 We have our own Discord server related to our project, which you can use to get help, meet new people, share ideas and much more!
-**Note**: You should report bugs in the [issues tab](https://github.com/Slimefun-United/Slimefun-United/issues).
+**Note**: You should report bugs in the [issues tab](https://github.com/hiradFRJ/ZFun/issues).
 
 <p align="center">
   <a href="https://discord.gg/C8M6nPyDu6">
@@ -249,7 +245,7 @@ We have our own Discord server related to our project, which you can use to get 
 #### Old Official Discord
 
 > [!CAUTION]
-> The official Slimefun Discord server does **not** accept any form of issue reports. Please use the [issue tracker](https://github.com/Slimefun-United/Slimefun-United/issues) to report issues!
+> The official Slimefun Discord server does **not** accept any form of issue reports. Please use the [issue tracker](https://github.com/hiradFRJ/ZFun/issues) to report issues!
 
 You can find Slimefun's community server on Discord and communicate with **over 7000** users from around the world.
 As original Slimefun has been abandoned, the server is going to be archived in some future, so keep that in mind.
