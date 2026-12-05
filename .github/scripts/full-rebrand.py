@@ -150,8 +150,16 @@ def transform_content(path: str, text: str) -> str:
     text = text.replace(external_comp_lib_marker, external_comp_lib)
     text = text.replace(external_comp_artifact_marker, external_comp_artifact)
 
-    if path.endswith("pom.xml") and external_comp_artifact not in text:
-        dependency = """
+    if path.endswith("pom.xml"):
+        management_end = text.find("</dependencyManagement>")
+        search_from = management_end + len("</dependencyManagement>") if management_end >= 0 else 0
+        main_dependencies_start = text.find("<dependencies>", search_from)
+        if main_dependencies_start < 0:
+            main_dependencies_start = text.rfind("<dependencies>")
+        main_dependencies_end = text.find("</dependencies>", main_dependencies_start)
+        main_dependencies = text[main_dependencies_start:main_dependencies_end]
+        if external_comp_artifact not in main_dependencies:
+            dependency = """
         <dependency>
             <groupId>com.github.Xzavier0722</groupId>
             <artifactId>SlimefunCompLib</artifactId>
@@ -159,7 +167,8 @@ def transform_content(path: str, text: str) -> str:
             <scope>compile</scope>
         </dependency>
 """
-        text = text.replace("<dependencies>", "<dependencies>" + dependency, 1)
+            insert_at = main_dependencies_start + len("<dependencies>")
+            text = text[:insert_at] + dependency + text[insert_at:]
     for index, url in enumerate(urls):
         text = text.replace(f"__ZFX_EXTERNAL_URL_{index}__", url)
 
