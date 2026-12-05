@@ -1,3 +1,17 @@
+# ZentrixFun 1.0.0 — 5 December 2026
+
+This is the first ZentrixFun release line based on Slimefun United.
+
+- Rebranded the server plugin as ZentrixFun while exposing `Slimefun` through Paper's `provides` compatibility alias.
+- Targeted Paper API 26.3 and Java 25; updated the plugin API version and Minecraft version detection for calendar-style versions.
+- Preserved legacy API package names, command names, permission nodes, item identifiers, and the separate `data-storage/Slimefun` namespace.
+- Added first-start migration from `plugins/Slimefun` to `plugins/ZentrixFun` when the new data directory is empty.
+- Updated Maven coordinates and CI to build and upload `ZentrixFun-1.0.0.jar`.
+
+**Compatibility note:** retaining legacy names and signatures is intended to preserve old Addons, but binary compatibility is not certified until each Addon is tested on Paper 26.3.
+
+---
+
 # Table of contents
 ## Slimefun United:
 - [Release 4.10 (12 Jan 2026)](#release-410-12-jan-2026)
