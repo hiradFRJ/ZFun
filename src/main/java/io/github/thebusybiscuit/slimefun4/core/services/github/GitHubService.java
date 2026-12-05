@@ -34,8 +34,8 @@ public class GitHubService {
     private final Set<GitHubConnector> connectors;
     private final ConcurrentMap<String, Contributor> contributors;
 
-    private final Config uuidCache = new Config("plugins/Slimefun/cache/github/uuids.yml");
-    private final Config texturesCache = new Config("plugins/Slimefun/cache/github/skins.yml");
+    private final Config uuidCache = new Config("plugins/ZentrixFun/cache/github/uuids.yml");
+    private final Config texturesCache = new Config("plugins/ZentrixFun/cache/github/skins.yml");
 
     private boolean logging = false;
 
