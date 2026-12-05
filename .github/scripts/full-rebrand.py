@@ -50,6 +50,8 @@ def rename_path(path: str) -> str:
         result = result.replace(old, new)
     result = result.replace(legacy_cap, "ZentrixFun")
     result = result.replace(legacy_low, "zentrixfun")
+    result = re.sub(r"(?i)\\bsfu\\b", "zfun", result)
+    result = re.sub(r"(?i)\\bsf\\b", "zf", result)
     return result
 
 def transform_content(path: str, text: str) -> str:
@@ -151,6 +153,8 @@ def transform_content(path: str, text: str) -> str:
             "com.github.hiradFRJ.ZFun:ZentrixFun"
         )
 
+    # Remove trailing whitespace on transformed files so the migration commit passes git diff --check.
+    text = re.sub(r"[ \\t]+$", "", text, flags=re.M)
     return text
 
 def main():
