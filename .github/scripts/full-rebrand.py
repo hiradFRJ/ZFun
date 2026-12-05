@@ -164,6 +164,9 @@ def main():
 
     for raw_path in tracked:
         path = raw_path.replace("\\", "/")
+        # GitHub Actions GITHUB_TOKEN cannot push workflow-file changes; update CI YAML separately.
+        if path.startswith(".github/workflows/"):
+            continue
         if Path(path).name in SKIP_NAMES:
             continue
         if Path(path).suffix.lower() not in TEXT_SUFFIXES and Path(path).name not in {".gitignore", ".gitattributes"}:
