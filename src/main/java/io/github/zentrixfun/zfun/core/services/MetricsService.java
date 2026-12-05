@@ -64,13 +64,13 @@ public class MetricsService {
      * The URL pointing towards the /releases/ endpoint of our
      * Metrics repository
      */
-    private static final String RELEASES_URL = API_URL + "repos/ZentrixFun/" + REPO_NAME + "/releases/latest";
+    private static final String RELEASES_URL = API_URL + "repos/Slimefun-United/" + REPO_NAME + "/releases/latest";
 
     /**
      * The URL pointing towards the download location for a
      * GitHub release of our Metrics repository
      */
-    private static final String DOWNLOAD_URL = "https://github.com/Slimefun/" + REPO_NAME + "/releases/download";
+    private static final String DOWNLOAD_URL = "https://github.com/Slimefun-United/" + REPO_NAME + "/releases/download";
 
     private final ZentrixFun plugin;
     private final File parentFolder;
