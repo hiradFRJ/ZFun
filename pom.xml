@@ -5,31 +5,30 @@
 
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.slimefun_united</groupId>
-    <artifactId>slimefun-united</artifactId>
+    <artifactId>zentrixfun</artifactId>
 
     <!-- Our default version will be SNAPSHOT, this will prevent auto updates -->
     <!-- from overriding our local test file -->
-    <version>4.10-SNAPSHOT</version>
+    <version>1.0.0</version>
+    <name>ZentrixFun</name>
     <inceptionYear>2013</inceptionYear>
     <packaging>jar</packaging>
 
     <!-- Project Info -->
     <description>
-        A modern and organised continuation of Slimefun's legacy.
-        Slimefun United transforms your server into a modpack-like experience with backpacks, jetpacks,
-        reactors, electricity, automation and countless new systems.
+        ZentrixFun is a legacy-compatible Slimefun fork for Minecraft Java Edition 26.3.
     </description>
-    <url>https://github.com/Slimefun-United/Slimefun-United</url>
+    <url>https://github.com/hiradFRJ/ZFun</url>
 
     <properties>
         <!-- UTF-8 is our standard encoding for source files -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- Target Java 17 -->
-        <maven.compiler.release>17</maven.compiler.release>
+        <!-- Minecraft 26.3 requires Java 25 or newer -->
+        <maven.compiler.release>25</maven.compiler.release>
 
         <!-- Paper properties -->
-        <paper.version>1.21.10</paper.version>
+        <paper.version>[26.3.build,)</paper.version>
         <paper.javadocs>https://papermc.io/javadocs</paper.javadocs>
 
         <!-- Default settings for sonarcloud.io -->
@@ -43,14 +42,14 @@
     <issueManagement>
         <!-- Bug Tracker -->
         <system>GitHub Issues</system>
-        <url>https://github.com/Slimefun-United/Slimefun-United</url>
+        <url>https://github.com/hiradFRJ/ZFun</url>
     </issueManagement>
 
     <licenses>
         <license>
             <!-- License -->
             <name>GNU General Public License v3.0</name>
-            <url>https://github.com/Slimefun-United/Slimefun-United/blob/main/LICENSE</url>
+            <url>https://github.com/hiradFRJ/ZFun/blob/dev/LICENSE</url>
             <distribution>repo</distribution>
         </license>
     </licenses>
@@ -118,13 +117,13 @@
                         <!-- We can safely exclude them from the final jar -->
                         <exclude>**/package-info.java</exclude>
                     </excludes>
-                    <source>17</source>
-                    <target>17</target>
+                    <source>25</source>
+                    <target>25</target>
                     <annotationProcessorPaths>
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>1.18.34</version>
+                            <version>1.18.48</version>
                         </path>
                     </annotationProcessorPaths>
                 </configuration>
@@ -311,8 +310,8 @@
                 <configuration>
                     <outputDirectory>${project.basedir}/javadocs</outputDirectory>
 
-                    <doctitle>Slimefun United - Javadocs</doctitle>
-                    <windowtitle>Slimefun United - Javadocs</windowtitle>
+                    <doctitle>ZentrixFun - Javadocs</doctitle>
+                    <windowtitle>ZentrixFun - Javadocs</windowtitle>
                     <failOnError>false</failOnError>
                     <detectOfflineLinks>false</detectOfflineLinks>
                     <additionalJOption>-html5</additionalJOption>
@@ -441,7 +440,7 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.34</version>
+            <version>1.18.48</version>
             <scope>provided</scope>
         </dependency>
 
