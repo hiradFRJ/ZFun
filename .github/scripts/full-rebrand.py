@@ -159,8 +159,11 @@ def transform_content(path: str, text: str) -> str:
 
     if path.endswith("/implementation/ZentrixFun.java") or path.endswith("/implementation/Slimefun.java"):
         marker_import = "import " + external_comp_lib + "." + external_comp_interface + ";"
+        addon_import = "import io.github.zentrixfun.zfun.api.ZentrixFunAddon;"
+        # Repair a previous run that accidentally wrote the two-character literal \n.
+        escaped_import = marker_import + r"\n" + addon_import
+        text = text.replace(escaped_import, marker_import + "\n" + addon_import, 1)
         if marker_import not in text:
-            addon_import = "import io.github.zentrixfun.zfun.api.ZentrixFunAddon;"
             if addon_import not in text:
                 raise RuntimeError("Could not locate ZentrixFunAddon import for external compatibility interface")
             text = text.replace(addon_import, marker_import + "\n" + addon_import, 1)
