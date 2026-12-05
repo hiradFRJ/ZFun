@@ -31,13 +31,13 @@ jobs:
 
       - name: Compute jar filename
         id: jar
-        run: echo "JAR_FILE=target/slimefun-united-${{ steps.maven_version.outputs.VERSION }}.jar" >> $GITHUB_OUTPUT
+        run: echo "JAR_FILE=target/ZentrixFun-${{ steps.maven_version.outputs.VERSION }}.jar" >> $GITHUB_OUTPUT
 
-      - name: Set up JDK 21
+      - name: Set up JDK 25
         uses: actions/setup-java@v5
         with:
-          java-version: 21
-          distribution: adopt
+          java-version: 25
+          distribution: temurin
           java-package: jdk
           architecture: x64
           cache: maven
@@ -58,7 +58,5 @@ jobs:
             paper
             purpur
           game-versions: |-
-            1.19.x
-            1.20.x
-            1.21.x
+            26.3
           files: ${{ steps.jar.outputs.JAR_FILE }}
