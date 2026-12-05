@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report issues and bugs encountered while using ZentrixFun United
+description: Report issues and bugs encountered while using ZentrixFun
 labels:
   - "🐞 Bug"
   - "🎯 Needs testing"
@@ -8,7 +8,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## 👋 Welcome to the ZentrixFun United Bug Tracker!
+        ## 👋 Welcome to the ZentrixFun Bug Tracker!
         If you need any help to identify the problem, visit our [Discord server](https://discord.gg/C8M6nPyDu6) and see if others experience a similar issue.
 
         Before submitting feedback, please make sure:
@@ -26,11 +26,11 @@ body:
       label: '❗ Checklist'
       description: Please go through this checklist before creating the issue.
       options:
-        - label: I am using ZentrixFun United and did not modify the jar.
+        - label: I am using ZentrixFun and did not modify the jar.
           required: true
         - label: I downloaded the official version from a trusted source.
           required: true
-        - label: I am using an up to date release or alpha (dev) version of ZentrixFun United.
+        - label: I am using an up to date release or alpha (dev) version of ZentrixFun.
           required: true
         - label: I am aware that issues related to ZentrixFun addons need to be reported on their bug trackers and not here.
           required: true
@@ -164,7 +164,7 @@ body:
         **"latest" is not a version number, we need the exact version.**
         We recommend running "/zf versions" and uploading a screenshot of that.
         Make sure that the screenshot covers the entire output of that command.
-      placeholder: ZentrixFun 4.10
+      placeholder: ZentrixFun.10
     validations:
       required: true
 

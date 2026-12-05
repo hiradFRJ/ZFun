@@ -1,12 +1,12 @@
-# ZentrixFun United
+# ZentrixFun
 A modern, organised, community‑driven continuation of the ZentrixFun legacy — with full localisation support (WIP), active development, and compatibility with old saves.
 ✨ *Magic, technology, automation, reactors, factories… all in one plugin.*
 
 ---
 
-## 🧪 What is ZentrixFun United?
+## 🧪 What is ZentrixFun?
 
-ZentrixFun United brings together the best features from the original ZentrixFun and its most popular forks, combining them into a single, actively maintained project.
+ZentrixFun brings together the best features from the original ZentrixFun and its most popular forks, combining them into a single, actively maintained project.
 It offers a **modded‑like experience** on an **unmodded Minecraft server**, adding:
 
 - ⚡ Energy networks
@@ -20,11 +20,11 @@ It offers a **modded‑like experience** on an **unmodded Minecraft server**, ad
 
 Compatible with worlds previously using:
 
-- The original ZentrixFun 4
+- The original ZentrixFun
 - Gugu Project’s fork
 - Other community forks (on request)
 
-ZentrixFun has existed since **2013**, with **500+ items** and **hundreds of contributors**. ZentrixFun United continues that legacy with modern standards, frequent updates, and a welcoming community.
+ZentrixFun has existed since **2013**, with **500+ items** and **hundreds of contributors**. ZentrixFun continues that legacy with modern standards, frequent updates, and a welcoming community.
 
 ---
 
@@ -78,7 +78,7 @@ Browse addons [here](https://github.com/Slimefun/Slimefun4/wiki/Addons)!
 
 ## 🖼 Screenshots
 
-So, what does ZentrixFun United look like?<br>
+So, what does ZentrixFun look like?<br>
 We asked some people from our [Discord server](#discord) to send us some screenshots:
 
 |                                    Reactors and Energy                                    |                                Amazing Automation Factory                                 |                                     Magic Laboratory                                      |
@@ -98,7 +98,7 @@ Join [our Discord server](https://discord.gg/C8M6nPyDu6) for help, updates, and 
 
 ## 📚 Wiki
 
-ZentrixFun United has a (detailed and frequently maintained - *ahem*) Wiki for new players,
+ZentrixFun has a (detailed and frequently maintained - *ahem*) Wiki for new players,
 and you can also consider contributing to the Wiki.
 
 - [Old official Wiki](https://github.com/Slimefun/Slimefun4/wiki)
@@ -108,8 +108,8 @@ and you can also consider contributing to the Wiki.
 
 * [What is ZentrixFun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
 * [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
-* [ZentrixFun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
-* [ZentrixFun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
+* [ZentrixFun Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
+* [ZentrixFun Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
 * [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
 * [FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
 * [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
@@ -120,7 +120,7 @@ and you can also consider contributing to the Wiki.
 
 ## 🤝 Contributing
 
-ZentrixFun United is open‑source under **GPLv3**.
+ZentrixFun is open‑source under **GPLv3**.
 
 We welcome all:
 - Pull requests
@@ -135,7 +135,7 @@ Your contributions keep the project alive ❤️
 
 ## ⚠️ Telemetry & Auto‑Updates
 
-ZentrixFun United uses:
+ZentrixFun uses:
 
 - GitHub API for update checks
 - bStats for anonymous usage statistics

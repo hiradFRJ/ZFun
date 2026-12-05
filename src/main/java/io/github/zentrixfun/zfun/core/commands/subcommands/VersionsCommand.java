@@ -72,7 +72,7 @@ class VersionsCommand extends SubCommand {
                 .append(Component.text(serverSoftware, Style.style(NamedTextColor.GREEN))
                     .append(Component.text(
                         " " + Bukkit.getVersion() + '\n', Style.style(NamedTextColor.DARK_GREEN))))
-                .append(Component.text("ZentrixFun United ", Style.style(NamedTextColor.GREEN)))
+                .append(Component.text("ZentrixFun ", Style.style(NamedTextColor.GREEN)))
                 .append(Component.text(
                     ZentrixFun.getVersion()
                         + (!ZentrixFun.getVersion().toLowerCase(Locale.ROOT).contains("snapshot")

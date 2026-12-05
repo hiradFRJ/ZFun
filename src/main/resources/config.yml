@@ -6,7 +6,7 @@ options:
   # Auto check and update from GitHub for new versions
   auto-update: false
   # Prefix for all ZentrixFun messages
-  chat-prefix: '&a&lZentrixFun United &7> '
+  chat-prefix: '&a&lZentrixFun &7> '
   # Update interval for ZentrixFun armor effects
   armor-update-interval: 10
   # Enable/disable armor effects

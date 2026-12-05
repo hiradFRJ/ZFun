@@ -41,7 +41,7 @@ import io.github.zentrixfun.zfun.internal.xzavier.chat.PlayerChatCatcher;
 import io.github.zentrixfun.zfun.internal.xzavier.storage.migrator.BlockStorageMigrator;
 import io.github.zentrixfun.zfun.internal.xzavier.storage.migrator.PlayerProfileMigrator;
 import io.github.zentrixfun.zfun.api.MinecraftVersion;
-import io.github.zentrixfun.zfun.api.ZentrixFunAddon;
+import com.xzavier0722.mc.plugin.slimefuncomplib.ICompatibleSlimefun;\nimport io.github.zentrixfun.zfun.api.ZentrixFunAddon;
 import io.github.zentrixfun.zfun.api.exceptions.TagMisconfigurationException;
 import io.github.zentrixfun.zfun.api.geo.GEOResource;
 import io.github.zentrixfun.zfun.api.gps.GPSNetwork;
@@ -150,7 +150,7 @@ import me.mrCookieSlime.CSCoreLibPlugin.general.Inventory.MenuListener;
  *
  * @author TheBusyBiscuit
  */
-public final class ZentrixFun extends JavaPlugin implements ZentrixFunAddon {
+public final class ZentrixFun extends JavaPlugin implements ZentrixFunAddon, ICompatibleSlimefun {
 
     /**
      * This is the Java version we recommend server owners to use.
@@ -483,13 +483,13 @@ public final class ZentrixFun extends JavaPlugin implements ZentrixFunAddon {
 
     @Override
     public String getBugTrackerURL() {
-        return "https://github.com/Slimefun-United/Slimefun-United/issues";
+        return "https://github.com/hiradFRJ/ZFun/issues";
     }
 
     // TODO: Create a new wiki
     @Override
     public String getWikiURL() {
-        return "https://slimefun-wiki.guizhanss.cn/{0}";
+        return "https://github.com/hiradFRJ/ZFun/wiki/{0}";
     }
 
     /**

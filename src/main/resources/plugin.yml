@@ -12,7 +12,7 @@ prefix: ZentrixFun
 main: io.github.zentrixfun.zfun.implementation.ZentrixFun
 api-version: '26.3'
 
-# Keep the historical plugin lookup/dependency name for existing Addons.
+# ZentrixFun registers only its own plugin identity; legacy aliases are not exposed.
 
 # (Soft) dependencies of ZentrixFun, we hook into these plugins.
 softdepend:

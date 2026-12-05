@@ -1,6 +1,6 @@
-# 🧭 ZentrixFun United – Project Roadmap
+# 🧭 ZentrixFun – Project Roadmap
 
-This document outlines the planned development direction for **ZentrixFun United**.
+This document outlines the planned development direction for **ZentrixFun**.
 The goal is to provide a **stable**, **localized**, **modular**, and **future‑proof** continuation of ZentrixFun while avoiding breaking changes until Pylon becomes available.
 
 This roadmap focuses on **stability**, **compatibility**, and **maintainability**.
@@ -178,5 +178,5 @@ These will be revisited once the ecosystem stabilizes around Pylon.
 
 # Conclusion
 
-This roadmap focuses on **stability**, **localization**, **modularity**, and **compatibility** — the areas where ZentrixFun United needs the most care right now.
+This roadmap focuses on **stability**, **localization**, **modularity**, and **compatibility** — the areas where ZentrixFun needs the most care right now.
 Breaking changes are intentionally avoided until the release of Pylon, which will define the future architecture of the ecosystem.

@@ -46,7 +46,7 @@ body:
       description: |
         **Do NOT write "latest version", or your feedback will be closed immediately**
         Please screenshot or copy the output of the command "/zf versions".
-      placeholder: ZentrixFun United 4.10
+      placeholder: ZentrixFun.10
     validations:
       required: true
 

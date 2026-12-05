@@ -1,4 +1,4 @@
-# ZentrixFun United - Code of Conduct
+# ZentrixFun - Code of Conduct
 ### What is a Code of Conduct?
 > A code of conduct is a document that establishes expectations for behavior for your project’s participants.
 > Adopting, and enforcing, a code of conduct can help create a positive social atmosphere for your community.
@@ -7,7 +7,7 @@
 This document should serve the purpose of outlining the behaviour we expect from any participant of the project.
 
 ## :mag_right: Scope
-This Code of Conduct applies to all sections of the [ZentrixFun United GitHub repository](https://github.com/Slimefun-United/Slimefun-United), our [ZentrixFun United GitHub organization](https://github.com/Slimefun-United) and all repositories owned by said organization.<br>
+This Code of Conduct applies to all sections of the [ZentrixFun GitHub repository](https://github.com/Slimefun-United/Slimefun-United), our [ZentrixFun GitHub organization](https://github.com/Slimefun-United) and all repositories owned by said organization.<br>
 For our official Discord server, please refer to our article on [Discord Rules](https://github.com/Slimefun/Slimefun4/wiki/Discord-Rules).
 
 Everyone who engages with this project on any of these repositories is expected to follow the Code of Conduct.<br>
@@ -54,7 +54,7 @@ comments, commits, code, wiki edits, issues, and other contributions that are
 not aligned to this Code of Conduct, and will communicate reasons for moderation
 decisions when appropriate.
 
-You can see a list of people who are recognized as "project maintainers" for ZentrixFun United on the ZentrixFun United GitHub organization:<br>
+You can see a list of people who are recognized as "project maintainers" for ZentrixFun on the ZentrixFun GitHub organization:<br>
 https://github.com/orgs/Slimefun-United/people
 
 ## :wrench: Enforcement

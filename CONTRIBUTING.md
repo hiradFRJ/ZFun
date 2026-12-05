@@ -1,4 +1,4 @@
-# Contributing to ZentrixFun United
+# Contributing to ZentrixFun
 This document outlines various ways how you can help contribute to ZentrixFun and make this a bigger and better project.<br>
 All contributions must be inline with our [Code of Conduct](https://github.com/Slimefun-United/Slimefun-United/blob/master/.github/CODE_OF_CONDUCT.md) and [License](https://github.com/Slimefun-United/Slimefun-United/blob/master/LICENSE).
 Please also follow the templates for Issues and Pull Requests we provide.
@@ -79,9 +79,9 @@ More or better Unit Tests are always good to have, so feel free to submit a Test
 We are using [Junit 5 - Jupiter](https://github.com/junit-team/junit5/) and [MockBukkit](https://github.com/seeseemelk/MockBukkit) as our testing environment.<br>
 Every new Unit Test should have a `@DisplayName` annotation with a plain text description on what the Unit Test tests.
 
-## :toolbox: How to compile ZentrixFun United
+## :toolbox: How to compile ZentrixFun
 ZentrixFun is written in Java and uses [Maven](https://maven.apache.org/) for compilation.<br>
-To compile ZentrixFun United yourself, follow these steps:
+To compile ZentrixFun yourself, follow these steps:
 
 1. Clone the project via git<br>
    `$ git clone https://github.com/Slimefun-United/Slimefun-United.git`

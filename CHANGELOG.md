@@ -1,6 +1,6 @@
 # ZentrixFun 1.0.0 — 5 December 2026
 
-This is the first ZentrixFun release line based on ZentrixFun United.
+This is the first ZentrixFun release line based on ZentrixFun.
 
 - Rebranded the server plugin as ZentrixFun while exposing `ZentrixFun` through Paper's `provides` compatibility alias.
 - Targeted Paper API 26.3 and Java 25; updated the plugin API version and Minecraft version detection for calendar-style versions.
@@ -13,7 +13,7 @@ This is the first ZentrixFun release line based on ZentrixFun United.
 ---
 
 # Table of contents
-## ZentrixFun United:
+## ZentrixFun:
 - [Release 4.10 (12 Jan 2026)](#release-410-12-jan-2026)
 
 ## Legacy ZentrixFun:

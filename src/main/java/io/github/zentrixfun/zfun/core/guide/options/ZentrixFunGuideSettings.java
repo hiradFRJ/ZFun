@@ -126,7 +126,7 @@ public final class ZentrixFunGuideSettings {
            "&7Forks: &e" + github.getForks(),
            "&7Stars: &e" + github.getStars(),
            "",
-           "&7&oZentrixFun United is a community project,",
+           "&7&oZentrixFun is a community project,",
            "&7&othe source code is available on GitHub",
            "&7&oand if you want to keep this Plugin alive,",
            "&7&othen please consider contributing to it",

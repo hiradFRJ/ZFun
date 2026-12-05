@@ -10,7 +10,7 @@
 
 > [!IMPORTANT]
 > **ZentrixFun 1.0.0** targets **Minecraft Java Edition 26.3**, **Paper API 26.3**, and **Java 25+**.
-> This is a continuation fork of ZentrixFun United. The Java API now uses the io.github.zentrixfun.zfun namespace. Existing Addons must be updated and recompiled against the ZentrixFun API.
+> This is a continuation fork of ZentrixFun. The Java API now uses the io.github.zentrixfun.zfun namespace. Existing Addons must be updated and recompiled against the ZentrixFun API.
 > The plugin provides the old `ZentrixFun` dependency/lookup name. On first startup, `plugins/ZentrixFun` is moved to `plugins/ZentrixFun` only when the new folder is empty. Back up your server before upgrading.
 > Addon binary compatibility still needs validation against each Addon and is not certified as complete.
 
@@ -30,7 +30,7 @@ Currently, ZentrixFun has added more than **500 new items/crafting recipes**
 At the same time, ZentrixFun also has a wide variety of addon plugins to choose from!<br>
 Check out the [Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons) to find the addons you want!
 
-Download [SlimeGlue](https://github.com/Xzavier0722/SlimeGlue/) to ensure compatibility between ZentrixFun United and other protection plugins
+Download [SlimeGlue](https://github.com/Xzavier0722/SlimeGlue/) to ensure compatibility between ZentrixFun and other protection plugins
 
 ### :information_source: About this project
 
@@ -52,7 +52,7 @@ The full development roadmap, including storage migration, localization, and mod
 
 ### :world_map: Navigation
 
-* **[Download ZentrixFun United](#floppy_disk-downloading-zentrixfun)**
+* **[Download ZentrixFun](#floppy_disk-downloading-zentrixfun)**
 * **[Compatibility](#electric_plug-compatibility)**
 * **[Discord Server](#our-discord-server)**
 * **[Bug Reports](https://github.com/hiradFRJ/ZFun/issues)**
@@ -61,7 +61,7 @@ The full development roadmap, including storage migration, localization, and mod
 
 ---
 
-## :floppy_disk: Downloading ZentrixFun United
+## :floppy_disk: Downloading ZentrixFun
 
 (See also: [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun))
 
@@ -98,7 +98,7 @@ More download platforms may be added in the future. You can also request one.
 
 ## :electric_plug: Compatibility
 
-ZentrixFun United is designed to support old saves, which previously used official ZentrixFun builds (master/dev/experimental branches)
+ZentrixFun is designed to support old saves, which previously used official ZentrixFun builds (master/dev/experimental branches)
 and Gugu Project's fork of ZentrixFun.
 
 You can also request compatibility with saves, which used other forks of ZentrixFun.
@@ -116,7 +116,7 @@ You can also request compatibility with saves, which used other forks of Zentrix
 | Hybrid servers (Arclight, Mohist, etc.) | :x:                                                                   |
 | Fabric / Forge / NeoForge               | :x: (it's not a mod!)                                                 |
 
-Most forks of Paper should be compatible with ZentrixFun United.
+Most forks of Paper should be compatible with ZentrixFun.
 
 ---
 
@@ -126,13 +126,13 @@ Most forks of Paper should be compatible with ZentrixFun United.
 :warning: This section still hasn't been updated! Some pieces of information may be outdated or incorrect!
 
 <details>
-<summary>How to add ZentrixFun United as a dependency?</summary>
+<summary>How to add ZentrixFun as a dependency?</summary>
 
 Dough United can easily be included in Gradle ([Groove](#adding-zentrixfun-via-gradle-groovy) and [Kotlin](#adding-zentrixfun-via-gradle-kotlin)) and [Maven](#adding-zentrixfun-via-maven) using Maven Central or JitPack.
 
-### Adding ZentrixFun United via Gradle (Groovy)
+### Adding ZentrixFun via Gradle (Groovy)
 
-Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -147,9 +147,9 @@ dependencies {
 }
 ```
 
-### Adding ZentrixFun United via Gradle (Kotlin)
+### Adding ZentrixFun via Gradle (Kotlin)
 
-Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -164,9 +164,9 @@ dependencies {
 }
 ```
 
-### Adding ZentrixFun United via Maven
+### Adding ZentrixFun via Maven
 
-Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun United: <br />
+Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun: <br />
 [![](https://jitpack.io/v/Slimefun-United/Slimefun-United.svg)](https://jitpack.io/#Slimefun-United/Slimefun-United)
 
 #### JitPack
@@ -191,19 +191,19 @@ Simply replace `[ZF VERSION]` with the most up-to-date version of ZentrixFun Uni
 
 </details>
 
-### :bricks: Compiling ZentrixFun United
+### :bricks: Compiling ZentrixFun
 
 <details>
-<summary>How to compile ZentrixFun United?</summary>
+<summary>How to compile ZentrixFun?</summary>
 
-To compile ZentrixFun United, you must first install [Git](https://git-scm.com/)
+To compile ZentrixFun, you must first install [Git](https://git-scm.com/)
 
 Open a terminal or command prompt in the location where you want to store the code and run the following command:
 
 ```bash
 git clone https://github.com/Slimefun-United/Slimefun-United.git --depth=1
 ```
-This will pull ZentrixFun United's code to your local machine.
+This will pull ZentrixFun's code to your local machine.
 
 Finally, open the `ZentrixFun-United` folder, and open a terminal or command prompt in that folder and enter the following command to compile:
 - If you are on Windows: `.\mvnw.cmd package`
@@ -238,7 +238,7 @@ We have our own Discord server related to our project, which you can use to get 
 
 <p align="center">
   <a href="https://discord.gg/C8M6nPyDu6">
-    <img src="https://discord.com/api/guilds/588806119544061968/widget.png?style=banner3" alt="Discord invite to ZentrixFun United server"/>
+    <img src="https://discord.com/api/guilds/588806119544061968/widget.png?style=banner3" alt="Discord invite to ZentrixFun server"/>
   </a>
 </p>
 
@@ -287,8 +287,8 @@ The Gugu Project's wiki is maintained by [@ybw0014](https://github.com/ybw0014).
 
 * [What is ZentrixFun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
 * [How to install ZentrixFun](https://github.com/Slimefun/Slimefun4/wiki/Installing-Slimefun)
-* [ZentrixFun 4 Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
-* [ZentrixFun 4 Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
+* [ZentrixFun Addon List](https://github.com/Slimefun/Slimefun4/wiki/Addons)
+* [ZentrixFun Addon Development Guide](https://github.com/Slimefun/Slimefun4/wiki/Developer-Guide)
 * [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
 * [FAQ](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
 * [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
@@ -299,16 +299,16 @@ The Gugu Project's wiki is maintained by [@ybw0014](https://github.com/ybw0014).
 
 ## :handshake: Contributing to the Project
 
-ZentrixFun United is an open-source project licensed under the [GNU GPLv3](https://github.com/Slimefun/Slimefun4/blob/master/LICENSE).
+ZentrixFun is an open-source project licensed under the [GNU GPLv3](https://github.com/Slimefun/Slimefun4/blob/master/LICENSE).
 Over 100 people have contributed to this and the original ZentrixFun, and they are amazing.
-We encourage you to contribute to ZentrixFun United by submitting PRs. Your contributions keep ZentrixFun alive <3.
+We encourage you to contribute to ZentrixFun by submitting PRs. Your contributions keep ZentrixFun alive <3.
 You can also propose forks with interesting features to be merged with this project.
 
 ---
 
 ## :exclamation: Disclaimer
 
-ZentrixFun United uses multiple systems to collect plugin usage data and has auto-update functionality to push new versions to you.
+ZentrixFun uses multiple systems to collect plugin usage data and has auto-update functionality to push new versions to you.
 The plugin does not collect personal information stored in any form. The types of information collected can be seen below.
 
 Of course, you can disable data telemetry and auto-updates at any time.
@@ -316,7 +316,7 @@ Of course, you can disable data telemetry and auto-updates at any time.
 <details>
   <summary>Auto-Updates</summary>
 
-ZentrixFun United uses GitHub API to check for and download updates.
+ZentrixFun uses GitHub API to check for and download updates.
 Auto-updates are enabled by default, but you can choose to disable them in `/plugins/ZentrixFun/config.yml`.
 We strongly recommend keeping auto-updates enabled to ensure you get the latest features/fixes.
 
@@ -324,7 +324,7 @@ The Gugu Project's version uses GitHub API + GuizhanBuild API for updates.
 
 ---
 
-ZentrixFun United also uses its own analytics system to collect anonymous information about the performance of this plugin.<br>
+ZentrixFun also uses its own analytics system to collect anonymous information about the performance of this plugin.<br>
 This is solely for statistical purposes, as we are interested in how it's performing for all servers.<br>
 All available data is anonymous and aggregated, at no point can we see individual server information.<br>
 
@@ -335,7 +335,7 @@ You can also disable this behaviour under `/plugins/ZentrixFun/config.yml`.<br>
 <details>
   <summary>Anonymous Server Data</summary>
 
-ZentrixFun United uses [bStats](https://bstats.org/plugin/bukkit/Slimefun/4574) to collect anonymous information about the plugin because we are interested in how server players use the plugin.
+ZentrixFun uses [bStats](https://bstats.org/plugin/bukkit/Slimefun/4574) to collect anonymous information about the plugin because we are interested in how server players use the plugin.
 However, all data published on bStats is anonymous, and we absolutely cannot trace back to specific servers or players based on the reported data.
 All collected data is publicly accessible: https://bstats.org/plugin/bukkit/Slimefun/4574
 
@@ -347,7 +347,7 @@ Learn more by checking out [bStats Privacy Policy](https://bstats.org/privacy-po
 <details>
   <summary>GitHub Data</summary>
 
-ZentrixFun United uses the [GitHub API](https://api.github.com/) to collect usage data about this open-source project.
+ZentrixFun uses the [GitHub API](https://api.github.com/) to collect usage data about this open-source project.
 Rest assured, your Minecraft server information will not be sent to GitHub.
 
 This information includes but is not limited to:
@@ -363,7 +363,7 @@ This information includes but is not limited to:
 </details>
 
 Additionally, the plugin also uses [textures.minecraft.net](https://www.minecraft.net/en-us) to obtain collaborators' Minecraft skins.
-Please note: ZentrixFun United is not affiliated with Mojang Studios or Minecraft.
+Please note: ZentrixFun is not affiliated with Mojang Studios or Minecraft.
 
 ---
 
