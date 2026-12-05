@@ -163,7 +163,7 @@ def transform_content(path: str, text: str) -> str:
             addon_import = "import io.github.zentrixfun.zfun.api.ZentrixFunAddon;"
             if addon_import not in text:
                 raise RuntimeError("Could not locate ZentrixFunAddon import for external compatibility interface")
-            text = text.replace(addon_import, marker_import + "\\n" + addon_import, 1)
+            text = text.replace(addon_import, marker_import + "\n" + addon_import, 1)
         declaration = "implements ZentrixFunAddon {"
         compatible_declaration = "implements ZentrixFunAddon, " + external_comp_interface + " {"
         if declaration in text:
