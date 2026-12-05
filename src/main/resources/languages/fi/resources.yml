@@ -5,7 +5,7 @@ tooltips:
   unit: 'Yksikkö'
   units: 'Yksiköt'
 resources:
-  slimefun:
+  zentrixfun:
     oil: 'Öljy'
     salt: 'Suola'
     uranium: 'Uraani'

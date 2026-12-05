@@ -13,12 +13,12 @@ guide:
     inventory: 'Caută pentru: %item%'
   tooltips:
     versions-notice: 'Acestea sunt foarte importante atunci când raportezi problemele!'
-    wiki: 'Vezi acest articol pe Wiki-ul Slimefun Oficial'
+    wiki: 'Vezi acest articol pe Wiki-ul ZentrixFun Oficial'
   pages:
     previous: 'Pagina anterioară'
     next: 'Pagina următoare'
   back:
-    guide: 'Inapoi la Ghidul Slimefun'
+    guide: 'Inapoi la Ghidul ZentrixFun'
   languages:
     selected-language: 'Selectare actuală:'
     select: 'Click pentru a selecta această limbă'
@@ -28,12 +28,12 @@ guide:
       name: '&aLipseste ceva?'
       lore: 'Click pentru a adăuga propria ta traducere'
   title:
-    main: 'Ghid Slimefun'
+    main: 'Ghid ZentrixFun'
     settings: 'Setări și informații'
     languages: 'Selectați limba preferată'
-    credits: 'Contribuitori Slimefun4'
-    wiki: 'Wiki Slimefun4'
-    addons: 'Addons pentru Slimefun4'
+    credits: 'Contribuitori ZentrixFun4'
+    wiki: 'Wiki ZentrixFun4'
+    addons: 'Addons pentru ZentrixFun4'
     bugs: 'Raportare Buguri'
     source: 'Cod sursă'
     versions: 'Versiuni instalate'

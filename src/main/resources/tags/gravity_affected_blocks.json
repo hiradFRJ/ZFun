@@ -6,7 +6,7 @@
         "minecraft:red_sand",
         "minecraft:scaffolding",
         "#minecraft:anvil",
-        "#slimefun:concrete_powders",
+        "#zentrixfun:concrete_powders",
         {
             "id" : "minecraft:pointed_dripstone",
             "required" : false

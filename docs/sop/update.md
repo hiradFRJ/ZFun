@@ -5,7 +5,7 @@ Last updated: 2026-01-29
 
 ## Goal
 
-This SOP will go over updating Slimefun to the newest Minecraft version, most of this will only apply to major versions, but we have also seen minor versions break things. So please read through the whole SOP and make sure you do everything applicable.
+This SOP will go over updating ZentrixFun to the newest Minecraft version, most of this will only apply to major versions, but we have also seen minor versions break things. So please read through the whole SOP and make sure you do everything applicable.
 
 ## Updating
 
@@ -35,10 +35,10 @@ The final and most important step is testing this in game. While I'd love for ou
 
 To do this, you will need to build the plugin with `mvn clean package` and then copy the jar from `target/` to your server's `plugins/` folder. Once you've done this, start the server. You will want to test various things but the things we always want covered are:
 * Commands, verify running a few commands work
-  * `/sf versions`
-  * `/sf cheat`
-  * `/sf search`
-* Items, verify you can use a few items (you can grab these from `/sf cheat`)
+  * `/zf versions`
+  * `/zf cheat`
+  * `/zf search`
+* Items, verify you can use a few items (you can grab these from `/zf cheat`)
   * Wind staff
   * One of the talismans
   * One of the backpacks

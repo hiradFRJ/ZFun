@@ -2,12 +2,12 @@
 commands:
   help: Zobrazí tuto  nápovědu
   cheat: Umožní našvindlovat si věci
-  give: Dá hráči vybrané Slimefun předměty
-  guide: Dá Slimefun příručku
+  give: Dá hráči vybrané ZentrixFun předměty
+  guide: Dá ZentrixFun příručku
   teleporter: Zobrazí záchytné body ostatních hráčů
   versions: Zobrazí všechny nainstalované doplňky
   search: Vyhledá v příručce daný předmět
-  open_guide: Otevře Slimefun příručku bez použití knihy
+  open_guide: Otevře ZentrixFun příručku bez použití knihy
   stats: Ukáže statistiky hráče
   research:
     description: Odemkne či resetuje výzkum daného hráče
@@ -24,7 +24,7 @@ commands:
     charge-success: Předmět byl nabit!
     not-rechargeable: Tento předmět nelze nabít!
   timings:
-    description: Timings pro Slimefun a jeho doplňky
+    description: Timings pro ZentrixFun a jeho doplňky
     please-wait: '&ePočkej, prosím, vteřinu… Výsledky přicházejí!'
     verbose-player: '&4Tato vlajka nemůže být použita hráčem!'
     unknown-flag: '&4Neplatná vlajka: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Klikni pro otevření'
     versions-notice: 'To jsou velmi důležité při hlášení chyb!'
-    wiki: 'Zobrazit tento předmět na oficiální Slimefun Wiki'
+    wiki: 'Zobrazit tento předmět na oficiální ZentrixFun Wiki'
     recipes:
       machine: 'Recepty vytvářené tímto strojem'
       miner: 'Materiály, které můžeš získat tímto těžebním robotem'
@@ -65,7 +65,7 @@ guide:
     next: 'Následující strana'
   back:
     title: 'Zpět'
-    guide: 'Zpět do Slimefun příručky'
+    guide: 'Zpět do ZentrixFun příručky'
     settings: 'Zpět do panelu nastavení'
   languages:
     updated: '&aTvůj jazyk byl úspěšně nastaven na: &b%lang%'
@@ -76,7 +76,7 @@ guide:
     description:
       - '&7Nyní máš možnost změnit'
       - '&7jazyk, ve kterém ti bude'
-      - '&7Slimefun prezentován. Předměty'
+      - '&7ZentrixFun prezentován. Předměty'
       - '&7nelze prozatím přeložit.'
     translations:
       name: '&aChybí zde něco?'
@@ -100,12 +100,12 @@ guide:
           - '&7když budete zkoumat předmět.'
         click: '&eKliknutím zapnete animace výzkumu'
   title:
-    main: 'Slimefun příručka'
+    main: 'ZentrixFun příručka'
     settings: 'Nastavení a informace'
     languages: 'Zvol svůj preferovaný jazyk'
-    credits: 'Slimefun4 pomocníci'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Doplňky pro Slimefun4'
+    credits: 'ZentrixFun4 pomocníci'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'Doplňky pro ZentrixFun4'
     bugs: 'Nahlášení chyb'
     source: 'Zdrojový kód'
     versions: 'Nainstalovaná verze'
@@ -115,9 +115,9 @@ guide:
     profile-link: 'Klikni pro navštívení jeho profilu na GitHubu'
     open: 'Klikni pro zobrazení našich pomocníků'
     description:
-      - '&7Slimefun je open-source projekt'
+      - '&7ZentrixFun je open-source projekt'
       - '&7udržován velkou komunitou lidí.'
-      - '&7Na Slimefunu za všechny ty roky pracovalo'
+      - '&7Na ZentrixFunu za všechny ty roky pracovalo'
       - '&7přes &e%contributors% &7lidí.'
     roles:
       developer: '&6Vývojář'
@@ -144,7 +144,7 @@ messages:
   disabled-item: "&4&lTahle věc není povolená!\nJak jsi ji vůbec dostal?"
   no-tome-yourself: '&cNemůžeš použít svůj &4Tome of Knowledge&c...'
   multimeter: '&bEnergie: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4S pigliny nemůžeš vyměňovat Slimefun předměty'
+  piglin-barter: '&4S pigliny nemůžeš vyměňovat ZentrixFun předměty'
   bee-suit-slow-fall: '&eTvé Bee Wings ti pomohou bezpečně a pomalu se vrátit na zem'
   multi-tool:
     mode-change: '&b%device% mód změněn na: &9%mode%'
@@ -206,7 +206,7 @@ messages:
     anchor-set: '&aÚspěšně nastavena kotva:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Musíš držet Climbing Picks v obou rukou pro jeho použití!'
-    wrong-material: '&cNa tento povrch nemůžeš vylézt. Zkontroluj Slimefun Guide, kde najdeš další informace!'
+    wrong-material: '&cNa tento povrch nemůžeš vylézt. Zkontroluj ZentrixFun Guide, kde najdeš další informace!'
   fire-extinguish: '&7Uhasil ses'
   cannot-place: '&cZde nemůžeš položit blok!'
   no-pvp: '&cZde nemůžeš bojovat s hráči!'
@@ -281,23 +281,23 @@ machines:
     no-permission: '&4Zdá se, že zde nemáš oprávnění používat průmyslového horníka!'
     finished: '&eTvůj průmysloví horník dokončil práci! Získal %ores% rud!'
 anvil:
-  not-working: '&4Předměty ze Slimefunu nelze použít v kovadlině!'
-  mcmmo-salvaging: '&4Nemůžeš zachránit Slimefun předměty!'
+  not-working: '&4Předměty ze ZentrixFunu nelze použít v kovadlině!'
+  mcmmo-salvaging: '&4Nemůžeš zachránit ZentrixFun předměty!'
 brewing_stand:
-  not-working: '&4Nemůžeš používat Slimefun předměty ve varném stojanu!'
+  not-working: '&4Nemůžeš používat ZentrixFun předměty ve varném stojanu!'
 cartography_table:
-  not-working: '&4Nemůžeš použít Slimefun předměty v kartografickém stole!'
+  not-working: '&4Nemůžeš použít ZentrixFun předměty v kartografickém stole!'
 smithing_table:
-  not-working: '&4Nemůžeš použít Slimefun předmět jako kovářský materiál!'
+  not-working: '&4Nemůžeš použít ZentrixFun předmět jako kovářský materiál!'
 villagers:
-  no-trading: '&4Nemůžeš vyměňovat Slimefun předměty s vesničany!'
+  no-trading: '&4Nemůžeš vyměňovat ZentrixFun předměty s vesničany!'
 backpack:
   already-open: '&cBohužel, tento batoh je již otevřený někde jinde!'
   no-stack: '&cNemůžeš shromažďovat batohy'
 workbench:
-  not-enhanced: '&4Nemůžeš použít předměty ze Slimefunu v normální pracovním stole'
+  not-enhanced: '&4Nemůžeš použít předměty ze ZentrixFunu v normální pracovním stole'
 cauldron:
-  no-discoloring: '&4Nemůžeš odebrat barvu ze Slimefun brnění'
+  no-discoloring: '&4Nemůžeš odebrat barvu ze ZentrixFun brnění'
 gps:
   deathpoint: '&4Bod úmrtí &7%date%'
   waypoint:

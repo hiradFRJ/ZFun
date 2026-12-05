@@ -1,11 +1,11 @@
 ---
 resources:
-  slimefun:
+  zentrixfun:
     nether_ice: Ghiaccio del Nether
     oil: Petrolio
     salt: Sale
     uranium: Uranio
-  slimefunorechunks:
+  zentrixfunorechunks:
     aluminum_ore_chunk: Pezzo di Minerale di Alluminio
     cobalt_ore_chunk: Pezzo di Minerale di Cobalto
     copper_ore_chunk: Pezzo di Minerale di Rame

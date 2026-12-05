@@ -2,12 +2,12 @@
 commands:
   help: Muestra estos mensajes de ayuda.
   cheat: Te da objetos con trucos.
-  give: Da a alguien algún objeto de Slimefun.
-  guide: Obtén la guia de Slimefun.
+  give: Da a alguien algún objeto de ZentrixFun.
+  guide: Obtén la guia de ZentrixFun.
   teleporter: Ve los  Waypoints de otros jugadores.
   versions: Lista los Addons instalados.
   search: Busca en la guía el término dado.
-  open_guide: Abre la guía de Slimefun sin usar el libro.
+  open_guide: Abre la guía de ZentrixFun sin usar el libro.
   stats: Muestra algunos Stats de un Jugador.
   research:
     description: Desbloquea/Reinicia el conocimiento para un jugador.
@@ -24,7 +24,7 @@ commands:
     charge-success: El Ítem ha sido cargado!
     not-rechargeable: Este ítem no puede ser cargado!
   timings:
-    description: Timings para Slimefun y sus addon
+    description: Timings para ZentrixFun y sus addon
     please-wait: '&ePor favor, espere un segundo... ¡Los resultados están llegando!'
     verbose-player: '&4La flag verbose no puede ser usada por un jugador!'
     unknown-flag: '&4flag desconocida: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Clic para abrir'
     versions-notice: '¡Esto es muy importante cuando se reportan bugs!'
-    wiki: 'Ve este objeto en la wiki oficial de Slimefun'
+    wiki: 'Ve este objeto en la wiki oficial de ZentrixFun'
     recipes:
       machine: 'Recetas hechas en esta máquina'
       miner: 'Recursos que puedes obtener con el Miner'
@@ -65,7 +65,7 @@ guide:
     next: 'Página siguiente'
   back:
     title: 'Volver'
-    guide: 'Volver a la guía de Slimefun'
+    guide: 'Volver a la guía de ZentrixFun'
     settings: 'Volver al panel de configuración'
   languages:
     updated: '&aTu lenguaje fue cambiado a: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Click para seleccionar un nuevo lenguaje'
     description:
       - '&7Ahora tienes la opción de cambiar'
-      - '&7el idioma en el que Slimefun'
+      - '&7el idioma en el que ZentrixFun'
       - '&7se le presentará. Los objetos'
       - '&7no pueden ser traducidos por ahora.'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7al investigar un objeto.'
         click: '&eHaz clic para activar la animación de aprendizaje'
   title:
-    main: 'Guía de Slimefun.'
+    main: 'Guía de ZentrixFun.'
     settings: 'Configuración e Información.'
     languages: 'Selecciona tu idioma.'
-    credits: 'Colaboradores de Slimefun4'
-    wiki: 'Wiki de Slimefun4'
-    addons: 'Complementos para Slimefun4'
+    credits: 'Colaboradores de ZentrixFun4'
+    wiki: 'Wiki de ZentrixFun4'
+    addons: 'Complementos para ZentrixFun4'
     bugs: 'Reportes de Bugs'
     source: 'Código base'
     versions: 'Versiones instaladas'
@@ -115,10 +115,10 @@ guide:
     profile-link: 'Cliquea para visitar su perfil en GitHub.'
     open: 'Cliquea para ver nuestros contribuyentes'
     description:
-      - '&7Slimefun es un proyecto open-source'
+      - '&7ZentrixFun es un proyecto open-source'
       - '&7mantenido por una gran comunidad.'
       - '&7Mas de &e%contributors% &7personas han trabajado en'
-      - '&7Slimefun en todos estos años.'
+      - '&7ZentrixFun en todos estos años.'
     roles:
       developer: '&6Desarrollador'
       wiki: '&3Editor de Wiki'
@@ -144,7 +144,7 @@ messages:
   disabled-item: '&4&l¡Este item ha sido desactivado! ¿Cómo es que lo tienes?'
   no-tome-yourself: '&cNo puedes usar el &4Tome of Knowledge &cen ti mismo...'
   multimeter: '&bEnergía almacenada: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4No puedes trocar con piglins usando objetos de Slimefun'
+  piglin-barter: '&4No puedes trocar con piglins usando objetos de ZentrixFun'
   bee-suit-slow-fall: '&eTus alas de Abeja te ayudarán a llegar seguro y lento al piso'
   multi-tool:
     mode-change: '&b%device% modo cambiado a: &9%mode%'
@@ -206,7 +206,7 @@ messages:
     anchor-set: '&aAncla establecida con éxito:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Necesitas sostener Climbing Picks con las 2 manos para usarlos!'
-    wrong-material: '&cNo puedes escalar esta superficie. Mira tu guia de Slimefun para mas info!'
+    wrong-material: '&cNo puedes escalar esta superficie. Mira tu guia de ZentrixFun para mas info!'
   fire-extinguish: '&7Has dejado de quemarte.'
   cannot-place: '&c¡No puedes colocar ese bloque ahí!'
   no-pvp: '&c¡No puedes pelear aquí!'
@@ -281,23 +281,23 @@ machines:
     no-permission: '&4¡No tienes permisos para operar un Industrial Miner aquí!'
     finished: '&e?¡Tu Industrial Miner ha acabado! ¡Obtuvo un total de %ores% mineral(es)!'
 anvil:
-  not-working: '&4¡No puedes usar objetos de Slimefun en un yunque!'
-  mcmmo-salvaging: '&4No puedes salvar items de Slimefun!'
+  not-working: '&4¡No puedes usar objetos de ZentrixFun en un yunque!'
+  mcmmo-salvaging: '&4No puedes salvar items de ZentrixFun!'
 brewing_stand:
-  not-working: '&4¡No puedes usar objetos de Slimefun en un soporte para pociones!'
+  not-working: '&4¡No puedes usar objetos de ZentrixFun en un soporte para pociones!'
 cartography_table:
-  not-working: '&4No puedes usar items de Slimefun en una Mesa de Cartografía!'
+  not-working: '&4No puedes usar items de ZentrixFun en una Mesa de Cartografía!'
 smithing_table:
-  not-working: '&4! No puedes usar este objeto de Slimefun, como un material de herrería!'
+  not-working: '&4! No puedes usar este objeto de ZentrixFun, como un material de herrería!'
 villagers:
-  no-trading: '&4¡No puedes comerciar objetos de Slimefun con los aldeanos!'
+  no-trading: '&4¡No puedes comerciar objetos de ZentrixFun con los aldeanos!'
 backpack:
   already-open: '&cPerdón, ¡Esta mochila esta abierta en otro lugar!'
   no-stack: '&cNo puedes juntar mochilas.'
 workbench:
-  not-enhanced: '&4No puedes usar objetos de Slimefun en una mesa de crafteo normal.'
+  not-enhanced: '&4No puedes usar objetos de ZentrixFun en una mesa de crafteo normal.'
 cauldron:
-  no-discoloring: '&4No puedes descolorar Armaduras de Slimefun'
+  no-discoloring: '&4No puedes descolorar Armaduras de ZentrixFun'
 gps:
   deathpoint: '&4Punto de Muerte &7%date%'
   waypoint:

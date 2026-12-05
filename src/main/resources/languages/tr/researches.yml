@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Bastonlar
   portable_crafter: Portatif Üretim Masası
   fortune_cookie: Şans Kurabiyesi
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Kaktüs Takımı
   gold_pan: Altın Tavası
   magical_book_cover: Sihirli Kitap Eşleme
-  slimefun_metals: Yeni Metaller
+  zentrixfun_metals: Yeni Metaller
   ore_crusher: Maden Katlama
   bronze: Bronz Üretimi
   alloys: Gelişmiş Alaşımlar

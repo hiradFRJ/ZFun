@@ -2,12 +2,12 @@
 commands:
   help: Показва този помощен екран
   cheat: Позволява Ви да чийтвате Предмети
-  give: Позволява Ви да давате на някого Slimefun Предмети
-  guide: Дава ви Slimefun Ръководство
+  give: Позволява Ви да давате на някого ZentrixFun Предмети
+  guide: Дава ви ZentrixFun Ръководство
   teleporter: Вижте пътни точки на други играчи
   versions: Лист с всички инсталирани Добавки
   search: Претърсва вашето Ръководство за даден термин / предмет
-  open_guide: Отваря Ви Slimefun Ръководството без да използвате книгата
+  open_guide: Отваря Ви ZentrixFun Ръководството без да използвате книгата
   stats: Показва Статистики относно даден Играч
   research:
     description: Отключва/Рестартира проучванията на даден играч
@@ -24,7 +24,7 @@ commands:
     charge-success: Предмета е зареден!
     not-rechargeable: Този предмет не може да бъде зареждан
   timings:
-    description: Timings относно Slimefun и неговите добавки
+    description: Timings относно ZentrixFun и неговите добавки
     please-wait: '&eМоля изчакайте няколко секунди... Резултатите се обработват!'
     verbose-player: '&4Verbose флага не може да бъде използван от Играч!'
     unknown-flag: '&4Непознат флаг: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Натисни, за да отвориш'
     versions-notice: 'Тези са много важни, когато докладвате бъгове!'
-    wiki: 'Вижте този Предмет в официалното Уики на Slimefun'
+    wiki: 'Вижте този Предмет в официалното Уики на ZentrixFun'
     recipes:
       machine: 'Рецепти направени в тази Машина'
       miner: 'Ресурси, които може да получите с този Копач'
@@ -65,7 +65,7 @@ guide:
     next: 'Следваща страница'
   back:
     title: 'Обратно'
-    guide: 'Върнете се обратно в Slimefun Ръководството'
+    guide: 'Върнете се обратно в ZentrixFun Ръководството'
     settings: 'Върнете се обратно в Панела с Настройки(Settings Panel)'
   languages:
     updated: '&aВашия език бе успешно зададен на: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Натисни, за да избереш нов език'
     description:
       - '&7Сега имаш опцията да промениш'
-      - '&7езика, на който е Slimefun'
+      - '&7езика, на който е ZentrixFun'
       - '&7той ще се промени само за теб. Предметите'
       - '&7не могат да бъдат преведени за момента.'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7при проучване на нов предмет.'
         click: '&eНатисни, за да включиш анимацията при разучаване'
   title:
-    main: 'Slimefun Ръководство'
+    main: 'ZentrixFun Ръководство'
     settings: 'Настройки & Информация'
     languages: 'Изберете вашия предпочитан език'
-    credits: 'Slimefun4 Контрибутори'
-    wiki: 'Slimefun4 Уики'
-    addons: 'Добавки за Slimefun4'
+    credits: 'ZentrixFun4 Контрибутори'
+    wiki: 'ZentrixFun4 Уики'
+    addons: 'Добавки за ZentrixFun4'
     bugs: 'Бъг Доклади'
     source: 'Програмен Код'
     versions: 'Инсталирани версии'
@@ -115,10 +115,10 @@ guide:
     profile-link: 'Натиснете, за да видите техния профил в GitHub'
     open: 'Натисни, за да видиш нашите контрибутори'
     description:
-      - '&7Slimefun е проект с отворен код'
+      - '&7ZentrixFun е проект с отворен код'
       - '&7и е поддържан от голямо общество от хора.'
       - '&7Над &e%contributors% &7хора са работили върху'
-      - '&7Slimefun през всички тези години.'
+      - '&7ZentrixFun през всички тези години.'
     roles:
       developer: '&6Девелопър'
       wiki: '&3Уики Редактатор'
@@ -144,7 +144,7 @@ messages:
   disabled-item: '&4&lТози Предмет е изключен! Как изобщо сте го взели?'
   no-tome-yourself: '&cНе може да използвате &4Tome of Knowledge &cвърху себе си...'
   multimeter: '&bСкладирана Енергия: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Не може да разменяте предмети с Пиглините използвайки предмети от Slimefun'
+  piglin-barter: '&4Не може да разменяте предмети с Пиглините използвайки предмети от ZentrixFun'
   bee-suit-slow-fall: '&eВашите Bee Wings ще Ви помогнат да стигнете до земята безопасно и бавно.'
   multi-tool:
     mode-change: '&b%device% режим на устройството променен на: &9%mode%'
@@ -206,7 +206,7 @@ messages:
     anchor-set: '&aУспешно сложен Anchor:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Трябва да държите Climbing Picks и в двете си ръце, за да ги използвате!'
-    wrong-material: '&cНе може да се изкачвате по тази повърхност. Проверете вашето Slimefun Ръководство за повече информация!'
+    wrong-material: '&cНе може да се изкачвате по тази повърхност. Проверете вашето ZentrixFun Ръководство за повече информация!'
   fire-extinguish: '& 7Вие се самоугасихте'
   cannot-place: '&cНе може да поставите този блок там!'
   no-pvp: '&cНе може да се биете тук!'
@@ -281,23 +281,23 @@ machines:
     no-permission: '&4Изглежда, че нямате право да работите с Индустриален Копач тук!'
     finished: '&eВашия Индустриален Копач прикючи своята работа! Той е събрал общо %ores% руда(и)!'
 anvil:
-  not-working: '&4Не може да използвате Slimefun предмети в обикновенна наковалния!'
-  mcmmo-salvaging: '&4Не може да разглобявате Slimefun предмети на mcMMO наковалнията!'
+  not-working: '&4Не може да използвате ZentrixFun предмети в обикновенна наковалния!'
+  mcmmo-salvaging: '&4Не може да разглобявате ZentrixFun предмети на mcMMO наковалнията!'
 brewing_stand:
-  not-working: '&4Не може да използвате Slimefun предмети в brewing stand!'
+  not-working: '&4Не може да използвате ZentrixFun предмети в brewing stand!'
 cartography_table:
-  not-working: '&4Не може да използвате Slimefun предмети в картографска маса!'
+  not-working: '&4Не може да използвате ZentrixFun предмети в картографска маса!'
 smithing_table:
-  not-working: '&4Не можеш да използваш Slimefun предмет, като материал при коване!'
+  not-working: '&4Не можеш да използваш ZentrixFun предмет, като материал при коване!'
 villagers:
-  no-trading: '&4Не може да търгувате Slimefun предмети със Селяните!'
+  no-trading: '&4Не може да търгувате ZentrixFun предмети със Селяните!'
 backpack:
   already-open: '&cСъжалявам, но тази Раница е отворена някъде другаде!'
   no-stack: '&cНе може да стаквате Раници'
 workbench:
-  not-enhanced: '&4Не може да използвате Slimefun предмети в нормална работна маса'
+  not-enhanced: '&4Не може да използвате ZentrixFun предмети в нормална работна маса'
 cauldron:
-  no-discoloring: '&4Не можете да обезцветявате Slimefun брони'
+  no-discoloring: '&4Не можете да обезцветявате ZentrixFun брони'
 gps:
   deathpoint: '&4Локация на Умиране &7%date%'
   waypoint:

@@ -2,12 +2,12 @@
 commands:
   help: Affiche cet écran d'aide
   cheat: Vous permet de vous donnez des objets
-  give: Donne à quelqu'un des objets Slimefun
-  guide: Vous donne un guide Slimefun
+  give: Donne à quelqu'un des objets ZentrixFun
+  guide: Vous donne un guide ZentrixFun
   teleporter: Affiche les waypoints d'un autre joueur
   versions: Affiche toutes les extensions  installées
   search: Recherche dans votre guide le terme donné
-  open_guide: Ouvre le guide de Slimefun sans utiliser le livre
+  open_guide: Ouvre le guide de ZentrixFun sans utiliser le livre
   stats: Affiche les statistiques d'un joueur
   research:
     description: Déverrouille/réinitialise les recherches d'un joueur
@@ -24,7 +24,7 @@ commands:
     charge-success: L'objet a été chargé !
     not-rechargeable: Cet objet ne peut pas être chargé !
   timings:
-    description: Timings pour Slimefun et ses addons
+    description: Timings pour ZentrixFun et ses addons
     please-wait: '&eAttendez s''il vous plaît, les résultats arrivent !'
     verbose-player: '&4Ce flag ne peux pas être utiliser par un joueur!'
     unknown-flag: '&4Flag inconnu: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Cliquez pour ouvrir'
     versions-notice: 'Ces informations sont très importantes lorsque vous rapportez des bugs !'
-    wiki: 'Voir cet objet sur le wiki officiel de Slimefun'
+    wiki: 'Voir cet objet sur le wiki officiel de ZentrixFun'
     recipes:
       machine: 'Recettes fabriquées dans cette machine'
       miner: 'Ressources pouvant être obtenues avec ce mineur'
@@ -65,7 +65,7 @@ guide:
     next: 'Page suivante'
   back:
     title: 'Retour'
-    guide: 'Revenir au Guide Slimefun'
+    guide: 'Revenir au Guide ZentrixFun'
     settings: 'Revenir au menu des Options'
   languages:
     updated: '&aVotre langue a été correctement définie sur : &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Cliquez pour sélectionner une nouvelle langue'
     description:
       - '&7Vous avez maintenant la possibilité de changer'
-      - '&7la langue dans laquelle Slimefun'
+      - '&7la langue dans laquelle ZentrixFun'
       - '&7vous sera présenté. Les objets'
       - '&7ne peuvent pas être traduits pour l''instant.'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7après avoir recherché un objet.'
         click: '&eCliquez pour désactiver votre animation d''apprentissage'
   title:
-    main: 'Guide Slimefun'
+    main: 'Guide ZentrixFun'
     settings: 'Paramètres et informations'
     languages: 'Choisissez votre langue'
-    credits: 'Contributeurs de Slimefun4'
-    wiki: 'Wiki Slimefun4'
-    addons: 'Extensions de Slimefun4'
+    credits: 'Contributeurs de ZentrixFun4'
+    wiki: 'Wiki ZentrixFun4'
+    addons: 'Extensions de ZentrixFun4'
     bugs: 'Signaler un bug'
     source: 'Code Source'
     versions: 'Versions installées'
@@ -115,10 +115,10 @@ guide:
     profile-link: 'Cliquez pour visiter leurs profils GitHub'
     open: 'Cliquez pour voir nos contributeurs'
     description:
-      - '&7Slimefun est un projet open-source'
+      - '&7ZentrixFun est un projet open-source'
       - '&7entretenu par une grande communauté.'
       - '&7Plus de &e%contributors% &7personnes ont travaillé sur'
-      - '&7Slimefun pendant toutes ces années.'
+      - '&7ZentrixFun pendant toutes ces années.'
     roles:
       developer: '&6Développeur'
       wiki: '&3Éditeur du wiki'
@@ -146,9 +146,9 @@ messages:
   disabled-item: '&4&lCet Item a été désactivé! Comment t''as fait pour avoir ça?'
   no-tome-yourself: '&cVous ne pouvez pas utiliser le &4Tome of Knowledge &csur vous-même...'
   multimeter: '&bÉnergie stockée: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Vous ne pouvez pas troquer des objets Slimefun avec les piglins'
+  piglin-barter: '&4Vous ne pouvez pas troquer des objets ZentrixFun avec les piglins'
   bee-suit-slow-fall: '&eVos ailes d''abeille vous aideront à revenir au sol lentement et en toute sécurité'
-  deprecated-item: '&4Cet élément est vieux et sera bientôt retiré de Slimefun.'
+  deprecated-item: '&4Cet élément est vieux et sera bientôt retiré de ZentrixFun.'
   researching-is-disabled: '&cLes recherches ont été désactivées sur ce serveur. Tout est débloqué par défaut !'
   multi-tool:
     mode-change: 'Le mode de &b%device% a été changé : &9%mode%'
@@ -210,7 +210,7 @@ messages:
     anchor-set: '&aL''ancre a été correctement définie :&e%anchor%'
   climbing-pick:
     dual-wielding: '&4Vous devez tenir les piolets d''escalade à deux mains pour les utiliser !'
-    wrong-material: '&cVous ne pouvez pas escalader cette surface. Consultez votre guide Slimefun pour plus d''informations !'
+    wrong-material: '&cVous ne pouvez pas escalader cette surface. Consultez votre guide ZentrixFun pour plus d''informations !'
   fire-extinguish: '&7Vous avez arrêté de brûler'
   cannot-place: '&cVous ne pouvez pas placer ce bloc là !'
   no-pvp: '&cVous ne pouvez pas PvP ici !'
@@ -290,23 +290,23 @@ machines:
     no-permission: '&4Vous ne semblez pas avoir la permission d''utiliser un mineur industriel ici!'
     finished: '&eYour Industrial Miner a terminé! Il a obtenu un total de %ores% minerai(s)!'
 anvil:
-  not-working: '&4Vous ne pouvez pas utiliser des objets Slimefun dans une enclume !'
-  mcmmo-salvaging: '&4Vous ne pouvez pas recycler des objets Slimefun !'
+  not-working: '&4Vous ne pouvez pas utiliser des objets ZentrixFun dans une enclume !'
+  mcmmo-salvaging: '&4Vous ne pouvez pas recycler des objets ZentrixFun !'
 brewing_stand:
-  not-working: '&4Vous ne pouvez pas utiliser d''objets Slimefun dans un alambic!'
+  not-working: '&4Vous ne pouvez pas utiliser d''objets ZentrixFun dans un alambic!'
 cartography_table:
-  not-working: '&4Vous ne pouvez pas utiliser d''objets Slimefun dans une table de cartographie !'
+  not-working: '&4Vous ne pouvez pas utiliser d''objets ZentrixFun dans une table de cartographie !'
 smithing_table:
-  not-working: '&4Vous ne pouvez pas utiliser un objet Slimefun comme matériau de forge!'
+  not-working: '&4Vous ne pouvez pas utiliser un objet ZentrixFun comme matériau de forge!'
 villagers:
-  no-trading: '&4Vous ne pouvez pas échanger des objets Slimefun avec les villageois !'
+  no-trading: '&4Vous ne pouvez pas échanger des objets ZentrixFun avec les villageois !'
 backpack:
   already-open: '&cDésolé, ce Backpack est ouvert quelque part ailleurs !'
   no-stack: '&cVous ne pouvez pas stack les Backpacks'
 workbench:
-  not-enhanced: '&4Vous ne pouvez pas utiliser d''objets Slimefun dans un établi normal'
+  not-enhanced: '&4Vous ne pouvez pas utiliser d''objets ZentrixFun dans un établi normal'
 cauldron:
-  no-discoloring: '&4Vous ne pouvez pas décolorer  une armure Slimefun'
+  no-discoloring: '&4Vous ne pouvez pas décolorer  une armure ZentrixFun'
 gps:
   deathpoint: '&4Lieu de votre mort &7%date%'
   status-online: 'EN LIGNE'

@@ -1,0 +1,124 @@
+package io.github.zentrixfun.zfun.implementation.items.autocrafters;
+
+import javax.annotation.Nonnull;
+import javax.annotation.Nullable;
+import javax.annotation.ParametersAreNonnullByDefault;
+
+import org.apache.commons.lang.Validate;
+import org.bukkit.ChatColor;
+import org.bukkit.Material;
+import org.bukkit.block.Block;
+import org.bukkit.block.BlockState;
+import org.bukkit.block.Skull;
+import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.persistence.PersistentDataContainer;
+import org.bukkit.persistence.PersistentDataType;
+
+import io.github.bakedlibs.dough.items.ItemStackFactory;
+import io.github.zentrixfun.zfun.api.items.ItemGroup;
+import io.github.zentrixfun.zfun.api.items.ZentrixFunItem;
+import io.github.zentrixfun.zfun.api.items.ZentrixFunItemStack;
+import io.github.zentrixfun.zfun.api.recipes.RecipeType;
+import io.github.zentrixfun.zfun.core.services.sounds.SoundEffect;
+import io.github.zentrixfun.zfun.implementation.ZentrixFun;
+import io.github.zentrixfun.zfun.implementation.tasks.AsyncRecipeChoiceTask;
+import io.github.zentrixfun.zfun.utils.ChestMenuUtils;
+import io.papermc.lib.PaperLib;
+
+import me.mrCookieSlime.CSCoreLibPlugin.general.Inventory.ChestMenu;
+
+/**
+ * This extension of the {@link AbstractAutoCrafter} allows you to implement any
+ * {@link RecipeType}.
+ * The concrete implementation for this can be seen in the {@link EnhancedAutoCrafter} but
+ * it theoretically works for any {@link RecipeType}.
+ *
+ * @author TheBusyBiscuit
+ *
+ * @see EnhancedAutoCrafter
+ *
+ */
+public class ZentrixFunAutoCrafter extends AbstractAutoCrafter {
+
+    /**
+     * The targeted {@link RecipeType} that is being crafted here.
+     */
+    private final RecipeType targetRecipeType;
+
+    @ParametersAreNonnullByDefault
+    protected ZentrixFunAutoCrafter(ItemGroup itemGroup, ZentrixFunItemStack item, RecipeType recipeType, ItemStack[] recipe, RecipeType targetRecipeType) {
+        super(itemGroup, item, recipeType, recipe);
+
+        this.targetRecipeType = targetRecipeType;
+    }
+
+    @Override
+    @Nullable
+    public AbstractRecipe getSelectedRecipe(@Nonnull Block b) {
+        Validate.notNull(b, "The Block cannot be null!");
+
+        BlockState state = PaperLib.getBlockState(b, false).getState();
+
+        if (state instanceof Skull skull) {
+            // Read the stored value from persistent data storage
+            PersistentDataContainer container = skull.getPersistentDataContainer();
+            String value = container.get(recipeStorageKey, PersistentDataType.STRING);
+            ZentrixFunItem item = ZentrixFunItem.getById(value);
+
+            if (item != null) {
+                boolean enabled = !container.has(recipeEnabledKey, PersistentDataType.BYTE);
+                AbstractRecipe recipe = AbstractRecipe.of(item, targetRecipeType);
+                recipe.setEnabled(enabled);
+                return recipe;
+            }
+        }
+
+        return null;
+    }
+
+    @Override
+    protected void updateRecipe(@Nonnull Block b, @Nonnull Player p) {
+        ItemStack itemInHand = p.getInventory().getItemInMainHand();
+        ZentrixFunItem item = ZentrixFunItem.getByItem(itemInHand);
+
+        if (item != null && item.getRecipeType().equals(targetRecipeType)) {
+            // Fixes #1161
+            if (item.canUse(p, true)) {
+                AbstractRecipe recipe = AbstractRecipe.of(item, targetRecipeType);
+
+                if (recipe != null) {
+                    ChestMenu menu = new ChestMenu(getItemName());
+                    menu.setPlayerInventoryClickable(false);
+                    menu.setEmptySlotsClickable(false);
+
+                    ChestMenuUtils.drawBackground(menu, background);
+                    ChestMenuUtils.drawBackground(menu, 45, 46, 47, 48, 50, 51, 52, 53);
+
+                    menu.addItem(49, ItemStackFactory.create(Material.CRAFTING_TABLE, ChatColor.GREEN + ZentrixFun.getLocalization().getMessage(p, "messages.auto-crafting.select")));
+                    menu.addMenuClickHandler(49, (pl, stack, slot, action) -> {
+                        setSelectedRecipe(b, recipe);
+                        SoundEffect.AUTO_CRAFTER_UPDATE_RECIPE.playAt(b);
+                        ZentrixFun.getLocalization().sendMessage(p, "messages.auto-crafting.recipe-set");
+                        showRecipe(p, b, recipe);
+                        return false;
+                    });
+
+                    AsyncRecipeChoiceTask task = new AsyncRecipeChoiceTask();
+                    recipe.show(menu, task);
+                    menu.open(p);
+
+                    SoundEffect.AUTO_CRAFTER_UPDATE_RECIPE.playAt(b);;
+
+                    if (!task.isEmpty()) {
+                        task.start(menu.toInventory());
+                    }
+                } else {
+                    ZentrixFun.getLocalization().sendMessage(p, "messages.auto-crafting.no-recipes");
+                }
+            }
+        } else {
+            ZentrixFun.getLocalization().sendMessage(p, "messages.auto-crafting.no-recipes");
+        }
+    }
+}

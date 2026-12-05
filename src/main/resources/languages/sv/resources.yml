@@ -6,12 +6,12 @@ tooltips:
   unit: Enhet
   units: Enheter
 resources:
-  slimefun:
+  zentrixfun:
     oil: Olja
     nether_ice: Nether Is
     salt: Salt
     uranium: Uranium
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Järnmalms Bit
     gold_ore_chunk: Guldmalms Bit
     copper_ore_chunk: Kopparmalm Bit

@@ -5,9 +5,9 @@ options:
 
   # Auto check and update from GitHub for new versions
   auto-update: false
-  # Prefix for all Slimefun messages
-  chat-prefix: '&a&lSlimefun United &7> '
-  # Update interval for Slimefun armor effects
+  # Prefix for all ZentrixFun messages
+  chat-prefix: '&a&lZentrixFun &7> '
+  # Update interval for ZentrixFun armor effects
   armor-update-interval: 10
   # Enable/disable armor effects
   enable-armor-effects: true
@@ -23,7 +23,7 @@ options:
   legacy-dust-washer: false
   # Use legacy ore grinder mechanism
   legacy-ore-grinder: true
-  # Slimefun text language (excluding items)
+  # ZentrixFun text language (excluding items)
   language: en
   # Enable multi-language support
   enable-translations: true
@@ -31,8 +31,8 @@ options:
   log-duplicate-block-entries: true
   # Burn players when exposed to radiation
   burn-players-when-radioactive: true
-  # Drop excess items when giving Slimefun items via command with full inventory
-  drop-excess-sf-give-items: false
+  # Drop excess items when giving ZentrixFun items via command with full inventory
+  drop-excess-zf-give-items: false
   # Auto backup data
   backup-data: true
   drop-block-creative: true
@@ -45,7 +45,7 @@ options:
 guide:
   # Show vanilla item recipes in the guide
   show-vanilla-recipes: true
-  # Automatically give the Slimefun guide when a player joins the server for the first time
+  # Automatically give the ZentrixFun guide when a player joins the server for the first time
   receive-on-first-join: true
   # Show hidden item groups in search
   show-hidden-item-groups-in-search: false

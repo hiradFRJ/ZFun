@@ -2,12 +2,12 @@
 commands:
   help: Yardım ekranını görüntüler
   cheat: Hile Yapmanıza olanak sağlar
-  give: Birisine Slimefun Eşyası verir
-  guide: Kendinize bir Slimefun Rehberi verir
+  give: Birisine ZentrixFun Eşyası verir
+  guide: Kendinize bir ZentrixFun Rehberi verir
   teleporter: Diğer Bir Oyuncunun Yer Noktalarına Bakın
   versions: Yüklü tüm Eklentileri listeler
   search: Rehberinizde belirtilen eşyayı arar
-  open_guide: Kitabı kullanmadan Slimefun Rehberini açar
+  open_guide: Kitabı kullanmadan ZentrixFun Rehberini açar
   stats: Oyuncu hakkında bazı İstatistikleri Gösterir
   research:
     description: Bir oyuncu için araştırmaların kilidini açma / sıfırlama
@@ -24,7 +24,7 @@ commands:
     charge-success: Eşyanız şarz edildi!
     not-rechargeable: Bu eşya şarz edilemez!
   timings:
-    description: Slimefun ve Eklentileri için zamanlamalar
+    description: ZentrixFun ve Eklentileri için zamanlamalar
     please-wait: '&eLütfen bir saniye bekleyin... Sonuçlar geliyor!'
     verbose-player: '&4Ayrıntılı bayrak bir oyuncu tarafından kullanılamaz!'
     unknown-flag: '&4Bilinmeyen Bayrak: &c%flag%'
@@ -48,7 +48,7 @@ guide:
   tooltips:
     open-itemgroup: 'Açmak için tıklayın'
     versions-notice: 'Hata bildirirken bunlar çok önemlidir!'
-    wiki: 'Bu eşyayı Slimefun Wikisinde görüntüle'
+    wiki: 'Bu eşyayı ZentrixFun Wikisinde görüntüle'
     recipes:
       machine: 'Bu makinede üretilen tarifler'
       miner: 'Bu madenciyle elde edebileceğin kaynaklar'
@@ -62,7 +62,7 @@ guide:
     next: 'Sonraki sayfa'
   back:
     title: 'Geri'
-    guide: 'Slimefun Rehberine geri dön'
+    guide: 'ZentrixFun Rehberine geri dön'
     settings: 'Ayarlar Paneline geri dön'
   languages:
     updated: '&aDiliniz başarıyla ayarlandı: &b%lang%'
@@ -71,7 +71,7 @@ guide:
     select-default: 'Varsayılan dili seçmek için tıklayın'
     change: 'Yeni bir dil seçmek için tıklayın'
     description:
-      - '&7Artık Slimefun içerisinde size'
+      - '&7Artık ZentrixFun içerisinde size'
       - '&7sunulacak olan dilinizi'
       - '&7değiştirebilirsiniz. Henüz eşyalar'
       - '&7çevrilememektedir.'
@@ -97,12 +97,12 @@ guide:
           - '&7kanalda görmenizi sağlar.'
         click: '&eÖğrenme animasyonunu açmak için tıkla'
   title:
-    main: 'Slimefun Rehberi'
+    main: 'ZentrixFun Rehberi'
     settings: 'Ayarlar & Bilgi'
     languages: 'Tercih ettiğiniz dili seçin'
-    credits: 'Slimefun4 Katkıda Bulunanlar'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Slimefun4 için Eklentiler'
+    credits: 'ZentrixFun4 Katkıda Bulunanlar'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'ZentrixFun4 için Eklentiler'
     bugs: 'Hata Raporları'
     source: 'Kaynak Kodu'
     versions: 'Yüklü sürümler'
@@ -112,10 +112,10 @@ guide:
     profile-link: 'GitHubdaki profillerini ziyaret etmek için tıklayın'
     open: 'Bize katkıda bulunanları görmek için tıklayın'
     description:
-      - '&7Slimefun açık kaynak kodlu bir projedir'
+      - '&7ZentrixFun açık kaynak kodlu bir projedir'
       - '&7ve büyük bir topluluk tarafından geliştirilir.'
       - '&e%contributors%&7den(dan) fazla kişi yıllar'
-      - '&7boyunca Slimefun''a katkıda bulundu.'
+      - '&7boyunca ZentrixFun''a katkıda bulundu.'
     roles:
       developer: '&6Geliştirici'
       wiki: '&3Wiki Editörü'
@@ -140,7 +140,7 @@ messages:
   disabled-item: '&4&lBu eşya devre dışı bırakıldı! Bunu nasıl aldın?'
   no-tome-yourself: '&4Tome of Knowledge &cı kendin için kullanamazsın...'
   multimeter: '&bDepolanmış Enerji: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Slimefun eşyalarıyla, piglinlerle ticaret yapamazsın'
+  piglin-barter: '&4ZentrixFun eşyalarıyla, piglinlerle ticaret yapamazsın'
   multi-tool:
     mode-change: '&b%device% modül değiştirildi: &9%mode%'
     not-shears: '&cBir Multi Tool makas olarak kullanılamaz!'
@@ -195,7 +195,7 @@ messages:
     anchor-set: '&aBaşarılı bir şekilde bir nokta seçildi:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Tırmanabilmek için her iki elinizde de Climbing Pick tutmanız gerekiyor!'
-    wrong-material: '&cBu yüzeye tırmanamazsınız. Daha çok bilgi için Slimefun Guide''a bakın!'
+    wrong-material: '&cBu yüzeye tırmanamazsınız. Daha çok bilgi için ZentrixFun Guide''a bakın!'
   fire-extinguish: '&7Kendini söndürdün'
   cannot-place: '&cBu bloğu oraya yerleştiremezsiniz!'
   no-pvp: '&cBurada pvp yapamazsınız!'
@@ -270,20 +270,20 @@ machines:
     no-permission: '&4Bir Industrial Miner kullanmak için yetkili değilsin!'
     finished: '&eIndustrial Miner''ınızın işi bitti! Toplamda %ores% kadar maden buldu!'
 anvil:
-  not-working: '&4Slimefun eşyalarını örste kullanamazsın!'
+  not-working: '&4ZentrixFun eşyalarını örste kullanamazsın!'
 brewing_stand:
-  not-working: '&4Slimefun eşyalarını simya standında kullanamazsın!'
+  not-working: '&4ZentrixFun eşyalarını simya standında kullanamazsın!'
 cartography_table:
-  not-working: '&4Slimefun eşyalarını bir haritacılık masasında kullanamazsın!'
+  not-working: '&4ZentrixFun eşyalarını bir haritacılık masasında kullanamazsın!'
 villagers:
-  no-trading: '&4Köylülerle Slimefun eşyalarını kullanarak ticaret yapamazsın!'
+  no-trading: '&4Köylülerle ZentrixFun eşyalarını kullanarak ticaret yapamazsın!'
 backpack:
   already-open: '&cÜzgünüm, bu Sırt Çantası başka bir yerde açık!'
   no-stack: '&cSırt Çantalarını istifleyemezsiniz'
 workbench:
-  not-enhanced: '&4Slimefun Eşyalarını normal bir üretim masasında kullanamazsınız'
+  not-enhanced: '&4ZentrixFun Eşyalarını normal bir üretim masasında kullanamazsınız'
 cauldron:
-  no-discoloring: '&4Slimefun Zırhını renk değiştiremezsiniz'
+  no-discoloring: '&4ZentrixFun Zırhını renk değiştiremezsiniz'
 gps:
   deathpoint: '&4Ölüm Noktası &7%date%'
   waypoint:

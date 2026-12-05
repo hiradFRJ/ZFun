@@ -6,12 +6,12 @@ tooltips:
   unit: Unit
   units: Unit - Unit
 resources:
-  slimefun:
+  zentrixfun:
     oil: Minyak
     nether_ice: Es Neraka
     salt: Garam
     uranium: Uranium
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Bingkah Bijih Besi
     gold_ore_chunk: Bingkah Bijih Emas
     copper_ore_chunk: Bingkah Bijih Tembaga

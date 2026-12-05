@@ -6,12 +6,12 @@ tooltips:
   unit: 'Stuk'
   units: 'Stukken'
 resources:
-  slimefun:
+  zentrixfun:
     oil: 'Olie'
     nether_ice: 'Netherijs'
     salt: 'Zout'
     uranium: 'Uranium'
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: 'Ijzer erts brok'
     gold_ore_chunk: 'Gouden erts brok'
     copper_ore_chunk: 'Koper erts brok'

@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Gehstöcke
   portable_crafter: Eine Werkbank zum Mitnehmen
   fortune_cookie: Glückskeks
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Eine Rüstung aus Kaktus
   gold_pan: Goldgräber
   magical_book_cover: Magischer Buchbinder
-  slimefun_metals: Neues Metall
+  zentrixfun_metals: Neues Metall
   ore_crusher: Doppelte Erze
   bronze: Bronze
   alloys: Meister der Legierungen

@@ -1,8 +1,8 @@
 {
 	"values" : [
 		"#minecraft:sand",
-		"#slimefun:concrete_powders",
-		"#slimefun:dirt_variants",
+		"#zentrixfun:concrete_powders",
+		"#zentrixfun:dirt_variants",
 		"minecraft:snow",
 		"minecraft:snow_block",
 		"minecraft:gravel",

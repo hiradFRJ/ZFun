@@ -1,8 +1,8 @@
 {
 	"values" : [
-		"#slimefun:ice_variants",
-		"#slimefun:terracotta",
-		"#slimefun:stone_variants",
+		"#zentrixfun:ice_variants",
+		"#zentrixfun:terracotta",
+		"#zentrixfun:stone_variants",
 		"minecraft:netherrack",
 		{
 			"id" : "minecraft:blackstone",
@@ -15,11 +15,11 @@
 		{
 			"id" : "minecraft:calcite",
 			"required" : false
-		},	
+		},
 		{
 			"id" : "minecraft:deepslate",
 			"required" : false
-		},	
+		},
 		{
 			"id" : "minecraft:dripstone_block",
 			"required" : false
@@ -27,10 +27,10 @@
 		{
 			"id" : "minecraft:smooth_basalt",
 			"required" : false
-		},	
+		},
 		{
 			"id" : "minecraft:tuff",
 			"required" : false
-		}	
+		}
 	]
 }

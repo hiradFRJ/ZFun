@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   multiblock:
     lore:
     - Изгради ја прикажаната структура
@@ -31,7 +31,7 @@ slimefun:
     - доби го материјалов
   gold_pan:
     lore:
-    - 
+    -
     - доби го материјалов
   compressor:
     lore:
@@ -72,7 +72,7 @@ slimefun:
     - користејки Food Composter
   freezer:
     lore:
-    - 
+    -
     - користејки Freezer
   geo_miner:
     lore:
@@ -97,7 +97,7 @@ minecraft:
   shaped:
     lore:
     - Крафтирај го како покажаното
-    - 
+    -
     - Формата е битна.
   shapeless:
     lore:

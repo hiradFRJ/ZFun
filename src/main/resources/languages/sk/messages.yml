@@ -2,12 +2,12 @@
 commands:
   help: Zobrazí túto pomocnú stránku
   cheat: Umožňuje cheatovať itemy
-  give: Dajte niekomu nejaký Slimefun item
-  guide: Dá ti Slimefun príručku
+  give: Dajte niekomu nejaký ZentrixFun item
+  guide: Dá ti ZentrixFun príručku
   teleporter: Pozrite si waypointy iného hráča
   versions: Zoznam všetkých nainštalovaných doplnkov
   search: Vyhľadá vo vašej príručke daný výraz
-  open_guide: Otovrí Slimefun príručku bez použitia knížky.
+  open_guide: Otovrí ZentrixFun príručku bez použitia knížky.
   stats: Ukáže nejaké štatistiky o hráčovi
   research:
     description: Odomkne/ Resetuje prieskumy pre hráča
@@ -30,7 +30,7 @@ guide:
   tooltips:
     open-itemgroup: 'Klikni pre otvorenie'
     versions-notice: 'Toto je veľmi dôležité pri nahlasovaní bugov!'
-    wiki: 'Pozri si tento item na oficiálnej wiki slimefunu'
+    wiki: 'Pozri si tento item na oficiálnej wiki zentrixfunu'
     recipes:
       machine: 'Recepty vytvárané týmto strojom'
       miner: 'Materiály, ktoré môžeš získať s týmto minerom'
@@ -44,7 +44,7 @@ guide:
     next: 'Ďalšia stránka'
   back:
     title: 'Naspäť'
-    guide: 'Ísť naspäť do Slimefun príručky'
+    guide: 'Ísť naspäť do ZentrixFun príručky'
     settings: 'Ísť naspäť do nastavení'
   languages:
     updated: '&aTvoj jazyk bol úspešne nastavený na: &b%lang%'
@@ -56,11 +56,11 @@ guide:
       name: '&aNiečo chýba?'
       lore: 'Klikni pre pridanie svojho prekladu'
   title:
-    main: 'Slimefun príručka'
+    main: 'ZentrixFun príručka'
     settings: 'Nastavenia a informácie'
     languages: 'Nastav si preferovaný jazyk'
-    credits: 'Slimefun4 prispievatelia'
-    addons: 'Doplnky pre Slimefun4'
+    credits: 'ZentrixFun4 prispievatelia'
+    addons: 'Doplnky pre ZentrixFun4'
     bugs: 'Report bugov'
     source: 'Zdrojový kód'
     versions: 'Nainštalované verzie'
@@ -174,12 +174,12 @@ machines:
   CARGO_NODES:
     must-be-placed: '&4Musí byť položená na truhlu alebo stroj!'
 anvil:
-  not-working: '&4Nemôžeš použiť Slimefun item v kovadline !'
+  not-working: '&4Nemôžeš použiť ZentrixFun item v kovadline !'
 backpack:
   already-open: '&cPrepáč, tento batoh je otvorený niekde inde!'
   no-stack: '&cNemôžeš stackovať batohy'
 workbench:
-  not-enhanced: '&4Nemôžeš použiť Slimefun itemy v normálnom craftingu'
+  not-enhanced: '&4Nemôžeš použiť ZentrixFun itemy v normálnom craftingu'
 gps:
   deathpoint: '&4Miesto smrti &7%date%'
   waypoint:

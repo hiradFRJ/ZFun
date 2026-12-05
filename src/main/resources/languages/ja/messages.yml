@@ -1,13 +1,13 @@
 ---
 commands:
   help: コマンドの使い方を表示
-  cheat: Slimefunガイドをチートモードで開く
-  give: 指定したプレイヤーにSlimefunアイテムを与える
-  guide: Slimefunガイドを取得
+  cheat: ZentrixFunガイドをチートモードで開く
+  give: 指定したプレイヤーにZentrixFunアイテムを与える
+  guide: ZentrixFunガイドを取得
   teleporter: 指定したプレイヤーのウェイポイントを表示
   versions: バージョンについて
-  search: Slimefunガイド内を検索
-  open_guide: Slimefunガイドを開く
+  search: ZentrixFunガイド内を検索
+  open_guide: ZentrixFunガイドを開く
   stats: プレイヤー情報を表示
   research:
     description: 指定したプレイヤーのリサーチ状況を操作
@@ -24,7 +24,7 @@ commands:
     charge-success: アイテムが充電されました！
     not-rechargeable: このアイテムは充電できません！
   timings:
-    description: Slimefunに関連する負荷の計測
+    description: ZentrixFunに関連する負荷の計測
     please-wait: '&e数秒お待ちください… 負荷の測定中です！'
     verbose-player: '&4プレイヤーはverboseフラグを使用できません！'
     unknown-flag: '&4未知のフラグです: &c%flag%'
@@ -65,7 +65,7 @@ guide:
     next: '次のページ'
   back:
     title: '戻る'
-    guide: 'Slimefunガイドへ戻る'
+    guide: 'ZentrixFunガイドへ戻る'
     settings: '設定画面へ戻る'
   languages:
     updated: '&a言語設定を変更しました: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'クリックで新しく言語を指定'
     description:
       - '&7このオプションでは'
-      - '&7Slimefunで表示される言語を'
+      - '&7ZentrixFunで表示される言語を'
       - '&7指定できます。アイテム名は'
       - '&7現時点では翻訳できません。'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7するかを切り替えることができます。'
         click: '&eクリックで学習のアニメーションを再生する'
   title:
-    main: 'Slimefunガイド'
+    main: 'ZentrixFunガイド'
     settings: '設定・情報'
     languages: '言語の選択'
-    credits: 'Slimefun4 開発者'
+    credits: 'ZentrixFun4 開発者'
     wiki: 'スライムファン４のウィキ'
-    addons: 'Slimefun4 アドオン'
+    addons: 'ZentrixFun4 アドオン'
     bugs: 'バグ報告'
     source: 'ソースコード'
     versions: 'バージョン一覧'
@@ -115,10 +115,10 @@ guide:
     profile-link: 'クリックでGitHubのプロファイルを開く'
     open: 'クリックでコントリビュータを表示'
     description:
-      - '&7Slimefunは多くのコミュニティの人々に支えられている'
+      - '&7ZentrixFunは多くのコミュニティの人々に支えられている'
       - '&7オープンソースのプロジェクトです。'
       - '&7数年にわたり&e%contributors%&7人以上の人々が，'
-      - '&7Slimefunに取り組んできました。'
+      - '&7ZentrixFunに取り組んできました。'
     roles:
       developer: '&6開発者'
       wiki: '&3ウィキ編集者'
@@ -144,9 +144,9 @@ messages:
   disabled-item: '&4&lこのアイテムは無効化されています'
   no-tome-yourself: '&c自身の&4Tome of Knowledge&cは使えません'
   multimeter: '&bエネルギー残量: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Slimefunアイテムはピグリンとの物々交換に使用できません'
+  piglin-barter: '&4ZentrixFunアイテムはピグリンとの物々交換に使用できません'
   bee-suit-slow-fall: '&e蜂の羽が着地を安全でゆっくりにした'
-  deprecated-item: '&4このアイテムは廃止予定です。近日中にSlimefunから削除されます。'
+  deprecated-item: '&4このアイテムは廃止予定です。近日中にZentrixFunから削除されます。'
   researching-is-disabled: '%cこのサーバーではリサーチが無効化されていました。すべてがデフォルトでアンロックされました！'
   multi-tool:
     mode-change: '&b%device% モード変更: &9%mode%'
@@ -208,12 +208,12 @@ messages:
     anchor-set: '&aアンカーを指定:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Climbing Pickを両手に持って使用！'
-    wrong-material: '&cこの地表はクライミングできません。Slimefunガイドを確認してください！'
+    wrong-material: '&cこの地表はクライミングできません。ZentrixFunガイドを確認してください！'
   fire-extinguish: '&7消火しました'
   cannot-place: '&cこの場所には設置できません'
   no-pvp: '&cpvpが許可されているワールドでのみ利用できます'
   radiation: '&4多量に被ばくしている！ &c放射性物質を捨てるか、 Hazmat防具一式を装備しよう！'
-  opening-guide: '&bSlimefunガイドを開いている途中です、少々お待ちください…'
+  opening-guide: '&bZentrixFunガイドを開いている途中です、少々お待ちください…'
   opening-backpack: '&bバックパックを開いている途中です、少々お待ちください…'
   no-iron-golem-heal: '&c鉄インゴットではないので、アイアンゴーレムの回復には使えません！'
   link-prompt: '&eクリックで開く:'
@@ -285,23 +285,23 @@ machines:
     no-permission: '&4Industrial Minerを使う権限がありません！'
     finished: '&eIndustrial Minerの稼働完了！合計で%ores%個の鉱石を入手しました！'
 anvil:
-  not-working: '&4Slimefunアイテムは金床を利用できません！'
-  mcmmo-salvaging: '&4Slimefunアイテムはサルベージできません！'
+  not-working: '&4ZentrixFunアイテムは金床を利用できません！'
+  mcmmo-salvaging: '&4ZentrixFunアイテムはサルベージできません！'
 brewing_stand:
-  not-working: '&4Slimefunアイテムは醸造台で使えません！'
+  not-working: '&4ZentrixFunアイテムは醸造台で使えません！'
 cartography_table:
-  not-working: '&4Slimefunアイテムは製図台を使用できません！'
+  not-working: '&4ZentrixFunアイテムは製図台を使用できません！'
 smithing_table:
   not-working: '&4スライムファンアイテムは鍛冶の材料として使用できません'
 villagers:
-  no-trading: '&4Slimefunアイテムは村人との取引に使用できません！'
+  no-trading: '&4ZentrixFunアイテムは村人との取引に使用できません！'
 backpack:
   already-open: '&cこのバックパックはどこかで使用中です！'
   no-stack: '&cバックパックはスタックされていると使用できません！'
 workbench:
-  not-enhanced: '&4Slimefunアイテムは作業台を利用できません！'
+  not-enhanced: '&4ZentrixFunアイテムは作業台を利用できません！'
 cauldron:
-  no-discoloring: '&4Slimefunアイテムの脱色はできません'
+  no-discoloring: '&4ZentrixFunアイテムの脱色はできません'
 gps:
   deathpoint: '&4死亡地点 &7%date%'
   status-online: 'オンライン'

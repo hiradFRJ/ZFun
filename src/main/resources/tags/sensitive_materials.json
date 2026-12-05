@@ -1,8 +1,8 @@
 {
 	"values" : [
 		"#minecraft:saplings",
-		"#slimefun:torches",
-		"#slimefun:pressure_plates",
+		"#zentrixfun:torches",
+		"#zentrixfun:pressure_plates",
 		"minecraft:cake"
 	]
 }

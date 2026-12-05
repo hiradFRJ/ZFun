@@ -2,12 +2,12 @@
 commands:
   help: Menampilkan layar bantuan ini
   cheat: Mengijinkan kamu untuk mendapatkan item instan
-  give: Berikan seseorang Item Slimefun
-  guide: Berikan diri kamu Panduan Slimefun
+  give: Berikan seseorang Item ZentrixFun
+  guide: Berikan diri kamu Panduan ZentrixFun
   teleporter: Lihat Waypoint Pemain lain
   versions: Daftar Addons Yang Terpasang
   search: Cari panduan anda untuk istilah yang diberikan
-  open_guide: Membuka Panduan Slimefun Tanpa Buku
+  open_guide: Membuka Panduan ZentrixFun Tanpa Buku
   stats: Lihat Statistik Seorang Pemain
   research:
     description: Membuka/Atur Ulang Penelitian Seorang Pemain
@@ -38,7 +38,7 @@ guide:
   tooltips:
     open-itemgroup: 'Klik untuk membuka'
     versions-notice: 'Melaporkan kesalahan program sangatlah penting!'
-    wiki: 'Lihat benda ini di wiki resmi Slimefun'
+    wiki: 'Lihat benda ini di wiki resmi ZentrixFun'
     recipes:
       machine: 'Resep yang di buat dalam mesin ini'
       miner: 'Sumber daya yang dapat diambil dengan penambang ini'
@@ -51,7 +51,7 @@ guide:
     next: 'Halaman berikutnya'
   back:
     title: 'Kembali'
-    guide: 'Kembali ke panduan Slimefun'
+    guide: 'Kembali ke panduan ZentrixFun'
     settings: 'Kemabali ke panel pengaturan'
   languages:
     updated: '&aBahasa Anda Telah Berhasil Di Ubah Menjadi: &b%lang%'
@@ -81,12 +81,12 @@ guide:
           - '&7setelah meneliti suatu item.'
         click: '&eKlik untuk mengaktifkan animasi pembelajaran Anda'
   title:
-    main: 'Panduan Slimefun'
+    main: 'Panduan ZentrixFun'
     settings: 'Pengaturan & Informasi'
     languages: 'Pilih Bahasa Yang Anda Inginkan'
-    credits: 'Para Kontributor Slimefun4'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Addons untuk Slimefun4'
+    credits: 'Para Kontributor ZentrixFun4'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'Addons untuk ZentrixFun4'
     bugs: 'Laporkan masalah'
     source: 'Kode sumber'
     versions: 'Versi Terinstal'
@@ -119,9 +119,9 @@ messages:
   disabled-item: '&4&lBenda Ini Telah Dinonakrifkan! Bagaimana Anda Mendapatkannya?'
   no-tome-yourself: '&cKamu Tidak Bisa Menggunakan &4Tome Of Knowledge &cUntuk Diri Anda Sendiri...'
   multimeter: '&bEnergi Yang Telah Tersimpan: &3%stored% &b/ &3%capacity%'
-  deprecated-item: '&4Item ini telah lama tidak digunakan dan akan dihapus dari slimefun sebentar lagi.'
+  deprecated-item: '&4Item ini telah lama tidak digunakan dan akan dihapus dari zentrixfun sebentar lagi.'
   researching-is-disabled: "&cPembelajaran telah dimatikan di server ini.\nSemua ilmu terbuka gratis!"
-  await-deletion: '&cAnda tidak bisa menempatkan blok slimefun segera setelah menghancurkannya. Coba lagi sesaat kemudian.'
+  await-deletion: '&cAnda tidak bisa menempatkan blok zentrixfun segera setelah menghancurkannya. Coba lagi sesaat kemudian.'
   auto-crafting:
     select: 'Pilih resep ini'
   talisman:
@@ -217,16 +217,16 @@ machines:
     no-permission: '& 4Tampaknya Anda tidak memiliki izin untuk mengoperasikan Penambang Industri Ini'
     finished: '&e Penambang Industri Anda telah selesai! Itu memperoleh total% bijih% bijih!'
 anvil:
-  not-working: '&4Anda bisa menggunakan barang Slimefun di landasan!'
+  not-working: '&4Anda bisa menggunakan barang ZentrixFun di landasan!'
 brewing_stand:
-  not-working: '&4Anda tidak dapat menggunakan item Slimefun di tempat pembuatan ramuan!'
+  not-working: '&4Anda tidak dapat menggunakan item ZentrixFun di tempat pembuatan ramuan!'
 villagers:
-  no-trading: '&4Anda tidak dapat menukar item Slimefun dengan Penduduk Desa!'
+  no-trading: '&4Anda tidak dapat menukar item ZentrixFun dengan Penduduk Desa!'
 backpack:
   already-open: '&cMaaf, tas ini dibuka di tempat lain!'
   no-stack: '&cAnda tidak bisa menumpuk tas'
 workbench:
-  not-enhanced: '&4Anda tidak dapat menggunakan barang Slimefun di meja kerajinan biasa'
+  not-enhanced: '&4Anda tidak dapat menggunakan barang ZentrixFun di meja kerajinan biasa'
 gps:
   deathpoint: '&4Lokasi Kematian &7%date%'
   waypoint:

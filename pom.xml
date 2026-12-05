@@ -4,37 +4,36 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 
     <modelVersion>4.0.0</modelVersion>
-    <groupId>io.github.slimefun_united</groupId>
-    <artifactId>slimefun-united</artifactId>
+    <groupId>io.github.zentrixfun</groupId>
+    <artifactId>zentrixfun</artifactId>
 
     <!-- Our default version will be SNAPSHOT, this will prevent auto updates -->
     <!-- from overriding our local test file -->
-    <version>4.10-SNAPSHOT</version>
+    <version>1.0.0</version>
+    <name>ZentrixFun</name>
     <inceptionYear>2013</inceptionYear>
     <packaging>jar</packaging>
 
     <!-- Project Info -->
     <description>
-        A modern and organised continuation of Slimefun's legacy.
-        Slimefun United transforms your server into a modpack-like experience with backpacks, jetpacks,
-        reactors, electricity, automation and countless new systems.
+        ZentrixFun is an independent Minecraft technology and automation plugin for Java Edition 26.3.
     </description>
-    <url>https://github.com/Slimefun-United/Slimefun-United</url>
+    <url>https://github.com/hiradFRJ/ZFun</url>
 
     <properties>
         <!-- UTF-8 is our standard encoding for source files -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- Target Java 17 -->
-        <maven.compiler.release>17</maven.compiler.release>
+        <!-- Minecraft 26.3 requires Java 25 or newer -->
+        <maven.compiler.release>25</maven.compiler.release>
 
         <!-- Paper properties -->
-        <paper.version>1.21.10</paper.version>
+        <paper.version>[26.3.build,)</paper.version>
         <paper.javadocs>https://papermc.io/javadocs</paper.javadocs>
 
         <!-- Default settings for sonarcloud.io -->
-        <sonar.projectKey>slimefun-united_slimefun-united</sonar.projectKey>
-        <sonar.organization>slimefun-united</sonar.organization>
+        <sonar.projectKey>zentrixfun_zentrixfun</sonar.projectKey>
+        <sonar.organization>zentrixfun</sonar.organization>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <sonar.log.level>DEBUG</sonar.log.level>
         <sonar.coverage.jacoco.xmlReportPaths>target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
@@ -43,14 +42,14 @@
     <issueManagement>
         <!-- Bug Tracker -->
         <system>GitHub Issues</system>
-        <url>https://github.com/Slimefun-United/Slimefun-United</url>
+        <url>https://github.com/hiradFRJ/ZFun</url>
     </issueManagement>
 
     <licenses>
         <license>
             <!-- License -->
             <name>GNU General Public License v3.0</name>
-            <url>https://github.com/Slimefun-United/Slimefun-United/blob/main/LICENSE</url>
+            <url>https://github.com/hiradFRJ/ZFun/blob/dev/LICENSE</url>
             <distribution>repo</distribution>
         </license>
     </licenses>
@@ -118,13 +117,13 @@
                         <!-- We can safely exclude them from the final jar -->
                         <exclude>**/package-info.java</exclude>
                     </excludes>
-                    <source>17</source>
-                    <target>17</target>
+                    <source>25</source>
+                    <target>25</target>
                     <annotationProcessorPaths>
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>1.18.34</version>
+                            <version>1.18.48</version>
                         </path>
                     </annotationProcessorPaths>
                 </configuration>
@@ -195,30 +194,30 @@
                 <!-- Dependency shading -->
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
-                <version>3.6.0</version>
+                <version>3.6.2</version>
 
                 <configuration>
                     <!-- Relocate these to avoid clashes and conflicts -->
                     <relocations>
                         <relocation>
                             <pattern>io.github.bakedlibs.dough</pattern>
-                            <shadedPattern>io.github.thebusybiscuit.slimefun4.libraries.dough</shadedPattern>
+                            <shadedPattern>io.github.zentrixfun.zfun.libraries.dough</shadedPattern>
                         </relocation>
                         <relocation>
                             <pattern>io.papermc.lib</pattern>
-                            <shadedPattern>io.github.thebusybiscuit.slimefun4.libraries.paperlib</shadedPattern>
+                            <shadedPattern>io.github.zentrixfun.zfun.libraries.paperlib</shadedPattern>
                         </relocation>
                         <relocation>
                             <pattern>kong.unirest</pattern>
-                            <shadedPattern>io.github.thebusybiscuit.slimefun4.libraries.unirest</shadedPattern>
+                            <shadedPattern>io.github.zentrixfun.zfun.libraries.unirest</shadedPattern>
                         </relocation>
                         <relocation>
                             <pattern>org.apache.commons.lang</pattern>
-                            <shadedPattern>io.github.thebusybiscuit.slimefun4.libraries.commons.lang</shadedPattern>
+                            <shadedPattern>io.github.zentrixfun.zfun.libraries.commons.lang</shadedPattern>
                         </relocation>
                         <relocation>
                             <pattern>net.guizhanss.guizhanlib</pattern>
-                            <shadedPattern>io.github.thebusybiscuit.slimefun4.libraries.guizhanlib</shadedPattern>
+                            <shadedPattern>io.github.zentrixfun.zfun.libraries.guizhanlib</shadedPattern>
                         </relocation>
                     </relocations>
 
@@ -228,6 +227,13 @@
                             <artifact>*:*</artifact>
                             <excludes>
                                 <exclude>META-INF/*</exclude>
+                            </excludes>
+                        </filter>
+                        <!-- Use ZentrixFun's Paper-calendar-aware Dough version parser. -->
+                        <filter>
+                            <artifact>com.github.Slimefun-United.Dough-United:dough-common</artifact>
+                            <excludes>
+                                <exclude>io/github/bakedlibs/dough/versions/MinecraftVersion.class</exclude>
                             </excludes>
                         </filter>
                     </filters>
@@ -246,11 +252,11 @@
             <plugin>
                 <groupId>com.diffplug.spotless</groupId>
                 <artifactId>spotless-maven-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.12.0</version>
                 <configuration>
                     <java>
                         <palantirJavaFormat>
-                            <version>2.38.0</version>
+                            <version>2.103.0</version>
                             <style>PALANTIR</style>
                         </palantirJavaFormat>
 
@@ -311,8 +317,8 @@
                 <configuration>
                     <outputDirectory>${project.basedir}/javadocs</outputDirectory>
 
-                    <doctitle>Slimefun United - Javadocs</doctitle>
-                    <windowtitle>Slimefun United - Javadocs</windowtitle>
+                    <doctitle>ZentrixFun - Javadocs</doctitle>
+                    <windowtitle>ZentrixFun - Javadocs</windowtitle>
                     <failOnError>false</failOnError>
                     <detectOfflineLinks>false</detectOfflineLinks>
                     <additionalJOption>-html5</additionalJOption>
@@ -320,49 +326,49 @@
                     <!-- We can group packages together in our Javadocs -->
                     <groups>
                         <group>
-                            <title>Slimefun - API</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.api*</packages>
+                            <title>ZentrixFun - API</title>
+                            <packages>io.github.zentrixfun.zfun.api*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Core packages</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.core*</packages>
+                            <title>ZentrixFun - Core packages</title>
+                            <packages>io.github.zentrixfun.zfun.core*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Implementations</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.implementation*</packages>
+                            <title>ZentrixFun - Implementations</title>
+                            <packages>io.github.zentrixfun.zfun.implementation*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Integrations with other
+                            <title>ZentrixFun - Integrations with other
                                 plugins</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.integrations*</packages>
+                            <packages>io.github.zentrixfun.zfun.integrations*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Common utility packages</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.utils*</packages>
+                            <title>ZentrixFun - Common utility packages</title>
+                            <packages>io.github.zentrixfun.zfun.utils*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Items</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.implementation.items*</packages>
+                            <title>ZentrixFun - Items</title>
+                            <packages>io.github.zentrixfun.zfun.implementation.items*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Multiblocks</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.implementation.items.multiblocks*</packages>
+                            <title>ZentrixFun - Multiblocks</title>
+                            <packages>io.github.zentrixfun.zfun.implementation.items.multiblocks*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Electrical Machines</title>
-                            <packages>io.github.thebusybiscuit.slimefun4.implementation.items.electric*</packages>
+                            <title>ZentrixFun - Electrical Machines</title>
+                            <packages>io.github.zentrixfun.zfun.implementation.items.electric*</packages>
                         </group>
                         <group>
-                            <title>Slimefun - Old packages</title>
-                            <packages>me.mrCookieSlime.Slimefun*</packages>
+                            <title>ZentrixFun - Old packages</title>
+                            <packages>io.github.zentrixfun.zfun.internal.mrcookieslime*</packages>
                         </group>
                         <group>
                             <title>Database-related implementation</title>
-                            <packages>com.xzavier0722.mc.plugin.slimefun4.storage*</packages>
+                            <packages>io.github.zentrixfun.zfun.internal.xzavier.storage*</packages>
                         </group>
                         <group>
                             <title>Additional features implemented in Gugu Project</title>
-                            <packages>city.norain.slimefun4.api*</packages>
+                            <packages>io.github.zentrixfun.zfun.internal.norain.api*</packages>
                         </group>
                     </groups>
                 </configuration>
@@ -409,6 +415,13 @@
 
     <dependencyManagement>
         <dependencies>
+        <dependency>
+            <groupId>com.github.Xzavier0722</groupId>
+            <artifactId>SlimefunCompLib</artifactId>
+            <version>b7a2bd8</version>
+            <scope>compile</scope>
+        </dependency>
+
             <dependency>
                 <groupId>org.junit</groupId>
                 <artifactId>junit-bom</artifactId>
@@ -420,13 +433,20 @@
     </dependencyManagement>
 
     <dependencies>
+        <dependency>
+            <groupId>com.github.Xzavier0722</groupId>
+            <artifactId>SlimefunCompLib</artifactId>
+            <version>b7a2bd8</version>
+            <scope>compile</scope>
+        </dependency>
+
         <!-- Hard dependencies -->
 
         <!-- Paper -->
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>${paper.version}-R0.1-SNAPSHOT</version>
+            <version>${paper.version}</version>
             <scope>provided</scope>
         </dependency>
 
@@ -441,7 +461,7 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.34</version>
+            <version>1.18.48</version>
             <scope>provided</scope>
         </dependency>
 
@@ -645,13 +665,8 @@
             <version>2.6</version>
             <scope>compile</scope>
         </dependency>
-        <!-- Slimefun Compatibility Lib -->
-        <dependency>
-            <groupId>com.github.Xzavier0722</groupId>
-            <artifactId>SlimefunCompLib</artifactId>
-            <version>b7a2bd8</version>
-            <scope>compile</scope>
-        </dependency>
+        <!-- ZentrixFun Compatibility Lib -->
+
         <!-- Auto updater lib -->
         <dependency>
             <groupId>net.guizhanss</groupId>

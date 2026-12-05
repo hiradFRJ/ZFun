@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Vycházkové hole
   portable_crafter: Přenosný pracovní stůl
   fortune_cookie: Sušenka štěstí
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Oblek z kaktusu
   gold_pan: Rýžovací miska
   magical_book_cover: Magické vázání knihy
-  slimefun_metals: Nové kovy
+  zentrixfun_metals: Nové kovy
   ore_crusher: Zdvojování rud
   bronze: Výroby bronzu
   alloys: Pokročilé slitiny
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: Automatická výroba
   produce_collector: Automatické dojení
   improved_generators: Vylepšené generátory
-  ingredients_and_cheese: Slimefun kuchyně
+  ingredients_and_cheese: ZentrixFun kuchyně
   medium_tier_auto_enchanting: Rychlé automatické Očarování a Odčarování
   portable_teleporter: Teleportace odkudkoli
   farmer_talisman: Talisman farmáře

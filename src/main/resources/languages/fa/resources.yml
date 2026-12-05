@@ -6,12 +6,12 @@ tooltips:
   unit: 'واحد'
   units: 'واحد ها'
 resources:
-  slimefun:
+  zentrixfun:
     oil: 'نفت'
     nether_ice: 'یخ جهنمی'
     salt: 'نمک'
     uranium: 'اورانیوم'
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: 'قطعه سنگ آهن'
     gold_ore_chunk: 'قطعه سنگ طلا'
     copper_ore_chunk: 'قطعه سنگ مس'

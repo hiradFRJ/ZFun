@@ -1,13 +1,13 @@
 ---
 commands:
   help: Ipapakita itong help screen.
-  cheat: Pinapayagan kang dayain ang mga Aytem sa Slimefun.
-  give: Nagbibigay ito ng mga Aytem sa Slimefun.
+  cheat: Pinapayagan kang dayain ang mga Aytem sa ZentrixFun.
+  give: Nagbibigay ito ng mga Aytem sa ZentrixFun.
   guide: Bibigyan ka nito ng Simefun Guide.
   teleporter: Tingnan ang mga Waypoints ng mga Players.
-  versions: Ipapakita nito ang mga na-install na mga Addon sa Slimefun.
+  versions: Ipapakita nito ang mga na-install na mga Addon sa ZentrixFun.
   search: Hahanapin sa Guide ang binigyan na katawagan.
-  open_guide: Bubuksan nito ang Slimefun's guide na wala ang libro.
+  open_guide: Bubuksan nito ang ZentrixFun's guide na wala ang libro.
   stats: Ipapakita ang hindi karamihan na estatistika ng Player.
   research:
     description: I-unlock/I-reset ang mga pananaliksik para sa Player.
@@ -24,7 +24,7 @@ commands:
     charge-success: Na-charge na ang item!
     not-rechargeable: Hindi puedeng i-charge ang item na ito.
   timings:
-    description: Mga pagsasaoras o tiyempo para sa Slimefun at kanyang addon
+    description: Mga pagsasaoras o tiyempo para sa ZentrixFun at kanyang addon
     please-wait: '&eMaghintay po ng ilang segundo... Ang mga resulta ay dumarating!'
     verbose-player: '&4Ang verbose flag ay hindi maaaring gamitin ng Player!'
   debug:
@@ -48,7 +48,7 @@ guide:
   tooltips:
     open-itemgroup: 'I-click upang buksan'
     versions-notice: 'Napakahalaga ng mga ito kapag nag-uulat ng mga bug!'
-    wiki: 'Tingnan ang item na ito sa opisyal na Slimefun Wiki.'
+    wiki: 'Tingnan ang item na ito sa opisyal na ZentrixFun Wiki.'
     recipes:
       machine: 'Mga recipe na ginawa sa Makina na ito.'
       miner: 'Mga mapagkukunan na maaari mong makuha sa Miner na ito.'
@@ -62,7 +62,7 @@ guide:
     next: 'Susunod na pahina.'
   back:
     title: 'Balik'
-    guide: 'Bumalik sa Slimefun Guide'
+    guide: 'Bumalik sa ZentrixFun Guide'
     settings: 'Bumalik sa Settings Panel'
   languages:
     updated: '&aNapalitan na ang iyong wika sa: &b%lang%'
@@ -72,7 +72,7 @@ guide:
     change: 'Mag-click upang pumili ng bagong wika.'
     description:
       - '&7Meron ka nang pagpipilian upang pumili'
-      - '&7ng wika kung saan ang Slimefun'
+      - '&7ng wika kung saan ang ZentrixFun'
       - '&7ay may ipapakita sa iyo. Ang mga'
       - '&7items ay bawal pa i-translate sa ngayon.'
     translations:
@@ -85,12 +85,12 @@ guide:
       disabled:
         click: '&eI-click para paganahin ang iyong karunungang animasyon'
   title:
-    main: 'Gabay para sa Slimefun'
+    main: 'Gabay para sa ZentrixFun'
     settings: 'Mga Settings & Impormasyon'
     languages: 'Pumili ng gustong wika.'
-    credits: 'Ang mga tumulong sa Slimefun4'
-    wiki: 'Ang Slimefun4 Wiki'
-    addons: 'Ang mga Addons para sa Slimefun4'
+    credits: 'Ang mga tumulong sa ZentrixFun4'
+    wiki: 'Ang ZentrixFun4 Wiki'
+    addons: 'Ang mga Addons para sa ZentrixFun4'
     bugs: 'Mga Bug Reports'
     source: 'Ang Source Code'
     versions: 'Mga na-install na versions'
@@ -99,10 +99,10 @@ guide:
     profile-link: 'I-click ito upang bisitahin ang kanilang profile sa GitHub.'
     open: 'Pindutin ito upang makita ang aming mga nag-ambag'
     description:
-      - '&7Ang Slimefun ay isang proyekto na bukas na mapagkukunan'
+      - '&7Ang ZentrixFun ay isang proyekto na bukas na mapagkukunan'
       - '&7at pinapanatili ng isang malaking pamayanan ng mga tao.'
       - '&7Mga hanggang &e%contributors% &7na mga tao ang tumutulong sa'
-      - '&7Slimefun sa buong lahat ng mga taong ito.'
+      - '&7ZentrixFun sa buong lahat ng mga taong ito.'
     roles:
       translator: '&9Tagapagsaling-wika'
 messages:
@@ -125,7 +125,7 @@ messages:
   disabled-item: '&4&lDinisable ang Aytem na ito! Paano mo ito nakuha?'
   no-tome-yourself: '&cHindi mo magagamit ang &4Tome of Knowledge &cpara sa''yo...'
   multimeter: '&bTinagong Enerhiya: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Hindi ka maaaring mag-barter sa mga piglins gamit ang mga item ng Slimefun.'
+  piglin-barter: '&4Hindi ka maaaring mag-barter sa mga piglins gamit ang mga item ng ZentrixFun.'
   multi-tool:
     mode-change: '&b%device% napalitan ang mode sa: &9%mode%'
     not-shears: '&cBawal gamitin ang Multi-Tool bilang shears!'
@@ -183,7 +183,7 @@ messages:
     anchor-set: '&aMatagumpay na na-set ang angla:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Kailangan mong hawakan ang Climbing Picks ng dalawang kamay upang magamit ito!'
-    wrong-material: '&cHindi ka maaaring umakyat sa ibabaw na ito. Suriin ang iyong Slimefun Guide para sa karagdagang impormasyon!'
+    wrong-material: '&cHindi ka maaaring umakyat sa ibabaw na ito. Suriin ang iyong ZentrixFun Guide para sa karagdagang impormasyon!'
   fire-extinguish: '&7Naibsan mo ang apoy sa''yo.'
   cannot-place: '&cHindi mo puwedeng ilagay ang block jan!'
   no-pvp: '&cBawal makipaglaban dito!'
@@ -251,21 +251,21 @@ machines:
     no-permission: '&4Mukhang wala kang pahintulot upang mapatakbo ang isang Industrial Miner dito!'
     finished: '&eTapos na ang iyong Industrial Miner! Nakuha nito ang isang kabuuang %ores% ore(s)!'
 anvil:
-  not-working: '&4Hindi puwedeng gamitin ang mga Slimefun Aytem sa isang Anvil!'
-  mcmmo-salvaging: '&4Bawal i-salvage ang mga Slimefun items!'
+  not-working: '&4Hindi puwedeng gamitin ang mga ZentrixFun Aytem sa isang Anvil!'
+  mcmmo-salvaging: '&4Bawal i-salvage ang mga ZentrixFun items!'
 brewing_stand:
-  not-working: '&4Hindi ka maaaring gumamit ng mga Item ng Slimefun sa Brewing Stand!'
+  not-working: '&4Hindi ka maaaring gumamit ng mga Item ng ZentrixFun sa Brewing Stand!'
 cartography_table:
-  not-working: '&4Hindi mo puedeng gamitin ang mga Slimefun items sa cartography table!'
+  not-working: '&4Hindi mo puedeng gamitin ang mga ZentrixFun items sa cartography table!'
 villagers:
-  no-trading: '&4Hindi ka maaaring mag-trade ng mga Slimefun Items sa mga villagers!'
+  no-trading: '&4Hindi ka maaaring mag-trade ng mga ZentrixFun Items sa mga villagers!'
 backpack:
   already-open: '&cSorry, ang backpack na ito ay nakabukas na sa ibang lugar!'
   no-stack: '&cHindi puwedeng i-stack ang mga Backpack.'
 workbench:
-  not-enhanced: '&4Hindi puwedeng gamitin ang mga Slimefun Aytem sa normal na workbench.'
+  not-enhanced: '&4Hindi puwedeng gamitin ang mga ZentrixFun Aytem sa normal na workbench.'
 cauldron:
-  no-discoloring: '&4Hindi mo puedeng i-discolor ang Slimefun Armor.'
+  no-discoloring: '&4Hindi mo puedeng i-discolor ang ZentrixFun Armor.'
 gps:
   deathpoint: '&4Kinamatayan &7%date%'
   waypoint:

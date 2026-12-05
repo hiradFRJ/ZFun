@@ -1,12 +1,12 @@
 commands:
   help: Displays this help screen
   cheat: Allows you to cheat items
-  give: Give somebody some Slimefun items
-  guide: Gives yourself a Slimefun guide
+  give: Give somebody some ZentrixFun items
+  guide: Gives yourself a ZentrixFun guide
   teleporter: See other player's waypoints
   versions: Lists all installed addons
   search: Searches your guide for the given term
-  open_guide: Opens Slimefun's guide without using the book
+  open_guide: Opens ZentrixFun's guide without using the book
   stats: Shows some stats about a player
   research:
     description: Unlock/reset researches for a player
@@ -24,7 +24,7 @@ commands:
     charge-success: Item has been charged!
     not-rechargeable: This item can not be charged!
   timings:
-    description: Timings for Slimefun and its addon
+    description: Timings for ZentrixFun and its addon
     please-wait: '&ePlease wait a second... The results are coming in!'
     verbose-player: '&4The verbose flag cannot be used by a player!'
     unknown-flag: '&4Unknown flag: &c%flag%'
@@ -43,32 +43,32 @@ commands:
       See console for more info.
     success: '&aSuccessfully reloaded the config file.'
     failed: '&cFailed to reload the config file! You may need to restart the server to apply the changes. Check the console for more details.'
-  id: Get the Slimefun ID of the item in your hand
+  id: Get the ZentrixFun ID of the item in your hand
   cleardata:
     description: Clear world data
     success: "&aCleared &c{0}&a's &c{1}&a data"
     block: Block
     oil: Oil
     worldNotFound: '&cWorld not found'
-    confirm: '&eType /sf cleardata <World> <Type> confirm to proceed. &cThis action cannot be undone!'
+    confirm: '&eType /zf cleardata <World> <Type> confirm to proceed. &cThis action cannot be undone!'
   banitem:
-    description: Disable a Slimefun item
+    description: Disable a ZentrixFun item
     success: '&aSuccessfully disabled'
   unbanitem:
-    description: Enable a Slimefun item
+    description: Enable a ZentrixFun item
     success: '&aSuccessfully enabled'
   migrate:
     description: Migrate old data
     confirm: |-
-      &cAre you sure you want to migrate old data? Type /sf migrate confirm to begin.
-      During the migration, do not allow players to use Slimefun machines or items!
+      &cAre you sure you want to migrate old data? Type /zf migrate confirm to begin.
+      During the migration, do not allow players to use ZentrixFun machines or items!
     started: '&aMigrating old data...'
     success: '&aSuccessfully migrated old data (%migrate_type%) to the database.'
     failed: '&cAn error occurred during data migration. Check the console.'
     already-migrated: '&aNo data available for migration.'
     in-progress: '&aMigration is already in progress...'
   blockdata:
-    description: Manage Slimefun block data
+    description: Manage ZentrixFun block data
 placeholderapi:
   profile-loading: Loading...
 guide:
@@ -105,7 +105,7 @@ guide:
     next: Next page
   back:
     title: Back
-    guide: Go back to the Slimefun guide
+    guide: Go back to the ZentrixFun guide
     settings: Go back to the settings panel
   languages:
     updated: '&aYour language was successfully set to: &b%lang%'
@@ -115,14 +115,14 @@ guide:
     change: Click to select a new language
     description:
       - '&7You now have the option to change'
-      - '&7the language in which Slimefun'
+      - '&7the language in which ZentrixFun'
       - '&7will be presented to you. Items'
       - '&7cannot be translated for now.'
     translations:
       name: '&aIs something missing?'
       lore: Click to add your own translation
   modes:
-    selected: 'Slimefun Guide Type: '
+    selected: 'ZentrixFun Guide Type: '
     change: Click to change the type
     SURVIVAL_MODE: Survival mode
     CHEAT_MODE: Cheat sheet
@@ -160,12 +160,12 @@ guide:
           - '&7upon researching an item.'
         click: '&eClick to enable your learning animation'
   title:
-    main: Slimefun guide
+    main: ZentrixFun guide
     settings: Settings & info
     languages: Select your preferred language
-    credits: Slimefun contributors
-    wiki: Slimefun Wiki
-    addons: Addons for Slimefun
+    credits: ZentrixFun contributors
+    wiki: ZentrixFun Wiki
+    addons: Addons for ZentrixFun
     bugs: Bug reports
     source: Source code
     versions: Installed versions
@@ -175,10 +175,10 @@ guide:
     profile-link: Click to visit their profile on GitHub
     open: Click to see our contributors
     description:
-      - '&7Slimefun is an open-source project'
+      - '&7ZentrixFun is an open-source project'
       - '&7and maintained by a large community of people.'
       - '&7Over &e%contributors% &7people have worked on'
-      - '&7Slimefun throughout all these years.'
+      - '&7ZentrixFun throughout all these years.'
     roles:
       developer: '&6Developer'
       wiki: '&3Wiki editor'
@@ -210,14 +210,14 @@ messages:
   disabled-item: '&4&lThis item has been disabled! How did you even get that?'
   no-tome-yourself: '&cYou cannot use the &4tome of knowledge &con yourself...'
   multimeter: '&bStored energy: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4You cannot barter with piglins using Slimefun items'
+  piglin-barter: '&4You cannot barter with piglins using ZentrixFun items'
   bee-suit-slow-fall: '&eYour bee wings will help you to get back to the ground safe and slow'
-  deprecated-item: '&4This item has been deprecated and will be removed from Slimefun soon.'
+  deprecated-item: '&4This item has been deprecated and will be removed from ZentrixFun soon.'
   researching-is-disabled: >-
     &cResearching has been disabled on this server. Everything is unlocked by
     default!
   await-deletion: >-
-    &cYou cannot place a Slimefun block so soon after breaking one. Try again
+    &cYou cannot place a ZentrixFun block so soon after breaking one. Try again
     shortly.
   multi-tool:
     mode-change: '&b%device% mode changed to: &9%mode%'
@@ -292,7 +292,7 @@ messages:
     anchor-set: '&aSuccessfully set the anchor:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4You need to hold climbing picks in both hands to use them!'
-    wrong-material: '&cYou cannot climb this surface. Check your Slimefun guide for more info!'
+    wrong-material: '&cYou cannot climb this surface. Check your ZentrixFun guide for more info!'
   fire-extinguish: '&7You have extinguished yourself'
   cannot-place: '&cYou cannot place that block there!'
   no-pvp: '&cYou cannot pvp in here!'
@@ -327,7 +327,7 @@ messages:
   pickaxe-of-the-seeker:
     no-ores: '&cCannot find any nearby ores!'
   android-no-permission: '&cYour android cannot operate in a claim/region where you lack permission. It has been automatically paused.'
-  invalid-item-in-hand: '&eThe item you are holding is not a Slimefun item!'
+  invalid-item-in-hand: '&eThe item you are holding is not a ZentrixFun item!'
 machines:
   pattern-not-found: >-
     &eSorry, I could not recognize this recipe. Please place the items in the
@@ -399,18 +399,18 @@ machines:
       &eYour industrial miner has finished! It obtained a total of %ores%
       ore(s)!
   TABLE_SAW:
-    no-slimefun-item: '&cYou cannot use Slimefun items on the table saw!'
+    no-zentrixfun-item: '&cYou cannot use ZentrixFun items on the table saw!'
 anvil:
-  not-working: '&4You cannot use Slimefun items in an anvil!'
-  mcmmo-salvaging: '&4You cannot salvage Slimefun items!'
+  not-working: '&4You cannot use ZentrixFun items in an anvil!'
+  mcmmo-salvaging: '&4You cannot salvage ZentrixFun items!'
 brewing_stand:
-  not-working: '&4You cannot use Slimefun items in a brewing stand!'
+  not-working: '&4You cannot use ZentrixFun items in a brewing stand!'
 cartography_table:
-  not-working: '&4You cannot use Slimefun items in a cartography table!'
+  not-working: '&4You cannot use ZentrixFun items in a cartography table!'
 smithing_table:
-  not-working: '&4You cannot use a Slimefun item as a smithing material!'
+  not-working: '&4You cannot use a ZentrixFun item as a smithing material!'
 villagers:
-  no-trading: '&4You cannot trade Slimefun items with villagers!'
+  no-trading: '&4You cannot trade ZentrixFun items with villagers!'
 backpack:
   already-open: '&cSorry, this backpack is open somewhere else!'
   no-stack: '&cYou cannot stack backpacks'
@@ -420,11 +420,11 @@ backpack:
   not-original-item: '&cYou must be holding the original backpack item!'
   not-backpack-owner: '&cThe owner of this backpack is not online, and you do not have permission to use it!'
 workbench:
-  not-enhanced: '&4You cannot use Slimefun items in a normal workbench'
+  not-enhanced: '&4You cannot use ZentrixFun items in a normal workbench'
 cauldron:
-  no-discoloring: '&4You cannot discolor Slimefun armor'
+  no-discoloring: '&4You cannot discolor ZentrixFun armor'
 crafter:
-  not-working: '&4You cannot use a Slimefun item in crafter!'
+  not-working: '&4You cannot use a ZentrixFun item in crafter!'
 gps:
   deathpoint: '&4Deathpoint &7%date%'
   status-online: ONLINE
@@ -548,7 +548,7 @@ languages:
   be: Belarusian
   si-LK: Sinhala
   lt: Lithuanian
-sf-cn:
+zf-cn:
   timings:
     started: '&aThe performance profiler has started.'
     running: '&aThe performance profiler is currently running. Please stop it before viewing the data.'

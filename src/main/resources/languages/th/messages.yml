@@ -2,12 +2,12 @@
 commands:
   help: แสดงหน้าต่างช่วยเหลือ
   cheat: ช่วยให้คุณสามารถโกงไอเทม
-  give: มอบไอเท็ม Slimefun ให้ใครบางคน
-  guide: ให้คู่มือ Slimefun ให้ตัวคุณเอง
+  give: มอบไอเท็ม ZentrixFun ให้ใครบางคน
+  guide: ให้คู่มือ ZentrixFun ให้ตัวคุณเอง
   teleporter: ดู Waypoint ของผู้เล่นคนอื่น
   versions: แสดง Addons ที่ติดตั้งทั้งหมด
   search: ค้นหาคำแนะนำของคุณเพื่อหาคำที่กำหนด
-  open_guide: เปิดคู่มือของ Slimefun โดยไม่ใช้หนังสือ
+  open_guide: เปิดคู่มือของ ZentrixFun โดยไม่ใช้หนังสือ
   stats: แสดงสถิติบางอย่างเกี่ยวกับผู้เล่น
   research:
     description: ปลดล็อก / รีเซ็ต การค้นหาสำหรับผู้เล่น
@@ -27,7 +27,7 @@ guide:
   tooltips:
     open-itemgroup: 'คลิกเพื่อเปิด'
     versions-notice: 'มันสำคัญมาก ที่จะรายงานบัค!'
-    wiki: 'ตรวจสอบไอเท็มนี้บน Slimefun Wiki'
+    wiki: 'ตรวจสอบไอเท็มนี้บน ZentrixFun Wiki'
     recipes:
       machine: 'คู่มือ ทำในเครื่องนี้'
       miner: 'คุณสามารถเก็บทรัพยากรด้วย Miner'
@@ -40,7 +40,7 @@ guide:
     next: 'หน้าต่อไป'
   back:
     title: 'กลับ'
-    guide: 'กลับไปยังคู่มือ Slimefun'
+    guide: 'กลับไปยังคู่มือ ZentrixFun'
     settings: 'กลับไปยังหน้าตั้งค่า'
   languages:
     updated: '&aคุณได้เปลี่ยนการตั้งค่าภาษาเป็น: &b%lang%'
@@ -51,11 +51,11 @@ guide:
       name: '&aมีบางอย่างหายไปหรือไม่?'
       lore: 'กดเพื่อแปลภาษาด้วยตัวคุณเอง'
   title:
-    main: 'คู่มือ Slimefun'
+    main: 'คู่มือ ZentrixFun'
     settings: 'ตั้งค่า & แสดงค่าต่างๆ'
     languages: 'เลือกภาษาที่คุณต้องการ'
-    credits: 'ผู้มีส่วนร่วมใน Slimefun4'
-    addons: 'Addons สำหรับ Slimefun4'
+    credits: 'ผู้มีส่วนร่วมใน ZentrixFun4'
+    addons: 'Addons สำหรับ ZentrixFun4'
     bugs: 'รายงานบัค'
   credits:
     commit: 'ผูกมัด'
@@ -166,12 +166,12 @@ machines:
   CARGO_NODES:
     must-be-placed: '&4ต้องวางลงในกล่องหรือเครื่องเท่านั้น!'
 anvil:
-  not-working: '&4คุณไม่สามารถใช้ไอเท็ม Slimefun กับ anvil ได้!'
+  not-working: '&4คุณไม่สามารถใช้ไอเท็ม ZentrixFun กับ anvil ได้!'
 backpack:
   already-open: '&cขอโทษ, กระเป๋านี้กำลังถูกเปิดจากที่อื่น!'
   no-stack: '&cคุณไม่สามารถรวมกระเป๋าไว้ด้วยกันได้'
 workbench:
-  not-enhanced: '&4คุณไม่สามารถใช้ไอเท็ม Slimefun กับ workbench ทั่วไปได้'
+  not-enhanced: '&4คุณไม่สามารถใช้ไอเท็ม ZentrixFun กับ workbench ทั่วไปได้'
 gps:
   deathpoint: '&4จุดตาย &7%date%'
   waypoint:

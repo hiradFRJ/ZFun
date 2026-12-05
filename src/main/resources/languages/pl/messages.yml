@@ -1,13 +1,13 @@
 ---
 commands:
   help: Pokazuje ten ekran pomocy
-  cheat: Daje graczowi przedmioty Slimefun.
-  give: Daj graczowi przedmioty Slimefun
-  guide: Daje ci przewodnik Slimefun
+  cheat: Daje graczowi przedmioty ZentrixFun.
+  give: Daj graczowi przedmioty ZentrixFun
+  guide: Daje ci przewodnik ZentrixFun
   teleporter: Zobacz punkty lokalizacji innych graczy
   versions: Wyświetla listę wszystkich zainstalowanych dodatków
   search: Przeszukuje twój przewodnik dla podanego terminu
-  open_guide: Otwiera przewodnik Slimefun bez korzystania z książki
+  open_guide: Otwiera przewodnik ZentrixFun bez korzystania z książki
   stats: Pokazuje niektóre statystyki dotyczące gracza
   research:
     description: Odblokuj/Zresetuj badania dla gracza
@@ -39,7 +39,7 @@ guide:
   tooltips:
     open-itemgroup: 'Kliknij, aby otworzyć'
     versions-notice: 'Jest to bardzo ważne przy zgłaszaniu błędów!'
-    wiki: 'Zobacz ten przedmiot na oficjalnej stronie Wiki Slimefun'
+    wiki: 'Zobacz ten przedmiot na oficjalnej stronie Wiki ZentrixFun'
     recipes:
       machine: 'Przepisy wykonane w tym urządzeniu'
       miner: 'Zasoby, które możesz uzyskać za pomocą tego Górnika'
@@ -53,7 +53,7 @@ guide:
     next: 'Kolejna strona'
   back:
     title: 'Wstecz'
-    guide: 'Wróć Do Przewodnika Slimefun'
+    guide: 'Wróć Do Przewodnika ZentrixFun'
     settings: 'Wróć Do Panelu Ustawień'
   languages:
     updated: '&aTwój język został pomyślnie ustawiony na: &b%lang%'
@@ -65,12 +65,12 @@ guide:
       name: '&aCzegoś brakuje?'
       lore: 'Kliknij, aby dodać własne tłumaczenie'
   title:
-    main: 'Przewodnik Slimefun'
+    main: 'Przewodnik ZentrixFun'
     settings: 'Ustawienia i informacje'
     languages: 'Wybierz preferowany język'
-    credits: 'Autorzy Slimefun4'
-    wiki: 'Wiki Slimefun4'
-    addons: 'Dodatki dla Slimefun4'
+    credits: 'Autorzy ZentrixFun4'
+    wiki: 'Wiki ZentrixFun4'
+    addons: 'Dodatki dla ZentrixFun4'
     bugs: 'Zgłaszanie błędów'
     source: 'Kod Źródłowy'
     versions: 'Zainstalowane wersje'
@@ -80,10 +80,10 @@ guide:
     profile-link: 'Kliknij, aby odwiedzić ich profil na GitHub'
     open: 'Kliknij aby zobaczyć naszych współautorów'
     description:
-      - '&7Slimefun jest projektem open-source'
+      - '&7ZentrixFun jest projektem open-source'
       - '&7i utrzymywany przez dużą społeczność ludzi.'
       - '&7Ponad &e%contributors% &7osoby pracowały nad'
-      - '&7Slimefun przez te wszystkie lata.'
+      - '&7ZentrixFun przez te wszystkie lata.'
     roles:
       developer: '&6Deweloper'
       wiki: '&3Edytor Wiki'
@@ -192,20 +192,20 @@ machines:
   CARGO_NODES:
     must-be-placed: '&4Musi być umieszczony na skrzyni lub maszynie!'
 anvil:
-  not-working: '&4Nie możesz używać przedmiotów Slimefun w kowadle!'
+  not-working: '&4Nie możesz używać przedmiotów ZentrixFun w kowadle!'
 brewing_stand:
-  not-working: '&4Nie możesz używać przedmiotów ze Slimefun''a w statywie alchemicznym!'
+  not-working: '&4Nie możesz używać przedmiotów ze ZentrixFun''a w statywie alchemicznym!'
 cartography_table:
-  not-working: '&4Nie możesz używać przedmiotów ze Slimefun''a w stole kartograficznym!'
+  not-working: '&4Nie możesz używać przedmiotów ze ZentrixFun''a w stole kartograficznym!'
 villagers:
-  no-trading: '&4Nie możesz handlować przedmiotami ze Slimefun''a z Wieśniakami!'
+  no-trading: '&4Nie możesz handlować przedmiotami ze ZentrixFun''a z Wieśniakami!'
 backpack:
   already-open: '&cPrzepraszamy, ten plecak jest otwarty gdzie indziej!'
   no-stack: '&cNie możesz stakować plecaków'
 workbench:
-  not-enhanced: '&4Nie można używać przedmiotów Slimefun w zwykłym stole warsztatowym'
+  not-enhanced: '&4Nie można używać przedmiotów ZentrixFun w zwykłym stole warsztatowym'
 cauldron:
-  no-discoloring: '&4Nie możesz zmienić koloru Zbroi ze Slimefun''a'
+  no-discoloring: '&4Nie możesz zmienić koloru Zbroi ze ZentrixFun''a'
 gps:
   deathpoint: '&4Punkt śmierci &7%date%'
   waypoint:

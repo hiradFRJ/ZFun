@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Bâtons de marche
   portable_crafter: Établi portable
   fortune_cookie: Biscuit Chinois
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Combinaison en cactus
   gold_pan: Tamis
   magical_book_cover: Reliure de livre magique
-  slimefun_metals: Nouveaux métaux
+  zentrixfun_metals: Nouveaux métaux
   ore_crusher: Doublage de minerai
   bronze: Création en bronze
   alloys: Alliages avancés
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: Fabrication automatique
   produce_collector: Traitement automatique
   improved_generators: Générateurs Améliorés
-  ingredients_and_cheese: Cuisine de Slimefun
+  ingredients_and_cheese: Cuisine de ZentrixFun
   medium_tier_auto_enchanting: Enchantement et désenchantement automatique rapide
   portable_teleporter: Téléportation depuis n'importe où
   farmer_talisman: Talisman du Fermier

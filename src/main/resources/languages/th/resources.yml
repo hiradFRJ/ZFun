@@ -6,12 +6,12 @@ tooltips:
   unit: อัน
   units: อัน
 resources:
-  slimefun:
+  zentrixfun:
     oil: น้ำมัน
     nether_ice: น้ำแข็งนรก
     salt: เกลือ
     uranium: ยูเรเนียม
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: ก้อนแร่เหล็ก
     gold_ore_chunk: ก้อนแร่ทอง
     copper_ore_chunk: ก้อนแร่ทองแดง

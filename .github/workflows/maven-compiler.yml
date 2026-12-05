@@ -1,12 +1,15 @@
 name: Java CI
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
       - dev
+      - feature/zentrixfun-1.0.0-mc26.3
     paths:
       - 'src/**'
+      - '.github/workflows/**'
       - '.mvn/**'
       - 'mvnw'
       - 'mvnw.cmd'
@@ -34,11 +37,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up JDK 21
+      - name: Set up JDK 25
         uses: actions/setup-java@v4.6.0
         with:
-          java-version: 21
-          distribution: adopt
+          java-version: 25
+          distribution: temurin
           java-package: jdk
           architecture: x64
 
@@ -50,4 +53,12 @@ jobs:
           restore-keys: ${{ runner.os }}-m2
 
       - name: Build with Maven
-        run: mvn package --file pom.xml
+        run: mvn --batch-mode --no-transfer-progress clean package --file pom.xml
+
+      - name: Upload ZentrixFun plugin
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZentrixFun-1.0.0-Minecraft-26.3
+          path: target/ZentrixFun-1.0.0.jar
+          if-no-files-found: error
+          retention-days: 14

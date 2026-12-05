@@ -1,8 +1,38 @@
+# ZentrixFun Changelog
+
+## 1.0.0 — 2026-12-05
+
+- Rebranded the plugin identity to **ZentrixFun**.
+- Moved the plugin's Java API to `io.github.zentrixfun.zfun`.
+- Renamed the main class, public addon entry point, commands, and permission namespace.
+- Added `/zentrixfun` with `/zfun` and `/zf` aliases.
+- Added guarded migration for the previous persistent storage directory.
+- Preserved serialized item keys and database field identifiers required to read existing server data.
+- Updated the build for Minecraft/Paper 26.3 and Java 25.
+
+> The section below is the historical upstream changelog. Names, commands, and package identifiers in those historical entries are preserved as they appeared in their original releases; they are not ZentrixFun's current command or API names.
+
+---
+
+# ZentrixFun 1.0.0 — 5 December 2026
+
+This is the first ZentrixFun release line based on ZentrixFun.
+
+- Rebranded the server plugin as ZentrixFun while exposing `ZentrixFun` through Paper's `provides` compatibility alias.
+- Targeted Paper API 26.3 and Java 25; updated the plugin API version and Minecraft version detection for calendar-style versions.
+- Preserved legacy API package names, command names, permission nodes, item identifiers, and the separate `data-storage/ZentrixFun` namespace.
+- Added first-start migration from `plugins/ZentrixFun` to `plugins/ZentrixFun` when the new data directory is empty.
+- Updated Maven coordinates and CI to build and upload `ZentrixFun-1.0.0.jar`.
+
+**Compatibility note:** retaining legacy names and signatures is intended to preserve old Addons, but binary compatibility is not certified until each Addon is tested on Paper 26.3.
+
+---
+
 # Table of contents
-## Slimefun United:
+## ZentrixFun:
 - [Release 4.10 (12 Jan 2026)](#release-410-12-jan-2026)
 
-## Legacy Slimefun:
+## Legacy ZentrixFun:
 - [Release Candidate 37 (25 Feb 2024)](#release-candidate-37-25-feb-2024)
 - [Release Candidate 36 (20 Dec 2023)](#release-candidate-36-20-dec-2023)
 - [Release Candidate 35 (07 Jul 2023)](#release-candidate-35-07-jul-2023)
@@ -52,24 +82,24 @@
 ## Release Candidate 37 (25 Feb 2024)
 
 #### Additions
-* (API) Introduce SlimefunItemRegistryFinalizedEvent (#4099)
-* Add update warning to /sf versions (#4096)
+* (API) Introduce ZentrixFunItemRegistryFinalizedEvent (#4099)
+* Add update warning to /zf versions (#4096)
 * Add new analytics service (#4067)
 
 #### Changes
 * Allow blocks to be dropped while in creative mode (#3934)
 * Storage rewrite - Phase 1 (#4065)
 * Temporarily disable senstive blocks check (#4077)
-* Update MockBukkit to 1.20.4 along with existing tests (#4086) 
+* Update MockBukkit to 1.20.4 along with existing tests (#4086)
 * Move PlayerProfile saving off the main thread (#4119)
 
 #### Fixes
 * Fix contributor head being pullable (#4072)
 * Fix backpack IDs not incrementing (#4081)
-* Fix inventory being used when Slimefun block is broken (#4088)
-* Fix items not being able to be placed on ancient altar (#4094) 
+* Fix inventory being used when ZentrixFun block is broken (#4088)
+* Fix items not being able to be placed on ancient altar (#4094)
 * Update dough to fix item stacking issue (#4100)
-* Fix slimefun block turning into a vanilla block if there are viewers (#4101)
+* Fix zentrixfun block turning into a vanilla block if there are viewers (#4101)
 * Fixes #4123 - Coal Generator will no longer be locked after researching (#4124)
 * Fixes exhaustion when loading large profiles (#4127)
 * Fixes guide search when using colored chat (#4125)
@@ -110,9 +140,9 @@
 * Fix unable to craft soulbound backpack with woven backpack with id (#3939)
 * Fix getting radiated when not supposed to
 * Fix geo miner voiding resources
-* Fix sensitive blocks attached to sf blocks not dropping (1.19+)
-* Fix breaking sf block with not unlocked item duping contents (#3976)
-* Fix the case of SlimefunItem#itemhandlers
+* Fix sensitive blocks attached to zf blocks not dropping (1.19+)
+* Fix breaking zf block with not unlocked item duping contents (#3976)
+* Fix the case of ZentrixFunItem#itemhandlers
 * Fix taking damage on head collision while wearing elytra cap (#3760)
 * Fix heads showing as steve (#4027)
 * Fix grappling hook not working due to bat dying (#3926)
@@ -124,9 +154,9 @@
 ## Release Candidate 35 (07 Jul 2023)
 
 #### Additions
-* Added `sounds.yml` file to configure sound effects for Slimefun
+* Added `sounds.yml` file to configure sound effects for ZentrixFun
 * Added preview builds to the repo, PRs will now have a build which testers can use
-* (API) Added SlimefunBlockBreakEvent and SlimefunBlockPlaceEvent events for plugins/addons to implement
+* (API) Added ZentrixFunBlockBreakEvent and ZentrixFunBlockPlaceEvent events for plugins/addons to implement
 * (API) Added an efficient way to clear BlockStorage within a chunk - BlockStorage.clearAllBlockInfoAtChunk
 * (API) Added DistinctiveItem, a way to distinguish your item with more than just ID
 * (API) Added ExternallyInteractable, a way for addons to define "interactions" for blocks
@@ -195,12 +225,12 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#33
 
 #### Changes
 * Tree Growth Accelerators can now actually cause the Tree to fully grow (1.17+ only)
-* Slimefun now requires Java 16
+* ZentrixFun now requires Java 16
 * "Connected / Not connected" messages for cargo nodes are now sent via the actionbar
-* "/sf stats" can no longer be used if researching is disabled
-* "/sf research" can no longer be used if researching is disabled
-* Removed the Hercules Pickaxe from Slimefun
-* If CS-CoreLib is present, Slimefun will disable itself (previously it would just error)
+* "/zf stats" can no longer be used if researching is disabled
+* "/zf research" can no longer be used if researching is disabled
+* Removed the Hercules Pickaxe from ZentrixFun
+* If CS-CoreLib is present, ZentrixFun will disable itself (previously it would just error)
 
 #### Fixes
 * Fixed #3597
@@ -248,8 +278,8 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#31
 * (API) Added `Research#getUnlocalizedName()`
 * Added support for the plugin "HuskTowns"
 * Added support for Minecraft 1.18.2
-* You can now pick up Slimefun blocks in creative mode using the middle mouse button
-* `/sf search` no longer shows items in hidden item groups (can be overidden by a config setting)
+* You can now pick up ZentrixFun blocks in creative mode using the middle mouse button
+* `/zf search` no longer shows items in hidden item groups (can be overidden by a config setting)
 * Fluid Pumps can now fill bottles with water
 * (API) Added Shulker boxes to `ColoredMaterial` enum
 
@@ -264,7 +294,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#31
 * Fixed #3368
 * Fixed #1315
 * Fixed #3400
-* Fixed rare issue where Slimefun would not load at all
+* Fixed rare issue where ZentrixFun would not load at all
 * Fixed #3429
 * Fixed "LogBlock" integration
 * Fixed "Lands" integration
@@ -307,7 +337,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#29
 * Added the ability to shift-click in the Cheat Sheet menu
 * Added the ability to break blocks normally with a Lumber Axe when sneaking
 * Added an option to allow Solar Generators to operate in "night-mode" in other dimensions
-* Added `/sf debug <test case>` (This allows server owners to get more in-depth logging which they can forward to developers for better bug/lag investigations)
+* Added `/zf debug <test case>` (This allows server owners to get more in-depth logging which they can forward to developers for better bug/lag investigations)
 * Added an option to disable data backups on disable
 
 #### Changes
@@ -340,13 +370,13 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#27
 This RC brings a lot of breaking changes to the API. For more info on why we did this and what happened [please refer to our PSA](https://github.com/Slimefun/Slimefun4/pull/3139)
 
 * Category has been renamed to ItemGroup.
-* All Category / ItemGroup variants have been relocated to `io.github.thebusybiscuit.slimefun4.api.items.groups`
-* The SlimefunItem class has been relocated to `io.github.thebusybiscuit.slimefun4.api.items`
-* The SlimefunItemStack class has been relocated to `io.github.thebusybiscuit.slimefun4.api.items`
-* The ItemHandler class has been relocated to `io.github.thebusybiscuit.slimefun4.api.items`
-* The RecipeType class has been relocated to `io.github.thebusybiscuit.slimefun4.api.recipes`
-* Research classes have been moved from `io.github.thebusybiscuit.slimefun4.core.researching` to `io.github.thebusybiscuit.slimefun4.api.researches`
-* The main class `SlimefunPlugin` was renamed to `Slimefun`
+* All Category / ItemGroup variants have been relocated to `io.github.zentrixfun.zfun.api.items.groups`
+* The ZentrixFunItem class has been relocated to `io.github.zentrixfun.zfun.api.items`
+* The ZentrixFunItemStack class has been relocated to `io.github.zentrixfun.zfun.api.items`
+* The ItemHandler class has been relocated to `io.github.zentrixfun.zfun.api.items`
+* The RecipeType class has been relocated to `io.github.zentrixfun.zfun.api.recipes`
+* Research classes have been moved from `io.github.zentrixfun.zfun.core.researching` to `io.github.zentrixfun.zfun.api.researches`
+* The main class `ZentrixFunPlugin` was renamed to `ZentrixFun`
 * CS-CoreLib2 was removed and replaced by dough
 
 #### Additions
@@ -363,8 +393,8 @@ This RC brings a lot of breaking changes to the API. For more info on why we did
 
 #### Changes
 * Copper wire can no longer be placed down
-* Slimefun chains can no longer be placed down
-* (API) FlexCategories can now also appear in non-survival Slimefun guides
+* ZentrixFun chains can no longer be placed down
+* (API) FlexCategories can now also appear in non-survival ZentrixFun guides
 * Display items from Ancient Altars should no longer despawn so easily/fast
 * Research message was modified to also show the category of the item
 
@@ -389,7 +419,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#26
 * Deepslate ores can now be doubled using an Ore Crusher
 * Tridents can now be crafted
 * The Industrial Miner can now mine up to the minimum world limit (previously only until y=0)
-* (API) Added SlimefunItemSpawnEvent and ItemSpawnReason
+* (API) Added ZentrixFunItemSpawnEvent and ItemSpawnReason
 * Added "Amethyst Block -> 4 Amethyst Shards" recipe to the Grind Stone
 * Added an option to the IndustrialMiner to configure if they can mine deepslate ores
 * (API) Added `LimitedUseItem`
@@ -419,11 +449,11 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#25
 * Added "Raw Iron -> Iron Dust" recipe to the Ore Crusher
 * Added "Raw Gold -> Gold Dust" recipe to the Ore Crusher
 * Added "Raw Copper -> Copper Dust" recipe to the Ore Crusher
-* Debug Fish can now read Slimefun Tags for vanilla blocks
+* Debug Fish can now read ZentrixFun Tags for vanilla blocks
 * The Icy Bow now gives a freezing effect on 1.17
 
 #### Changes
-* (API) Removed `SlimefunItem#getID()` (renamed to `SlimefunItem#getId()`)
+* (API) Removed `ZentrixFunItem#getID()` (renamed to `ZentrixFunItem#getId()`)
 * (API) Removed AsyncGeneratorProcessCompleteEvent
 * (API) Removed AsyncMachineProcessCompleteEvent
 * (API) Removed AsyncReactorProcessCompleteEvent
@@ -452,7 +482,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#24
 * Fixed #3064
 * Fixed #2964
 * Fixed #2979
-* Fixed a permissions issue with `/sf charge`
+* Fixed a permissions issue with `/zf charge`
 * Fixed #3053
 * Fixed #3075
 * Fixed recipe types showing missing string message
@@ -482,7 +512,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#23
 * (API) Added Category#setTier() to modify a category's position in the guide
 * Added the ability to disable auto (dis)enchanting with a lore - `use-ignored-lores` & `ignored-lores` in Items.yml
 * Added an option to turn off the "researching animation" in the `config.yml`
-* Added the option to turn off the "researching animation" within your Slimefun Guide
+* Added the option to turn off the "researching animation" within your ZentrixFun Guide
 * Added Portable Teleporter
 
 #### Changes
@@ -491,7 +521,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#23
 * Batteries can no longer be placed
 * Tin Cans can no longer be placed
 * Magical Glass can no longer be placed
-* (API) Removed deprecated "SlimefunBlockHandler"
+* (API) Removed deprecated "ZentrixFunBlockHandler"
 * Removed Automated Crafting Chamber
 * Memory and performance improvements for Cargo and Energy networks
 
@@ -557,7 +587,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#22
 * Fixed Auto-Crafters swallowing buckets when crafting cake
 * Fixed Multimeter not working on Auto-Crafters
 * Fixed #2650
-* Fixed Slimefun items applying damage to items with an `unbreakable` tag
+* Fixed ZentrixFun items applying damage to items with an `unbreakable` tag
 * Fixed #2930
 * Fixed #2926
 * Fixed Grappling Hook vanishing in creative mode
@@ -574,21 +604,21 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#21
 * (API) Added support for nested Categories
 * (API) Added ExplosiveToolBreakBlocksEvent
 * Added an option to enable/disable water in the nether via a crucible
-* /sf versions now shows the Java version and some useful tooltips
+* /zf versions now shows the Java version and some useful tooltips
 
 #### Changes
 * Deprecated Automatic Crafting Chamber
 * Performance Improvements and Optimizations for Cobblestone/Stone/Basalt generators and mining androids
 * Androids operating on a Cobblestone/Stone/Basalt generator now work faster
 * (API) Improvements to the BlockBreakHandler
-* (API) Deprecated SlimefunBlockHandler
+* (API) Deprecated ZentrixFunBlockHandler
 * (API) Improved ItemSetting API and error handling
 
 #### Fixes
 * Fixed #2794
 * Fixed #2793
 * Fixed #2809
-* Fixed a small exception which gets thrown when Slimefun is disabled due to an invalid environment
+* Fixed a small exception which gets thrown when ZentrixFun is disabled due to an invalid environment
 * Fixed #2810
 * Fixed #2804
 * Fixed #2817
@@ -622,7 +652,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#20
 
 #### Changes
 * Massive performance improvements to holograms/armorstands
-* Slimefun no longer requires CS-CoreLib to be installed
+* ZentrixFun no longer requires CS-CoreLib to be installed
 
 #### Fixes
 * Fixed elevator floor order
@@ -659,9 +689,9 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#19
 * Performance optimizations for Cargo networks
 * Removed an old version of bStats
 * General performance improvements
-* CraftBukkit is officially no longer supported, Slimefun will now be disabled on old builds of CraftBukkit
+* CraftBukkit is officially no longer supported, ZentrixFun will now be disabled on old builds of CraftBukkit
 * Removed the deprecated ItemManipulationAPI for BlockMenus
-* Removed the "Written Book" variant of the Slimefun Guide
+* Removed the "Written Book" variant of the ZentrixFun Guide
 * The Elevator has an Inventory menu now
 
 #### Fixes
@@ -672,7 +702,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#19
 * Fixed #2647
 * Fixed #2664
 * Fixed #2655
-* Fixed /sf timings --verbose not working correctly
+* Fixed /zf timings --verbose not working correctly
 * Fixed #2675
 
 ## Release Candidate 18 (03 Dec 2020)
@@ -725,11 +755,11 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#18
 * Fixed network visualizers spawning particles for other player heads
 * Fixed #2418
 * Fixed #2446
-* Fixed CoreProtect not recognizing Slimefun blocks getting broken
+* Fixed CoreProtect not recognizing ZentrixFun blocks getting broken
 * Fixed #2447
 * Fixed #2558
 * Fixed a duplication bug with the Block Placer
-* Fixed Slimefun Guide Settings showing "last activity" as a negative number
+* Fixed ZentrixFun Guide Settings showing "last activity" as a negative number
 * Fixed Armor Stands getting damaged/pushed by Explosive Bow
 * Fixed Sword of Beheading dropping Zombie/Skeleton Skulls from Zombie/Skeleton subvariants
 * Fixed #2518
@@ -745,18 +775,18 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#18
 https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#17
 
 #### Additions
-* Added /sf charge
+* Added /zf charge
 * Added Energized Energy Capacitor
 * Added various new fuel types to the Coal Generator
 * Added a config option for Grappling Hooks to not be consumed on use
 * Added Talisman of the Caveman
 * You can now convert any gold ingot into gold dust with slightly less returns
 * Magical Zombie Pills now also work on Zombified Piglins
-* (API) Added SlimefunGuideOpenEvent
+* (API) Added ZentrixFunGuideOpenEvent
 * (API) Added "NotConfigurable" attribute to disable configurability
 * Added Elytra Cap
 * Added Planks to Sticks recipe to the Table Saw
-* Added "slimefun.gps.bypass" permission to open GPS devices anywhere
+* Added "zentrixfun.gps.bypass" permission to open GPS devices anywhere
 * (API) Added custom tags for developers
 * The range of the Seeker Pickaxe is now configurable
 * Added Energy Connector
@@ -768,14 +798,14 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#17
 #### Changes
 * Improved Auto-Updater (Multi-Threading and more)
 * General performance improvements
-* /sf cheat now shows seasonal categories all year through
+* /zf cheat now shows seasonal categories all year through
 * GPS devices now require chest-access in that area to be used
 
 #### Fixes
 * Fixed #2300
 * Fixed #2296
-* Fixed colors of Cheat Sheet Slimefun Guide
-* Fixed Cheat Sheet Slimefun Guide being unable to open the settings menu via shift + right click
+* Fixed colors of Cheat Sheet ZentrixFun Guide
+* Fixed Cheat Sheet ZentrixFun Guide being unable to open the settings menu via shift + right click
 * Fixed #2320
 * Fixed some issues with ChestTerminal
 * Fixed #2325
@@ -827,12 +857,12 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#16
 * Added "Red Sand -> Red Sandstone" recipe to the Electric Press
 * Industrial Miners can now also mine Gilded Blackstone
 * Added a config option to disable Players from burning when exposed to radiation
-* Added a config option to drop excess items when using /sf give
+* Added a config option to drop excess items when using /zf give
 * Added Strange Nether Goo
 * Added Villager Rune
 * Added Synthetic Shulker Shells
 * Added Climbing Pick
-* Added item breaking sounds to some slimefun tools
+* Added item breaking sounds to some zentrixfun tools
 
 #### Changes
 * Performance improvement for Programmable Android rotations
@@ -841,7 +871,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#16
 * Performance improvements for idling Enhanced Furnaces when using Paper
 * Performance improvements for Rainbow Blocks
 * Crafting a Rag now yields two items
-* Small performance improvements for Slimefun guides
+* Small performance improvements for ZentrixFun guides
 * Small performance improvements for Cargo networks
 * Small performance improvements for Miner Androids
 * Small performance improvements for all machines, especially Electric Smelteries
@@ -916,13 +946,13 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#15
 * Added Bee protection to Hazmat Suit
 * Added Enchantment Rune
 * Added Tape Measure
-* Added a permission node for /sf debug_fish
+* Added a permission node for /zf debug_fish
 
 #### Changes
 * Refactored and reworked the Generator API
 * Small performance improvements to Energy networks
 * Big performance improvements to Cargo networks when using ChestTerminal
-* Slight changes to /sf timings
+* Slight changes to /zf timings
 * Changed recipe of Hazmat Suits
 * Uranium can no longer be placed down
 * Huge performance improvements when using Paper
@@ -937,7 +967,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#15
 * Ancient Pedestals now support for protection plugins
 
 #### Fixes
-* Fixed Slimefun Armor sometimes not applying its effects
+* Fixed ZentrixFun Armor sometimes not applying its effects
 * Fixed #2075
 * Fixed #2093
 * Fixed #2086
@@ -965,14 +995,14 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#14
 * Added a starting sound for the Ancient Altar
 * Added config option to disable backwards compatibility and improve performance
 * Added ReactorExplodeEvent to the API
-* Compatibility mode status is now included in /sf versions
+* Compatibility mode status is now included in /zf versions
 * Added Nether Quartz Ore Crusher Recipe
 * Added a new language: Tagalog
 * Added Magical Zombie Pills
 * Added 1.13 compatibility to the Auto Drier
 * Added Corals to the fuel list for the Bio Generator
 * Added Clay -> Clay blocks recipe to the Electric Press
-* (1.16+) Slimefun guide can now show Smithing Table recipes
+* (1.16+) ZentrixFun guide can now show Smithing Table recipes
 * (1.16+) Added Nether Gold Ore recipe to the Ore Crusher
 * (1.16+) Added Gilded Blackstone recipe to the Ore Crusher
 * (1.16+) Added Shroomlights to the fuel list for the Bio Generator
@@ -980,7 +1010,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#14
 * Added an AoE damage effect to the Explosive Bow
 * Added runtime deprecation warnings for ItemHandlers and Attributes used by Addons
 * Added a proper lag profiler
-* Added per-plugin lag info to /sf timings
+* Added per-plugin lag info to /zf timings
 * Added Indonesian translations
 
 #### Changes
@@ -991,7 +1021,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#14
 * Crafting Tin cans now produces 8 items instead of 4
 * Multi Tool lore now says "Crouch" instead of "Hold Shift"
 * Items which cannot be distributed by a Cargo Net will be dropped on the ground now instead of getting deleted
-* Slimefun no longer supports CraftBukkit
+* ZentrixFun no longer supports CraftBukkit
 * Item Energy is now also stored persistently via NBT
 * Performance improvements to GPS/GEO machines, especially Oil Pump and GEO Miner
 * Performance improvements for ticking blocks
@@ -1023,8 +1053,8 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#14
 * Fixed Grappling hooks making Bat sounds
 * Fixed #1959
 * Fixed Melon Juice requiring Melons instead of Melon Slices
-* Fixed Cargo networks not showing up in /sf timings
-* Fixed /sf timings reporting slightly inaccurate timings
+* Fixed Cargo networks not showing up in /zf timings
+* Fixed /zf timings reporting slightly inaccurate timings
 * Fixed concurrency-related issues with the profiling
 * Fixed #2066
 * Fixed Rainbow Glass Panes not properly connecting to blocks
@@ -1064,7 +1094,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#13
 * Auto Disenchanting is now a tiny bit faster
 * Small performance improvements
 * Dried Kelp Blocks can now be used as fuel for Tier 1 Androids
-* Androids now have a separate category in the Slimefun Guide
+* Androids now have a separate category in the ZentrixFun Guide
 * Android Interface recipes now require steel ingots
 * Changed and unified a couple of tooltips
 * Changed tooltip on jetpacks and jet boots to say "Crouch" instead of "Hold Shift"
@@ -1082,7 +1112,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#13
 * Fixed a missing texture in the Android Script Editor
 * Fixed #1992
 * Possibly fixed #1951
-* Fixed tab completion for /sf give showing players instead of amounts
+* Fixed tab completion for /zf give showing players instead of amounts
 * Fixed #1993
 * Fixed #1907
 * Fixed research fireworks still dealing damage sometimes
@@ -1092,7 +1122,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#12
 
 #### Additions
 * Added Ukrainian translations
-* Added /sf backpack to restore lost backpacks
+* Added /zf backpack to restore lost backpacks
 * Added automated Unit Tests
 * Added WaypointCreateEvent
 * Added an option to call an explosion event when using explosive tools
@@ -1138,7 +1168,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#11
 #### Additions
 * Added GEOResourceGenerationEvent
 * Added AncientAltarCraftEvent
-* Added SlimefunGuide-Options API
+* Added ZentrixFunGuide-Options API
 * Added ItemSettings API
 * Added 1.13 backwards compatibility
 * Added "Magma Cream to Magma Blocks" recipe to the Electric Press
@@ -1151,25 +1181,25 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#11
 * Replaced GuideHandlers with FlexCategories
 * Removed support for old EmeraldEnchants versions
 * Updated the book variant of the guide to use the newer API
-* Removed internal /sf elevator command
+* Removed internal /zf elevator command
 * Split whitelist.yml up into individual /world-settings/worldname.yml files
 * Performance improvements
-* Slimefun Guide runs much faster now and can better deal with many Categories and items
+* ZentrixFun Guide runs much faster now and can better deal with many Categories and items
 * Lots of API improvements
-* Faulty addons are now identified more easily and will no longer break Slimefun's main content this quickly
-* You can no longer /sf give yourself a Multiblock
-* Addons have no longer access to Slimefuns default categories
+* Faulty addons are now identified more easily and will no longer break ZentrixFun's main content this quickly
+* You can no longer /zf give yourself a Multiblock
+* Addons have no longer access to ZentrixFuns default categories
 * Updated seasonal Categories to have better icons
 * Even more performance improvements
 * Changed Ignition Chamber Recipe
 * GEO Miner is now 2 seconds faster
 * All Generators will now stop consuming fuel if no energy is needed
-* /sf teleporter will now open your own Teleporter Menu if you specify no Player
+* /zf teleporter will now open your own Teleporter Menu if you specify no Player
 * Added counter-measures against Players who design Cargo networks in a way that intentionally lags out servers
 * API requests to Mojang are now spread across a longer time period to prevent rate-limits
 
 #### Fixes
-* Fixed error message when clicking empty slots in the Slimefun Guide
+* Fixed error message when clicking empty slots in the ZentrixFun Guide
 * Fixed #1779
 * Fixed localized messages not showing in the book guide
 * Fixed empty categories showing up when items inside were hidden
@@ -1204,7 +1234,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#10
 * Added "Snow blocks to Ice" recipe to the Freezer
 * You can now use Cooked Salmon in an Auto Drier to craft Fish Jerky
 * The Lumber Axe can now strip logs too
-* The Slimefun Guide can now remember what page of a Category or Minecraft Item you were on
+* The ZentrixFun Guide can now remember what page of a Category or Minecraft Item you were on
 
 #### Changes
 * Removed some deprecated parts of the API
@@ -1217,7 +1247,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#10
 * Very slight performance improvements for Cargo networks
 * 4K-carat gold ingots can now be used in a workbench by default (overridden by Items.yml)
 * The project license is now included in every build
-* Moved EmeraldsEnchants integration from EmeraldEnchants to Slimefun
+* Moved EmeraldsEnchants integration from EmeraldEnchants to ZentrixFun
 
 #### Fixes
 * Fixed some languages showing numbers larger than 100%
@@ -1228,7 +1258,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#10
 * Fixed #1706
 * Fixed #1710
 * Fixed #1711
-* Fixed Slimefun Guide showing shaped recipes incorrectly
+* Fixed ZentrixFun Guide showing shaped recipes incorrectly
 * Fixed #1719
 * Fixed death waypoints not having the correct texture
 * Fixed Androids having no texture when moving
@@ -1270,7 +1300,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#7
 * Fixed a translation not showing properly
 * Fixed #1577
 * Fixed #1597
-* Fixed disabled Slimefun Addons not showing under /sf versions
+* Fixed disabled ZentrixFun Addons not showing under /zf versions
 * Fixed #1613
 
 ## Release Candidate 6 (16 Feb 2020)
@@ -1284,7 +1314,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#6
 * Added a new language: Arabic
 
 #### Changes
-* /sf research now uses namespaced keys instead of ids
+* /zf research now uses namespaced keys instead of ids
 
 #### Fixes
 * Fixed #1515
@@ -1351,7 +1381,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#4
 
 #### Additions
 * Added 1.15 support (1.14 and 1.15 are both supported)
-* Added custom model support to Slimefun Guide and some Recipe Types
+* Added custom model support to ZentrixFun Guide and some Recipe Types
 * Added Nether Gold Pan
 * Added Iron Nuggets to Gold Pan drops
 * Added CS-CoreLib version to the guide info
@@ -1442,7 +1472,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#3
 
 #### Changes
 * Changed Ignition Chamber Recipe
-* /sf cheat no longer allows you to spawn in MultiBlocks
+* /zf cheat no longer allows you to spawn in MultiBlocks
 * Removed Heavy Armor
 * Massive performance improvements with a new item-id system
 * Huge performance improvements with skippable tickers
@@ -1450,7 +1480,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#3
 * Revamped Reactor Access Port
 * Performance improvements for multi tools
 * Performance improvements for armor
-* Performance improvements for the Slimefun Guide
+* Performance improvements for the ZentrixFun Guide
 
 #### Fixes
 * Fixed Stone Chunk -> Cobblestone Recipe not working
@@ -1458,7 +1488,7 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#3
 * Fixed #1157
 * Fixed #1180
 * Fixed Backpacks not working
-* Fixed /sf cheat not showing locked categories
+* Fixed /zf cheat not showing locked categories
 * Fixed #1200
 * Fixed #1196
 * Fixed #1153
@@ -1493,4 +1523,4 @@ https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#2
 ## Release Candidate 1 (26 Sep 2019)
 https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/stable/#1
 
-* First "stable" release since over a year. Stable builds will NOT receive support for bug reports since they are technically outdated. 
+* First "stable" release since over a year. Stable builds will NOT receive support for bug reports since they are technically outdated.

@@ -33,7 +33,7 @@ guide:
   tooltips:
     open-itemgroup: 'براي باز کردن کليک کنيد'
     versions-notice: 'این موارد هنگام گزارش باگ بسیار مهم هستند!'
-    wiki: 'این آیتم را در ویکی رسمی Slimefun مشاهده کنید'
+    wiki: 'این آیتم را در ویکی رسمی ZentrixFun مشاهده کنید'
     recipes:
       generator: 'نوع هاي موجود سوخت'
   pages:
@@ -49,18 +49,18 @@ guide:
     change: 'برای انتخاب زبان جدید کلیک کنید'
     description:
       - '&7اکنون این گزینه را دارید که تغییر دهید'
-      - '&7زبان در Slimefun'
+      - '&7زبان در ZentrixFun'
       - '&7به شما ارائه خواهد شد. آیتم ها'
       - '&7فعلا قابل ترجمه نیست.'
     translations:
       name: '&aچیزی فراموش شده است?'
       lore: 'برای افزودن ترجمه خود کلیک کنید'
   title:
-    main: 'راهنمای Slimefun'
+    main: 'راهنمای ZentrixFun'
     settings: 'تنظیمات و اطلاعات'
-    credits: 'مشارکت کنندگان Slimefun4'
-    wiki: 'ویکی Slimefun4'
-    addons: 'افزون ها برای Slimefun4'
+    credits: 'مشارکت کنندگان ZentrixFun4'
+    wiki: 'ویکی ZentrixFun4'
+    addons: 'افزون ها برای ZentrixFun4'
     bugs: 'گزارش اشکال ها'
     source: 'کد منبع'
     versions: 'نسخه های نصب شده'

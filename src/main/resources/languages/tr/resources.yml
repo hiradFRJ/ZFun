@@ -6,12 +6,12 @@ tooltips:
   units: Birimler
   chunk: Taranan Bölge
 resources:
-  slimefun:
+  zentrixfun:
     oil: Petrol
     nether_ice: Nether Buzu
     salt: Tuz
     uranium: Uranyum
-  slimefunorechunks:
+  zentrixfunorechunks:
     iron_ore_chunk: Demir Madeni Bölgesi
     gold_ore_chunk: Altın Madeni Bölgesi
     copper_ore_chunk: Bakır Madeni Bölgesi

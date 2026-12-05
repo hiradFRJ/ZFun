@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: 'Tongkat '
   portable_crafter: Alat Crafting
   fortune_cookie: Kue Keberuntungan
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Pakaian Kaktus
   gold_pan: Wajan Emas
   magical_book_cover: Buku Pengikat Sihir
-  slimefun_metals: Logam Baru
+  zentrixfun_metals: Logam Baru
   ore_crusher: Bijih Dua Kali Lipat
   bronze: Pembuatan Perunggu
   alloys: Logam Campuran lanjutan

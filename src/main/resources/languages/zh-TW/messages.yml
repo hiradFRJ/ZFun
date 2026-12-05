@@ -2,12 +2,12 @@
 commands:
   help: 顯示此幫助畫面
   cheat: 允許您以作弊取得物品
-  give: 給其他玩家 Slimefun 物品
-  guide: 給自己一個 Slimefun 指南
+  give: 給其他玩家 ZentrixFun 物品
+  guide: 給自己一個 ZentrixFun 指南
   teleporter: 查看其他玩家的位置標點
   versions: 列出所有已安裝的附屬插件
   search: 在指南中搜索輸入的字句
-  open_guide: 打開 Slimefun 指南(不使用書本)
+  open_guide: 打開 ZentrixFun 指南(不使用書本)
   stats: 顯示玩家的統計數據
   research:
     description: 解鎖/重置玩家的研究項目
@@ -24,7 +24,7 @@ commands:
     charge-success: 此物品已充電完成！
     not-rechargeable: 此物品不可被充電！
   timings:
-    description: Slimefun 及其附屬插件的耗能
+    description: ZentrixFun 及其附屬插件的耗能
     please-wait: '&e請稍等⋯⋯結果快出來了！'
     verbose-player: '&4玩家不能使用「詳細資訊」標號！'
     unknown-flag: '&4未知標號：&c％flag％'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: '點擊開啟'
     versions-notice: '這些在回報錯誤時非常重要！'
-    wiki: '在Slimefun官方Wiki上查看此物品'
+    wiki: '在ZentrixFun官方Wiki上查看此物品'
     recipes:
       machine: '使用本機械的合成表'
       miner: '此挖礦機可獲取的資源'
@@ -65,7 +65,7 @@ guide:
     next: '下一頁'
   back:
     title: '回上一頁'
-    guide: '回到Slimefun指南'
+    guide: '回到ZentrixFun指南'
     settings: '回到設定介面'
   languages:
     updated: '&a你的語言已改成: &b%lang%'
@@ -74,7 +74,7 @@ guide:
     select-default: '點擊選擇預設語言'
     change: '點擊以選取新語言'
     description:
-      - '&7你現在可以選擇 Slimefun'
+      - '&7你現在可以選擇 ZentrixFun'
       - '&7介面的語言'
       - '&7不過科技物品礙於技術'
       - '&7暫時沒有辦法翻譯'
@@ -100,12 +100,12 @@ guide:
           - '&7你研究的物品'
         click: '&e點擊以打開學習動畫'
   title:
-    main: 'Slimefun 指南'
+    main: 'ZentrixFun 指南'
     settings: '設置及資訊'
     languages: '請選擇您偏好的語言'
-    credits: 'Slimefun4 貢獻者'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'Slimefun4的附加插件'
+    credits: 'ZentrixFun4 貢獻者'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'ZentrixFun4的附加插件'
     bugs: '錯誤報告'
     source: '原始碼'
     versions: '安裝版本'
@@ -115,10 +115,10 @@ guide:
     profile-link: '點擊觀看他們在GitHub上的個人資料'
     open: '點擊查看貢獻者'
     description:
-      - '&7Slimefun 是個開放原始碼的專案'
+      - '&7ZentrixFun 是個開放原始碼的專案'
       - '&7由許多人一同維護。'
       - '&7超過 &e%contributors% &7個人在這些年中'
-      - '&7花時間開發Slimefun'
+      - '&7花時間開發ZentrixFun'
     roles:
       developer: '&6開發人員'
       wiki: '&3Wiki編輯人員'
@@ -144,9 +144,9 @@ messages:
   disabled-item: '&4&l此物品已被禁用！你到底是怎樣得到的？'
   no-tome-yourself: '&c你不能在自己身上使用 &4知識之書&c...'
   multimeter: '&b已儲存的能量：&3%stored% &b最大容量：&3%capacity%'
-  piglin-barter: '&4你不能用 Slimefun 物品和豬布林交易'
+  piglin-barter: '&4你不能用 ZentrixFun 物品和豬布林交易'
   bee-suit-slow-fall: '&e你的蜂翅將會幫你緩慢且安全的回到地面'
-  deprecated-item: '&4這個物品已被棄用，將在不久後從 Slimefun 中移除。'
+  deprecated-item: '&4這個物品已被棄用，將在不久後從 ZentrixFun 中移除。'
   multi-tool:
     mode-change: '&b%device% 模式切換成：&9%mode%'
     not-shears: '&c不要把它當剪刀用！'
@@ -283,22 +283,22 @@ machines:
     finished: '&e你的工業挖礦機已挖掘完畢，共挖掘 %ores% 個礦物！'
 anvil:
   not-working: '&4科技物品需要用自動鐵砧＋修理膠帶！'
-  mcmmo-salvaging: '&4你不能回收利用 Slimefun 物品！'
+  mcmmo-salvaging: '&4你不能回收利用 ZentrixFun 物品！'
 brewing_stand:
-  not-working: '&4你不能用 Slimefun 物品釀造！'
+  not-working: '&4你不能用 ZentrixFun 物品釀造！'
 cartography_table:
-  not-working: '&4你不能在製圖桌上使用 Slimefun 物品！'
+  not-working: '&4你不能在製圖桌上使用 ZentrixFun 物品！'
 smithing_table:
-  not-working: '&4你不能將Slimefun物品當作鍛造材料！'
+  not-working: '&4你不能將ZentrixFun物品當作鍛造材料！'
 villagers:
-  no-trading: '&4你不能用 Slimefun 物品交易！'
+  no-trading: '&4你不能用 ZentrixFun 物品交易！'
 backpack:
   already-open: '&c抱歉，這個背包正被人使用！'
   no-stack: '&c你不能堆疊背包！'
 workbench:
-  not-enhanced: '&4Slimefun 物品不可在普通工作台中使用'
+  not-enhanced: '&4ZentrixFun 物品不可在普通工作台中使用'
 cauldron:
-  no-discoloring: '&4你不能把 Slimefun 裝備的顏色消除！'
+  no-discoloring: '&4你不能把 ZentrixFun 裝備的顏色消除！'
 gps:
   deathpoint: '&4死亡點&7%date%'
   waypoint:

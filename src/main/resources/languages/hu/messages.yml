@@ -2,12 +2,12 @@
 commands:
   help: Megjeleníti ezt a súgóképernyőt
   cheat: Ezzel lekérhetsz tárgyakat
-  give: Slimefun tárgyak lekérése egy játékosnak
-  guide: Slimefun Útmutató lekérése
+  give: ZentrixFun tárgyak lekérése egy játékosnak
+  guide: ZentrixFun Útmutató lekérése
   teleporter: Játékosok útpontjainak megtekintése
   versions: A kiegészítők listázása
   search: Keresés egy kifejezésre az Útmutatóban
-  open_guide: A könyv használata nélkül megnyitja a Slimefun útmutatóját
+  open_guide: A könyv használata nélkül megnyitja a ZentrixFun útmutatóját
   stats: Néhány statisztikát mutat egy játékosról
   research:
     description: A játékosok kutatásainak feloldása/visszaállítása
@@ -24,7 +24,7 @@ commands:
     charge-success: Tárgy feltöltve!
     not-rechargeable: Ez a tárgy nem tölthető fel!
   timings:
-    description: Teljesítményinformáció a Slimefunról és a kiegészítőiről
+    description: Teljesítményinformáció a ZentrixFunról és a kiegészítőiről
     please-wait: '&eKérjük várj... Érkeznek az eredmények!'
     verbose-player: '&4A részletes megjelenítés flag nem használható játékosként!'
     unknown-flag: '&4Ismeretlen flag: &c%flag%'
@@ -51,7 +51,7 @@ guide:
   tooltips:
     open-itemgroup: 'Kattints a megnyitáshoz'
     versions-notice: 'Ezek nagyon fontosak a hibák jelentésekor!'
-    wiki: 'Tekintsd meg ezt a tárgyat a hivatalos Slimefun Wikin'
+    wiki: 'Tekintsd meg ezt a tárgyat a hivatalos ZentrixFun Wikin'
     recipes:
       machine: 'Ebben a gépben készíthető receptek'
       miner: 'Erőforrások, amelyeket ezzel a bányásszal szerezhetsz be'
@@ -65,7 +65,7 @@ guide:
     next: 'Következő oldal'
   back:
     title: 'Vissza'
-    guide: 'Visszalépés a Slimefun Útmutatóba'
+    guide: 'Visszalépés a ZentrixFun Útmutatóba'
     settings: 'Visszalépés a Beállítások panelre'
   languages:
     updated: '&aA nyelvet sikeresen átállítottad erre: &b%lang%'
@@ -75,7 +75,7 @@ guide:
     change: 'Kattints a nyelv kiválasztásához'
     description:
       - '&7Már lehetőséged van kiválasztani,'
-      - '&7hogy a Slimefun milyen nyelven'
+      - '&7hogy a ZentrixFun milyen nyelven'
       - '&7jelenjen meg számodra. A tárgyakat'
       - '&7jelenleg nem lehet lefordítani.'
     translations:
@@ -100,12 +100,12 @@ guide:
           - '&7a kitanulás állapotát százalékjelben.'
         click: '&eKattints hogy bekapcsold a tanulási animációd'
   title:
-    main: 'Slimefun Útmutató'
+    main: 'ZentrixFun Útmutató'
     settings: 'Beállítások és Információk'
     languages: 'Válaszd ki a kívánt nyelvet'
-    credits: 'Slimefun4 közreműködők'
-    wiki: 'Slimefun4 Wiki'
-    addons: 'A Slimefun4 kiegészítői'
+    credits: 'ZentrixFun4 közreműködők'
+    wiki: 'ZentrixFun4 Wiki'
+    addons: 'A ZentrixFun4 kiegészítői'
     bugs: 'Hibajelentések'
     source: 'Forráskód'
     versions: 'Telepített verziók'
@@ -115,7 +115,7 @@ guide:
     profile-link: 'Kattints ide, hogy meglátogasd a profilját a GitHub-on'
     open: 'Kattints a közreműködők megtekintéséhez'
     description:
-      - '&7A Slimefun egy nyílt forráskódú projekt,'
+      - '&7A ZentrixFun egy nyílt forráskódú projekt,'
       - '&7amit egy hatalmas közösség tart fenn.'
       - '&7Több mint &e%contributors% &7közreműködő'
       - '&7dolgozott rajta az évek során.'
@@ -146,11 +146,11 @@ messages:
   disabled-item: '&4&lEz a tárgy le van tiltva! Egyáltalán hogyan szerezted?'
   no-tome-yourself: '&cNem használhatod a &4Tome of Knowledge&c-t magadon...'
   multimeter: '&bTárolt energia: &3%stored% &b/ &3%capacity%'
-  piglin-barter: '&4Slimefun tárgyakat nem cserélhetsz el a piglinekkel.'
+  piglin-barter: '&4ZentrixFun tárgyakat nem cserélhetsz el a piglinekkel.'
   bee-suit-slow-fall: '&eA Bee Wings segít neked visszatérni a földre lassan és biztonságosan'
-  deprecated-item: '&4Ez a tárgy elavult, és hamarosan eltávolítjuk a Slimefunból.'
+  deprecated-item: '&4Ez a tárgy elavult, és hamarosan eltávolítjuk a ZentrixFunból.'
   researching-is-disabled: '&cA kutatás le van tiltva ezen a szerveren. Alapértelmezés szerint minden fel van oldva!'
-  await-deletion: '&cNem tehetsz le egy Slimefun blockot ilyen gyorsan egy másik kiütése után. Próbáld újra később.'
+  await-deletion: '&cNem tehetsz le egy ZentrixFun blockot ilyen gyorsan egy másik kiütése után. Próbáld újra később.'
   multi-tool:
     mode-change: '&b%device% mód átállítva: &9%mode%'
     not-shears: '&cA Multi Tool nem használható óllóként!'
@@ -211,7 +211,7 @@ messages:
     anchor-set: '&aA kezdőpont sikeresen beállítva:&e %anchor%'
   climbing-pick:
     dual-wielding: '&4Mindkét kezedben Climbing Pick-et kell tartanod, hogy használhasd őket!'
-    wrong-material: '&cEzt a felületet nem mászhatod meg. Nyisd meg a Slimefun Útmutatót további információért!'
+    wrong-material: '&cEzt a felületet nem mászhatod meg. Nyisd meg a ZentrixFun Útmutatót további információért!'
   fire-extinguish: '&7Eloltottad magad!'
   cannot-place: '&cNem teheted ezt a blokkot oda!'
   no-pvp: '&cA pvp itt nem engedélyezett!'
@@ -291,23 +291,23 @@ machines:
     no-permission: '&4Úgy tűnik, hogy nincs engedélyed Industrial Miner üzemeltetésére itt!'
     finished: 'Az Industrial Miner-ed kész! Összesen %ores% ércet szerzett!'
 anvil:
-  not-working: '&4Nem használhatsz Slimefun tárgyakat az üllőben!'
-  mcmmo-salvaging: '&4Nem hasznosíthatsz újra Slimefun tárgyakat!'
+  not-working: '&4Nem használhatsz ZentrixFun tárgyakat az üllőben!'
+  mcmmo-salvaging: '&4Nem hasznosíthatsz újra ZentrixFun tárgyakat!'
 brewing_stand:
-  not-working: '&4Nem használhatsz Slimefun tárgyakat főzőállványban!'
+  not-working: '&4Nem használhatsz ZentrixFun tárgyakat főzőállványban!'
 cartography_table:
-  not-working: '&4Nem használhatsz Slimefun tárgyakat térképasztalban.'
+  not-working: '&4Nem használhatsz ZentrixFun tárgyakat térképasztalban.'
 smithing_table:
-  not-working: '&4Nem használatsz Slimefun tárgyat kovácsolási alapanyagként!'
+  not-working: '&4Nem használatsz ZentrixFun tárgyat kovácsolási alapanyagként!'
 villagers:
-  no-trading: '&4Nem cserélhetsz Slimefun tárgyakat falusiakkal!'
+  no-trading: '&4Nem cserélhetsz ZentrixFun tárgyakat falusiakkal!'
 backpack:
   already-open: '&cSajnáljuk, ez a hátizsák valahol máshol már nyitva van!'
   no-stack: '&cNem halmozhatsz hátizsákokat'
 workbench:
-  not-enhanced: '&4Nem használhatsz Slimefun tárgyakat barkácsasztalban'
+  not-enhanced: '&4Nem használhatsz ZentrixFun tárgyakat barkácsasztalban'
 cauldron:
-  no-discoloring: '&4Nem színteleníthetsz Slimefun páncélt!'
+  no-discoloring: '&4Nem színteleníthetsz ZentrixFun páncélt!'
 gps:
   deathpoint: '&4Halálpont: &7%date%'
   status-online: 'ELÉRHETŐ'

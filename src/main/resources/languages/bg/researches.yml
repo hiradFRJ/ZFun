@@ -1,5 +1,5 @@
 ---
-slimefun:
+zentrixfun:
   walking_sticks: Бастуни
   portable_crafter: Преносима работна маса
   fortune_cookie: Бисквитка с Късмет
@@ -33,7 +33,7 @@ slimefun:
   cactus_armor: Кактусен костюм
   gold_pan: Златна тава
   magical_book_cover: Подвързия за магическа книга
-  slimefun_metals: Нови метали
+  zentrixfun_metals: Нови метали
   ore_crusher: Удвояване на рудите
   bronze: Бронзов продукт
   alloys: Подобрени сплави
@@ -255,7 +255,7 @@ slimefun:
   auto_crafting: Автоматично създаване
   produce_collector: Автоматично доене
   improved_generators: Подобрени генератори
-  ingredients_and_cheese: Slimefun кухня
+  ingredients_and_cheese: ZentrixFun кухня
   medium_tier_auto_enchanting: Бързо автоматично омагьосване и разваляне на магията
   portable_teleporter: Телепортиране отвсякъде
   farmer_talisman: Талисман на фермера

@@ -1,17 +1,20 @@
 # Name and version
-name: Slimefun
+name: ZentrixFun
 version: ${project.version}
 
 # Project metadata
-author: The Slimefun Community
-website: https://github.com/Slimefun-United
-description: Slimefun basically turns your entire server into a FTB modpack without installing a single mod
+author: ZentrixFun Team
+website: https://github.com/hiradFRJ/ZFun
+description: A modern, configurable ZentrixFun experience for Minecraft 26.3
+prefix: ZentrixFun
 
 # Technical settings
-main: io.github.thebusybiscuit.slimefun4.implementation.Slimefun
-api-version: '1.19'
+main: io.github.zentrixfun.zfun.implementation.ZentrixFun
+api-version: '26.3'
 
-# (Soft) dependencies of Slimefun, we hook into these plugins.
+# ZentrixFun registers only its own plugin identity; legacy aliases are not exposed.
+
+# (Soft) dependencies of ZentrixFun, we hook into these plugins.
 softdepend:
   - PlaceholderAPI
   - WorldEdit
@@ -21,95 +24,94 @@ softdepend:
   - Vault
   - Orebfuscator
 
-# We hook into these plugins too, but they depend on Slimefun.
+# We hook into these plugins too, but they depend on ZentrixFun.
 loadBefore:
   - ChestTerminal
   - SlimeGlue
 
 # Our commands
 commands:
-  slimefun:
+  zentrixfun:
     aliases:
-      - sf
-      - sfu
-      - slimefununited
-    description: Slimefun base command
-    usage: The Slimefun version you have installed does not seem to be compatible with your server setup. Check your console for more detailed info.
+      - zfun
+      - zf
+    description: ZentrixFun base command
+    usage: /zentrixfun <help|guide|search|...>
 
 # Default permissions
 permissions:
-  slimefun.cheat.items:
-    description: Allows the player to cheat Slimefun items
+  zentrixfun.cheat.items:
+    description: Allows the player to cheat ZentrixFun items
     default: op
-  slimefun.cheat.researches:
+  zentrixfun.cheat.researches:
     description: Allows the player to unlock or reset researches
     default: op
-  slimefun.stats.others:
+  zentrixfun.stats.others:
     description: Allows viewing stats of other players
     default: op
-  slimefun.android.upload-script:
+  zentrixfun.android.upload-script:
     description: Allows uploading scripts to Androids
     default: op
-  slimefun.command.timings:
-    description: Allows running /sf timings to view performance data
+  zentrixfun.command.timings:
+    description: Allows running /zf timings to view performance data
     default: op
-  slimefun.command.teleporter:
+  zentrixfun.command.teleporter:
     description: Allows accessing other players' waypoints
     default: op
-  slimefun.command.versions:
-    description: Allows checking installed Slimefun addons
+  zentrixfun.command.versions:
+    description: Allows checking installed ZentrixFun addons
     default: op
-  slimefun.command.backpack:
-    description: Allows opening your own Slimefun backpack
+  zentrixfun.command.backpack:
+    description: Allows opening your own ZentrixFun backpack
     default: op
-  slimefun.command.backpack.other:
+  zentrixfun.command.backpack.other:
     description: Allows retrieving another player's backpack
     default: op
-  slimefun.command.guide:
-    description: Allows obtaining the Slimefun guide book with
+  zentrixfun.command.guide:
+    description: Allows obtaining the ZentrixFun guide book with
     default: true
-  slimefun.command.search:
-    description: Allows searching the Slimefun guide
+  zentrixfun.command.search:
+    description: Allows searching the ZentrixFun guide
     default: true
-  slimefun.command.open_guide:
-    description: Allows opening the Slimefun guide without the book
+  zentrixfun.command.open_guide:
+    description: Allows opening the ZentrixFun guide without the book
     default: op
-  slimefun.command.id:
-    description: Allows checking the Slimefun ID of the held item
+  zentrixfun.command.id:
+    description: Allows checking the ZentrixFun ID of the held item
     default: op
-  slimefun.command.charge:
+  zentrixfun.command.charge:
     description: Allows charging held items
     default: op
-  slimefun.command.debug:
-    description: Allows running Slimefun debug mode
+  zentrixfun.command.debug:
+    description: Allows running ZentrixFun debug mode
     default: op
-  slimefun.command.reload:
-    description: Allows reloading Slimefun configuration
+  zentrixfun.command.reload:
+    description: Allows reloading ZentrixFun configuration
     default: op
-  slimefun.command.migrate:
-    description: Allows migrating saved Slimefun data
+  zentrixfun.command.migrate:
+    description: Allows migrating saved ZentrixFun data
     default: op
-  slimefun.command.blockdata:
-    description: Allows managing Slimefun block data
+  zentrixfun.command.blockdata:
+    description: Allows managing ZentrixFun block data
     default: op
-  slimefun.command.banitem:
-    description: Allows disabling Slimefun items
+  zentrixfun.command.banitem:
+    description: Allows disabling ZentrixFun items
     default: op
-  slimefun.command.unbanitem:
-    description: Allows enabling Slimefun items
+  zentrixfun.command.unbanitem:
+    description: Allows enabling ZentrixFun items
     default: op
-  slimefun.android.bypass:
+  zentrixfun.android.bypass:
     description: Allows you to edit androids of other players
     default: op
-  slimefun.cargo.bypass:
+  zentrixfun.cargo.bypass:
     description: Allows you to edit other players' cargo blocks
     default: op
-  slimefun.inventory.bypass:
-    description: Allows opening any Slimefun machine regardless of ownership
+  zentrixfun.inventory.bypass:
+    description: Allows opening any ZentrixFun machine regardless of ownership
     default: op
-  slimefun.gps.bypass:
+  zentrixfun.gps.bypass:
     description: Allows accessing all GPS inventories regardless of ownership
     default: op
-  slimefun.debugging:
-    description: Allows using Slimefun debugging tools
+  zentrixfun.debugging:
+    description: Allows using ZentrixFun debugging tools
     default: op
