@@ -8,6 +8,7 @@ on:
       - feature/zentrixfun-1.0.0-mc26.3
     paths:
       - 'src/**'
+      - '.github/workflows/**'
       - '.mvn/**'
       - 'mvnw'
       - 'mvnw.cmd'
