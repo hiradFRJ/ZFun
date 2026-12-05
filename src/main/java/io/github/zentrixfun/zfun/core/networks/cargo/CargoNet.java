@@ -2,7 +2,7 @@ package io.github.zentrixfun.zfun.core.networks.cargo;
 
 import io.github.zentrixfun.zfun.internal.xzavier.storage.controller.ZentrixFunBlockData;
 import io.github.zentrixfun.zfun.internal.xzavier.storage.util.StorageCacheUtils;
-import com.xzavier0722.mc.plugin.zentrixfuncomplib.event.cargo.CargoTickEvent;
+import com.xzavier0722.mc.plugin.slimefuncomplib.event.cargo.CargoTickEvent;
 import io.github.bakedlibs.dough.common.CommonPatterns;
 import io.github.zentrixfun.zfun.api.network.Network;
 import io.github.zentrixfun.zfun.api.network.NetworkComponent;

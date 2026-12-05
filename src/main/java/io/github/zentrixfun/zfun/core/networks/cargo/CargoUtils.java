@@ -20,8 +20,8 @@ import io.papermc.lib.PaperLib;
 
 import io.github.bakedlibs.dough.inventory.InvUtils;
 import io.github.zentrixfun.zfun.internal.xzavier.storage.util.StorageCacheUtils;
-import com.xzavier0722.mc.plugin.zentrixfuncomplib.event.cargo.CargoInsertEvent;
-import com.xzavier0722.mc.plugin.zentrixfuncomplib.event.cargo.CargoWithdrawEvent;
+import com.xzavier0722.mc.plugin.slimefuncomplib.event.cargo.CargoInsertEvent;
+import com.xzavier0722.mc.plugin.slimefuncomplib.event.cargo.CargoWithdrawEvent;
 import io.github.zentrixfun.zfun.core.debug.Debug;
 import io.github.zentrixfun.zfun.core.debug.TestCase;
 import io.github.zentrixfun.zfun.implementation.ZentrixFun;
