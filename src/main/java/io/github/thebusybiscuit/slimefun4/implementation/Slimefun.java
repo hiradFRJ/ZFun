@@ -263,10 +263,6 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
     public void onEnable() {
         setInstance(this);
 
-        if (!isUnitTest()) {
-            migrateLegacyDataFolder();
-        }
-
         if (isUnitTest()) {
             // We handle Unit Tests seperately.
             onUnitTestStart();
@@ -311,6 +307,7 @@ public final class Slimefun extends JavaPlugin implements SlimefunAddon, ICompat
      */
     private void onPluginStart() {
         long timestamp = System.nanoTime();
+        migrateLegacyDataFolder();
         Logger logger = getLogger();
 
         // Check if Paper (<3) is installed
